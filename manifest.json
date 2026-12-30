@@ -1,0 +1,377 @@
+{
+  "name": "sgzwdtx-codex-skill",
+  "version": "v2.1-gh",
+  "date": "2026-12-30",
+  "self_contained": true,
+  "entry": "SKILL.md",
+  "install_paths": [
+    "~/.codex/skills/sgzwdtx-codex-skill/",
+    "<project>/.codex/skills/sgzwdtx-codex-skill/"
+  ],
+  "file_count": 66,
+  "total_bytes": 1059636,
+  "official_raw_counts": {
+    "settings.json": 4,
+    "sgzwdtx-arm-zoUMtw.json": 33,
+    "sgzwdtx-equip-skill-fqEUYH.json": 57,
+    "sgzwdtx-hero-XZuure.json": 110,
+    "sgzwdtx-season-nndBHu.json": 2,
+    "sgzwdtx-skill-AaDnTZ.json": 227,
+    "sgzwdtx-yuanfen-RbWdoX.json": 20,
+    "sgzwdtx-zhugong-HwFFpK.json": 10,
+    "sgzwdtx_khteam_data.json": 1,
+    "sgzwdtx_teamgroup_data.json": 1
+  },
+  "account_baseline": {
+    "holder": "隋炀斋",
+    "alliance": "整合运动",
+    "batch_date": "2026-12-28",
+    "owned_heroes": 17,
+    "owned_skills": 47,
+    "cap": 18,
+    "current_plans": [
+      "强攻校刀枪（保留）",
+      "兵势反骑阵"
+    ]
+  },
+  "kernel": "battle_kernel_v0.5.md",
+  "claims_count": 55,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 82,
+      "sha256": "470bf5fcb8f5d037e18bfe9007ea936b1e3c587c2f71d19a6f9a65267efd6e42"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 14346,
+      "sha256": "a0eebd0e991bed56fabc8abb3aea942c87a1ecd954fd96854e212e9fb73fbf4d"
+    },
+    {
+      "path": "assets/output_template.md",
+      "size": 5508,
+      "sha256": "c9188540d447f930e6bd5c09b0e432877a0db4eb89e9267af43858d54f3b2f34"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 16355,
+      "sha256": "b6cd2daafebf10f538d64fb20b401a106f3033a91ba2f22a8adfd21f8f6f8831"
+    },
+    {
+      "path": "data/account/account_baseline.md",
+      "size": 23627,
+      "sha256": "ae88a02023ba2738607f8893a5f451bf1803b05b93bc83b61e1fc50133482b02"
+    },
+    {
+      "path": "data/account/current_plans/answer_2t_anti_cav.md",
+      "size": 11743,
+      "sha256": "28cff047957694b189e520870be0b0b07cdc2feb7e4348332d66bb30441cff52"
+    },
+    {
+      "path": "data/account/current_plans/answer_best_single_team.md",
+      "size": 17394,
+      "sha256": "9346591cb2a35e719764143f805c472ff73560885215403e68d4145bc33ad66a"
+    },
+    {
+      "path": "data/account/current_plans/answer_huanggai_best_single.md",
+      "size": 15631,
+      "sha256": "e5de6e4400d3a973315464e2a5413d0ee44a02e2fe145aae2368a76357ff78dc"
+    },
+    {
+      "path": "data/account/current_plans/answer_master_mentor.md",
+      "size": 10749,
+      "sha256": "213d3af3e1bd487670846465487a579bd9f5d59c8bc3052a22187bb2f8932cad"
+    },
+    {
+      "path": "data/account/current_plans/answer_shock_counter.md",
+      "size": 9370,
+      "sha256": "3658cf0647136eb39efced733460c69f8074b57ed58b022edf019bd20b7751c8"
+    },
+    {
+      "path": "data/account/current_plans/answer_sunce.md",
+      "size": 9585,
+      "sha256": "3d723ebf0793dab7de4d1f0c467614230f6256325e6c93d8ef44446b3f8601d6"
+    },
+    {
+      "path": "data/account/current_plans/answer_teamA_upgrade.md",
+      "size": 7910,
+      "sha256": "9bfe0672a44f75d75697c84567fc594f88c114765604d9204ec5a8ef772b70e9"
+    },
+    {
+      "path": "data/account/current_plans/plan_15h_44s_3t.json",
+      "size": 2169,
+      "sha256": "2d1f1cda333ad6395aa0f4852a62dcf8a99fa22743eae21d9c3e62b8ab42995c"
+    },
+    {
+      "path": "data/account/current_plans/plan_15h_44s_3t_altB.json",
+      "size": 3141,
+      "sha256": "233327f2c020b0f1bfc1abae39a83849ba502774d35067ff7a14453c7de2f348"
+    },
+    {
+      "path": "data/account/current_plans/plan_15h_44s_3t_output.md",
+      "size": 38458,
+      "sha256": "4dad6a34149c17cbf5a61f381ea07085ae3df0eeb92beaa62ed3651c3d9333ec"
+    },
+    {
+      "path": "data/account/current_plans/plan_best_single_team.json",
+      "size": 1485,
+      "sha256": "29dbd3a1220dfb1a97cfa341e88a8f948854f70cbe6582d13799795a5fe46764"
+    },
+    {
+      "path": "data/account/current_plans/plan_huanggai_best_single.json",
+      "size": 1482,
+      "sha256": "dbfe92122988af8595bbd04e765a636e02e502971d68fcc80fff952de3e96b9b"
+    },
+    {
+      "path": "data/account/current_roster.json",
+      "size": 19583,
+      "sha256": "4ed27d59c5adfb9c6692ae8358876e0c8e8f2ee208083220077d1cf65916d4c0"
+    },
+    {
+      "path": "data/account/ocr_corrections.md",
+      "size": 3048,
+      "sha256": "42c5295cd61c82274acc20307b72e536d81bbd8abce67978b6dee757329394b9"
+    },
+    {
+      "path": "data/derived/arms.csv",
+      "size": 6038,
+      "sha256": "08401a1d9f2003b98c20fa64ed959509f8012db1d3dd46718915d9a45ec673ac"
+    },
+    {
+      "path": "data/derived/bonds.csv",
+      "size": 2576,
+      "sha256": "34f27ebf3b815dc0eab30ef39d45571d032d17349e8bc93e4c0301e10ab1879e"
+    },
+    {
+      "path": "data/derived/equip_skills.csv",
+      "size": 5445,
+      "sha256": "c639204c2106adf802b875b32c655dd66323096994f2c9179a37ac81f71f0b12"
+    },
+    {
+      "path": "data/derived/heroes.csv",
+      "size": 14533,
+      "sha256": "0aeb72db8997ac9b1202d3db89708154ae7461520ebd2058c5c2e155ff03e165"
+    },
+    {
+      "path": "data/derived/lords.csv",
+      "size": 647,
+      "sha256": "19e3f29ac4c1c480d094d551bb2088ff61024b9b33d967007285d98e52981add"
+    },
+    {
+      "path": "data/derived/official_teams.csv",
+      "size": 15309,
+      "sha256": "a67773576e9e54d4b9c00f07a1a87c9518ccad110924a770cccebad37ec13f49"
+    },
+    {
+      "path": "data/derived/skills.csv",
+      "size": 58380,
+      "sha256": "b384e9c9c8b836c2597eda56c3547b2ca57d88b750cee78457ceca9f1b35a9e9"
+    },
+    {
+      "path": "data/raw/settings.json",
+      "size": 2242,
+      "sha256": "dbae4584adc082064994cb2865e8c1569a8d8c1f6ad3fee73cf67b2762f3e1b6"
+    },
+    {
+      "path": "data/raw/sgzwdtx-arm-zoUMtw.json",
+      "size": 11797,
+      "sha256": "d507910c1edbaed3881f7149deefd59858f31b363f56f9fb465990ea3da6172d"
+    },
+    {
+      "path": "data/raw/sgzwdtx-equip-skill-fqEUYH.json",
+      "size": 8205,
+      "sha256": "0c6aca247feff77a59142de7869c613c90164e73fbae70fee8083c397e3b48b6"
+    },
+    {
+      "path": "data/raw/sgzwdtx-hero-XZuure.json",
+      "size": 138637,
+      "sha256": "634e88fb5ffb5c15549df4a4adc79e5ea9d4e90eaf240ec6f2eb0a891076fa0e"
+    },
+    {
+      "path": "data/raw/sgzwdtx-season-nndBHu.json",
+      "size": 197,
+      "sha256": "860d02e9c4787a1ba121555ed656eebbdf76dc7d0ae0ad897a9a34163c95745c"
+    },
+    {
+      "path": "data/raw/sgzwdtx-skill-AaDnTZ.json",
+      "size": 103581,
+      "sha256": "bf0f39be7fe9ed84bacad2ac220ef37a54f9720c9447feabc1947567f98f3d95"
+    },
+    {
+      "path": "data/raw/sgzwdtx-yuanfen-RbWdoX.json",
+      "size": 8149,
+      "sha256": "a8a46ea01ae8a92b915639686e29948ca98d4e48e345689938e4f2a4a92a03a0"
+    },
+    {
+      "path": "data/raw/sgzwdtx-zhugong-HwFFpK.json",
+      "size": 10473,
+      "sha256": "ad27db1342d909478a4600ed16579aac129cf03b64d21c74e95de828825c0d8d"
+    },
+    {
+      "path": "data/raw/sgzwdtx_khteam_data.json",
+      "size": 24587,
+      "sha256": "91ce0f735b0a178f69a800dcd95f535cb599dc6937787ed77192e42b54e01e6b"
+    },
+    {
+      "path": "data/raw/sgzwdtx_teamgroup_data.json",
+      "size": 27162,
+      "sha256": "906107e5fa932651728f9ca9c31a9134f524429d78d059e5f6fc09d5a779b485"
+    },
+    {
+      "path": "INSTALL_CODEX.md",
+      "size": 5452,
+      "sha256": "7a96b506142bfaacfddbd2ea0cc85ef5e32581484e5a189b85936103f74d4b51"
+    },
+    {
+      "path": "knowledge/battle_engine_spec.md",
+      "size": 12165,
+      "sha256": "a2812c485cc5597d1d530b591d2867cfd77585ea56cb6f314808ed7dec195ada"
+    },
+    {
+      "path": "knowledge/battle_kernel_v0.4.md",
+      "size": 15908,
+      "sha256": "ba47a294eaf73ef499285bafbbed38bce55cdfc538c7aad7c69816ed18581c4c"
+    },
+    {
+      "path": "knowledge/battle_kernel_v0.5.md",
+      "size": 31566,
+      "sha256": "4f1373a4364939eaef663bbebfaa37080d9b0bdf096f895c47e413782eda5dad"
+    },
+    {
+      "path": "knowledge/data_catalog.md",
+      "size": 117055,
+      "sha256": "4bf9dcbd3253fb6b7c01ba704ae5def529465053e31e13fd8d895b7db877c2b2"
+    },
+    {
+      "path": "knowledge/kernel_current.txt",
+      "size": 21,
+      "sha256": "4a85d1f816a28d02bfc22458c57d31dd5acb08195d0b5e9f2ba33d67e2793214"
+    },
+    {
+      "path": "knowledge/meta_rank.md",
+      "size": 6653,
+      "sha256": "a148709a17e556c7ac6b9b4755820df2c5a77626e7daaf34c4bf0c9b2ce16fe5"
+    },
+    {
+      "path": "knowledge/quantitative_model.md",
+      "size": 8652,
+      "sha256": "163c6d4ff071a1ffc8223ac7ccd14bdd616d0e2fa6f36078e04b916555f1ab6f"
+    },
+    {
+      "path": "knowledge/rules.md",
+      "size": 33882,
+      "sha256": "ea1e90bd5ce670662c3605cabf68ad84f967ff873c83aa50169fc221e314f098"
+    },
+    {
+      "path": "ledger/claims.json",
+      "size": 27570,
+      "sha256": "866c686ac6cb7008dbd1b6d717321e6862a908bba0e09916733cef81a3294747"
+    },
+    {
+      "path": "README.md",
+      "size": 6633,
+      "sha256": "32c4eb4b4a83753925af40e05516d761699ba5f88048fd8c8f6ade2ba3712471"
+    },
+    {
+      "path": "samples/sample_01_zhaoyun_machao_zhen_vs_shoujun.md",
+      "size": 5208,
+      "sha256": "345039979ca27803161d749cd79223640d2ee72d0e399f671d5de580b867e0e7"
+    },
+    {
+      "path": "samples/sample_02_partial_xuchu_vs_lv7.md",
+      "size": 1657,
+      "sha256": "6fc994816ad4bf7d5e9374ad894bd324ac76bd3917362588d910bee4ab9b82e2"
+    },
+    {
+      "path": "samples/sample_03_xuchu_sunjian_guojia_vs_lv7.md",
+      "size": 15663,
+      "sha256": "48874fdf95f72d2e8318fae5a4511ee52541849550cfb1c0d7d72ddc3c6d8c21"
+    },
+    {
+      "path": "samples/sample_04_huangzhong_fazheng_chendao_vs_zhugong_zhaoyun.md",
+      "size": 10610,
+      "sha256": "84773e9f33796ac4ea1cc87d1b8916c482808c7801ab2041cb6e57d943d3678c"
+    },
+    {
+      "path": "samples/sample_05_seven_battles_review.md",
+      "size": 17394,
+      "sha256": "9346591cb2a35e719764143f805c472ff73560885215403e68d4145bc33ad66a"
+    },
+    {
+      "path": "samples/sample_06_diaochan_zuoci_menghuo_vs_zhugong_mayunlu_zhaoyun.md",
+      "size": 8061,
+      "sha256": "f97cb94658eb180604419c21d52ac6af6bf23b16b191c3aa586e37a3985505c7"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 19923,
+      "sha256": "d4b7b2bf6f20a90cb381f717dea8406e571fcdeb457eda036cbaa2f8596769d5"
+    },
+    {
+      "path": "smoke_test.py",
+      "size": 3726,
+      "sha256": "6292bfc89356eccbddaf1ee71b900e98a83f404b784486b52db1a41a3012d335"
+    },
+    {
+      "path": "templates/battle_intake.md",
+      "size": 1535,
+      "sha256": "336633dcdec8deb2dc91cec4632a4a79ebafc11dab89a92183f7f023485aa26e"
+    },
+    {
+      "path": "templates/team_output.md",
+      "size": 5508,
+      "sha256": "c9188540d447f930e6bd5c09b0e432877a0db4eb89e9267af43858d54f3b2f34"
+    },
+    {
+      "path": "tools/calc.py",
+      "size": 6722,
+      "sha256": "a3fb4bb6abe1b0eb9cb2941d9d78cc9c0ebb286495910483878c33b5e42905c3"
+    },
+    {
+      "path": "tools/collect_rounds.py",
+      "size": 2867,
+      "sha256": "4e07512c368d96c570585723e35461c00fb1de874a4cc63387ba31a764c2c47f"
+    },
+    {
+      "path": "tools/ocr_to_md.py",
+      "size": 2283,
+      "sha256": "22a02a197164f3d8a2689eaaa9f5e5f2abda5f967c695c4c0144c9efa63f4e78"
+    },
+    {
+      "path": "tools/pc_capture.py",
+      "size": 3410,
+      "sha256": "89481e144e0a65193883d2b77d83debdb8763e0730960f19790c55c2429c6e67"
+    },
+    {
+      "path": "tools/pc_control.py",
+      "size": 3917,
+      "sha256": "aca90f68ebb3c42163f07c83d4b0e4d774bead05216223a54efa52cd212f3e18"
+    },
+    {
+      "path": "tools/query.py",
+      "size": 12023,
+      "sha256": "ae2a844cab2771c8f080253b0528c1dca7ba1bf352a4c14b8c46936fdd17ff82"
+    },
+    {
+      "path": "tools/stitch_rounds.py",
+      "size": 4301,
+      "sha256": "c507cb0c5323a44802e710c3a511eb86a7051e34ebf16c0bc89856d25e5f8828"
+    },
+    {
+      "path": "tools/verify_output.py",
+      "size": 6637,
+      "sha256": "e2bffa6f6066392373147fda2839c3013bc56c8b70bdbbfa82f096773c48fe51"
+    }
+  ],
+  "mentor_analysis": "data/account/current_plans/answer_master_mentor.md",
+  "sunce_analysis": "data/account/current_plans/answer_sunce.md",
+  "anti_cav_plan": "data/account/current_plans/answer_2t_anti_cav.md",
+  "teamA_upgrade": "data/account/current_plans/answer_teamA_upgrade.md",
+  "battle_report_04": "samples/sample_04_huangzhong_fazheng_chendao_vs_zhugong_zhaoyun.md",
+  "huanggai_best_single": "data/account/current_plans/answer_huanggai_best_single.md",
+  "best_single_team": "data/account/current_plans/answer_best_single_team.md",
+  "battle_review_05": "samples/sample_05_seven_battles_review.md",
+  "battle_report_06": "samples/sample_06_diaochan_zuoci_menghuo_vs_zhugong_mayunlu_zhaoyun.md",
+  "codex_install_guide": "INSTALL_CODEX.md",
+  "smoke_test": "smoke_test.py"
+}

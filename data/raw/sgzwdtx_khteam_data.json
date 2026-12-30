@@ -1,0 +1,603 @@
+{
+  "seasons": [
+    {
+      "season": "s1",
+      "groups": [
+        [
+          {
+            "name": "0氪专属",
+            "id": "",
+            "arm": "",
+            "tag": {
+              "前1": {
+                "lie": 1,
+                "hang": 0,
+                "hero": "男主公",
+                "role": "主"
+              },
+              "前2": {
+                "lie": 1,
+                "hang": 1,
+                "hero": "孙坚",
+                "role": "副1"
+              },
+              "前3": {
+                "lie": 1,
+                "hang": 2,
+                "hero": "诸葛瑾",
+                "role": "副2"
+              },
+              "后1": {
+                "lie": 0,
+                "hang": 0,
+                "hero": null,
+                "role": null
+              },
+              "后2": {
+                "lie": 0,
+                "hang": 1,
+                "hero": null,
+                "role": null
+              },
+              "后3": {
+                "lie": 0,
+                "hang": 2,
+                "hero": null,
+                "role": null
+              }
+            },
+            "game": "sgzwdtx",
+            "title": "",
+            "author": "",
+            "season": "s1",
+            "t_cost": 11,
+            "bingshu": [],
+            "desc_txt": "0氪专属",
+            "i_secret": 0,
+            "i_verify": 0,
+            "img_list": [],
+            "team_data": [
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1001,
+                "arm": "骁骑兵",
+                "jns": [
+                  1224,
+                  1143,
+                  1146
+                ],
+                "bsWj": 1003,
+                "isZc": true,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1050,
+                "arm": "骁骑兵",
+                "jns": [
+                  1021,
+                  1153,
+                  1140
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1096,
+                "arm": "骁骑兵",
+                "jns": [
+                  1204,
+                  1159,
+                  1155
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              }
+            ],
+            "team_point": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "team_master": [
+              1003,
+              "",
+              ""
+            ]
+          }
+        ],
+        [
+          {
+            "name": "6元首充党",
+            "id": "",
+            "arm": "",
+            "tag": {
+              "前1": {
+                "lie": 1,
+                "hang": 0,
+                "hero": "男主公",
+                "role": "主"
+              },
+              "前2": {
+                "lie": 1,
+                "hang": 1,
+                "hero": "孙坚",
+                "role": "副1"
+              },
+              "前3": {
+                "lie": 1,
+                "hang": 2,
+                "hero": "甄氏",
+                "role": "副2"
+              },
+              "后1": {
+                "lie": 0,
+                "hang": 0,
+                "hero": null,
+                "role": null
+              },
+              "后2": {
+                "lie": 0,
+                "hang": 1,
+                "hero": null,
+                "role": null
+              },
+              "后3": {
+                "lie": 0,
+                "hang": 2,
+                "hero": null,
+                "role": null
+              }
+            },
+            "game": "sgzwdtx",
+            "title": "",
+            "author": "",
+            "season": "s1",
+            "t_cost": 11,
+            "bingshu": [],
+            "desc_txt": "6元首充",
+            "i_secret": 0,
+            "i_verify": 0,
+            "img_list": [],
+            "team_data": [
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1001,
+                "arm": "骁骑兵",
+                "jns": [
+                  1224,
+                  1143,
+                  1146
+                ],
+                "bsWj": 1003,
+                "isZc": true,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1050,
+                "arm": "骁骑兵",
+                "jns": [
+                  1021,
+                  1153,
+                  1140
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1067,
+                "arm": "骁骑兵",
+                "jns": [
+                  1024,
+                  1159,
+                  1155
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              }
+            ],
+            "team_point": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "team_master": [
+              1003,
+              "",
+              ""
+            ]
+          }
+        ],
+        [
+          {
+            "name": "68元赵云队",
+            "id": "",
+            "arm": "",
+            "tag": {
+              "前1": {
+                "lie": 1,
+                "hang": 0,
+                "hero": "甄氏",
+                "role": "副2"
+              },
+              "前2": {
+                "lie": 1,
+                "hang": 1,
+                "hero": "男主公",
+                "role": "副1"
+              },
+              "前3": {
+                "lie": 1,
+                "hang": 2,
+                "hero": "赵云",
+                "role": "主"
+              },
+              "后1": {
+                "lie": 0,
+                "hang": 0,
+                "hero": null,
+                "role": null
+              },
+              "后2": {
+                "lie": 0,
+                "hang": 1,
+                "hero": null,
+                "role": null
+              },
+              "后3": {
+                "lie": 0,
+                "hang": 2,
+                "hero": null,
+                "role": null
+              }
+            },
+            "game": "sgzwdtx",
+            "title": "",
+            "author": "",
+            "season": "s1",
+            "t_cost": 12,
+            "bingshu": [],
+            "desc_txt": "68元党",
+            "i_secret": 0,
+            "i_verify": 0,
+            "img_list": [],
+            "team_data": [
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1017,
+                "arm": "骁骑兵",
+                "jns": [
+                  1012,
+                  1131,
+                  1140
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1001,
+                "arm": "骁骑兵",
+                "jns": [
+                  1224,
+                  1143,
+                  1146
+                ],
+                "bsWj": 1003,
+                "isZc": true,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1067,
+                "arm": "骁骑兵",
+                "jns": [
+                  1024,
+                  1159,
+                  1155
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              }
+            ],
+            "team_point": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "team_master": [
+              "",
+              1003,
+              ""
+            ]
+          }
+        ],
+        [
+          {
+            "name": "袁绍队",
+            "id": "",
+            "arm": "",
+            "tag": {
+              "前1": {
+                "lie": 1,
+                "hang": 0,
+                "hero": null,
+                "role": null
+              },
+              "前2": {
+                "lie": 1,
+                "hang": 1,
+                "hero": "男主公",
+                "role": "副1"
+              },
+              "前3": {
+                "lie": 1,
+                "hang": 2,
+                "hero": "袁绍",
+                "role": "主"
+              },
+              "后1": {
+                "lie": 0,
+                "hang": 0,
+                "hero": null,
+                "role": null
+              },
+              "后2": {
+                "lie": 0,
+                "hang": 1,
+                "hero": null,
+                "role": null
+              },
+              "后3": {
+                "lie": 0,
+                "hang": 2,
+                "hero": "甄氏",
+                "role": "副2"
+              }
+            },
+            "game": "sgzwdtx",
+            "title": "",
+            "author": "",
+            "season": "s1",
+            "t_cost": 13,
+            "bingshu": [],
+            "desc_txt": "袁绍队，橙色技能可换紫色下位",
+            "i_secret": 0,
+            "i_verify": 0,
+            "img_list": [],
+            "team_data": [
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1022,
+                "arm": "刀牌手",
+                "jns": [
+                  1005,
+                  1106,
+                  1118
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1001,
+                "arm": "刀牌手",
+                "jns": [
+                  1224,
+                  1077,
+                  1103
+                ],
+                "bsWj": 1003,
+                "isZc": true,
+                "star": 0,
+                "armShiXing": ""
+              },
+              {
+                "bf": [
+                  "",
+                  "",
+                  ""
+                ],
+                "wj": 1067,
+                "arm": "刀牌手",
+                "jns": [
+                  1024,
+                  1122,
+                  1078
+                ],
+                "bsWj": null,
+                "isZc": false,
+                "star": 0,
+                "armShiXing": ""
+              }
+            ],
+            "team_point": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "team_master": [
+              "",
+              1003,
+              ""
+            ]
+          }
+        ]
+        ,
+        [{            "name": "关羽队",
+        "id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":null,"role":null},"前2":{"lie":1,"hang":1,"hero":"男主公","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"关羽","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":"甄氏","role":"副2"}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":13,"bingshu":[],"desc_txt":"关羽队，橙色技能可换紫色下位","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1007,"arm":"骁骑兵","jns":[1053,1072,1103],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1001,"arm":"骁骑兵","jns":[1224,1077,1101],"bsWj":1003,"isZc":true,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1067,"arm":"骁骑兵","jns":[1024,1122,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["",1003,""]}]
+      ,
+      [{"name": "孙策队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":null,"role":null},"前2":{"lie":1,"hang":1,"hero":"男主公","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"孙策","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":"甄氏","role":"副2"}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":12,"bingshu":[],"desc_txt":"孙策队，橙色技能可换紫色下位","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1026,"arm":"臂弩手","jns":[1003,1080,1103],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1001,"arm":"臂弩手","jns":[1224,1077,1101],"bsWj":1003,"isZc":true,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1067,"arm":"臂弩手","jns":[1024,1122,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["",1003,""]}]
+      ,
+      [{"name": "马超队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":null,"role":null},"前2":{"lie":1,"hang":1,"hero":"男主公","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"马超","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":"甄氏","role":"副2"}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":12,"bingshu":[],"desc_txt":"马超队，追击型队伍，橙色技能可换紫色下位","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1018,"arm":"骁骑兵","jns":[1010,1157,1096],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1001,"arm":"骁骑兵","jns":[1224,1077,1103],"bsWj":1003,"isZc":true,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1067,"arm":"骁骑兵","jns":[1024,1122,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["",1003,""]}]
+      ,
+      [{ "name": "乐进队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":null,"role":null},"前2":{"lie":1,"hang":1,"hero":"乐进","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"男主公","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":"甄氏","role":"副2"}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":11,"bingshu":[],"desc_txt":"第二天送乐进，橙色技能可换紫色下位","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1001,"arm":"骁骑兵","jns":[1224,1103,1077],"bsWj":1003,"isZc":true,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1052,"arm":"骁骑兵","jns":[1054,1101,1128],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1067,"arm":"骁骑兵","jns":[1024,1122,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":[1003,"",""]}]
+    ,
+    [{"name": "刘备赵云张飞队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":"赵云","role":"副2"},"前2":{"lie":1,"hang":1,"hero":"张飞","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"刘备","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":null,"role":null}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":19,"bingshu":[],"desc_txt":"开10级地特化队伍","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1003,"arm":"飞熊军","jns":[1002,1122,1075],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1016,"arm":"羽林骁骑","jns":[1035,1104,1103],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1017,"arm":"白马义从","jns":[1012,1131,1087],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+    ,
+    [{"name": "桃园队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":"刘备","role":"副2"},"前2":{"lie":1,"hang":1,"hero":"张飞","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"关羽","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":null,"role":null}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":20,"bingshu":[],"desc_txt":"桃园枪兵队伍，开10级地特化队伍","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1007,"arm":"大戟士","jns":[1053,1111,1077],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1016,"arm":"青州兵","jns":[1035,1104,1103],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1003,"arm":"白毦兵","jns":[1002,1122,1075],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+    ,
+    [{"name": "虎卫队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":"曹操","role":"副2"},"前2":{"lie":1,"hang":1,"hero":"许褚","role":"主"},"前3":{"lie":1,"hang":2,"hero":"典韦","role":"副1"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":null,"role":null}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":19,"bingshu":[],"desc_txt":"虎卫队伍，开10级地特化队伍","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1028,"arm":"丹阳精兵","jns":[1061,1072,1128],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1029,"arm":"钩镶锐士","jns":[1029,1118,1126],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1004,"arm":"荆楚勇士","jns":[1041,1075,1125],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+    ,
+    [{"name": "赵云进阶队",
+      "id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":"甄氏","role":"副2"},"前2":{"lie":1,"hang":1,"hero":"刘备","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"赵云","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":null,"role":null}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":16,"bingshu":[],"desc_txt":"赵云进阶版队伍，没刘备可主公拜师。","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1017,"arm":"白马义从","jns":[1012,1131,1087],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1003,"arm":"羽林骁骑","jns":[1002,1126,1123],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1067,"arm":"羽林骁骑","jns":[1024,1130,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+    ,
+    [{"name": "马超乐进队",
+      "id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":"刘备","role":"副1"},"前2":{"lie":1,"hang":1,"hero":"乐进","role":"副2"},"前3":{"lie":1,"hang":2,"hero":"马超","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":null,"role":null}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":18,"bingshu":[],"desc_txt":"马超乐进版，马超可换赵云，没刘备可主公拜师。","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1018,"arm":"虎豹骑","jns":[1010,1102,1117],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1003,"arm":"羽林骁骑","jns":[1002,1075,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1052,"arm":"羽林骁骑","jns":[1054,1103,1077],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+  ,
+      [{"name": "袁绍召唤队","id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":"鲍三娘","role":"副2"},"前2":{"lie":1,"hang":1,"hero":"张角","role":"副1"},"前3":{"lie":1,"hang":2,"hero":"袁绍","role":"主"},"后1":{"lie":0,"hang":0,"hero":null,"role":null},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":null,"role":null}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":17,"bingshu":[],"desc_txt":"召唤型队伍，战斗回合会比较长","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1022,"arm":"荆楚勇士","jns":[1005,1118,1103],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1021,"arm":"丹阳精兵","jns":[1007,1106,1122],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1064,"arm":"刀牌手","jns":[1056,1077,1078],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+   ,
+   [{"id":"","arm":"","tag":{"前1":{"lie":1,"hang":0,"hero":null,"role":null},"前2":{"lie":1,"hang":1,"hero":"孙坚","role":"副1"},"前3":{"lie":1,"hang":2,"hero":null,"role":null},"后1":{"lie":0,"hang":0,"hero":"小乔","role":"副2"},"后2":{"lie":0,"hang":1,"hero":null,"role":null},"后3":{"lie":0,"hang":2,"hero":"孙策","role":"主"}},"game":"sgzwdtx","title":"","author":"","season":"s1","t_cost":16,"bingshu":[],"desc_txt":"吴国枪兵队伍","i_secret":0,"i_verify":0,"img_list":[],"team_data":[{"bf":["","",""],"wj":1026,"arm":"校刀武卫","jns":[1003,1080,1103],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1050,"arm":"青州兵","jns":[1021,1098,1116],"bsWj":null,"isZc":false,"star":0,"armShiXing":""},{"bf":["","",""],"wj":1065,"arm":"白毦兵","jns":[1064,1125,1122],"bsWj":null,"isZc":false,"star":0,"armShiXing":""}],"team_point":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"team_master":["","",""]}]
+   
+    ]
+    }
+  ]
+}
