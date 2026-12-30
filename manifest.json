@@ -9,7 +9,7 @@
     "<project>/.codex/skills/sgzwdtx-codex-skill/"
   ],
   "file_count": 67,
-  "total_bytes": 1059794,
+  "total_bytes": 1055690,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -49,8 +49,8 @@
     },
     {
       "path": "AGENTS.md",
-      "size": 14346,
-      "sha256": "a0eebd0e991bed56fabc8abb3aea942c87a1ecd954fd96854e212e9fb73fbf4d"
+      "size": 14190,
+      "sha256": "a0e56c8f78c963084f4818b4e5113e8c174dc3c32a86c7f262ebc23449a10590"
     },
     {
       "path": "assets/output_template.md",
@@ -109,8 +109,8 @@
     },
     {
       "path": "data/account/current_plans/plan_15h_44s_3t_altB.json",
-      "size": 3141,
-      "sha256": "233327f2c020b0f1bfc1abae39a83849ba502774d35067ff7a14453c7de2f348"
+      "size": 2960,
+      "sha256": "2e9aaf6b6e426f5803da4f911cbfae6915ebabec2184be5bc442499301b6ea77"
     },
     {
       "path": "data/account/current_plans/plan_15h_44s_3t_output.md",
@@ -129,8 +129,8 @@
     },
     {
       "path": "data/account/current_roster.json",
-      "size": 19583,
-      "sha256": "4ed27d59c5adfb9c6692ae8358876e0c8e8f2ee208083220077d1cf65916d4c0"
+      "size": 18778,
+      "sha256": "55a9c410da7b9a32c90ee82a35774146500fc9805b12710005145d98b623c402"
     },
     {
       "path": "data/account/ocr_corrections.md",
@@ -139,38 +139,38 @@
     },
     {
       "path": "data/derived/arms.csv",
-      "size": 6038,
-      "sha256": "08401a1d9f2003b98c20fa64ed959509f8012db1d3dd46718915d9a45ec673ac"
+      "size": 6004,
+      "sha256": "70dcd5af9a4ef5287edc6bc070e1171372bd56652d1ad3c6af494431fd67d7ba"
     },
     {
       "path": "data/derived/bonds.csv",
-      "size": 2576,
-      "sha256": "34f27ebf3b815dc0eab30ef39d45571d032d17349e8bc93e4c0301e10ab1879e"
+      "size": 2555,
+      "sha256": "a76b282bcf2f220649163860e0c33bb657e757b7d9858283eebaf2e6868b2ebc"
     },
     {
       "path": "data/derived/equip_skills.csv",
-      "size": 5445,
-      "sha256": "c639204c2106adf802b875b32c655dd66323096994f2c9179a37ac81f71f0b12"
+      "size": 5387,
+      "sha256": "4779b6c25847486f0a242c571f5d3c9c65fd55a5b3c02f930920f256c80e6c90"
     },
     {
       "path": "data/derived/heroes.csv",
-      "size": 14533,
-      "sha256": "0aeb72db8997ac9b1202d3db89708154ae7461520ebd2058c5c2e155ff03e165"
+      "size": 14422,
+      "sha256": "25d515628602dd4554d3abe840bc593ae11bcb958d912ca3c3279e274c287641"
     },
     {
       "path": "data/derived/lords.csv",
-      "size": 647,
-      "sha256": "19e3f29ac4c1c480d094d551bb2088ff61024b9b33d967007285d98e52981add"
+      "size": 636,
+      "sha256": "eb57dbcf46b9341dc91bfc68af1e70b849fa4a7846b1ec226b55876df338a2ea"
     },
     {
       "path": "data/derived/official_teams.csv",
-      "size": 15309,
-      "sha256": "a67773576e9e54d4b9c00f07a1a87c9518ccad110924a770cccebad37ec13f49"
+      "size": 15265,
+      "sha256": "ee9e35a6b605bd0007ef6e98651ba3ff1270eaf522c2b1fac6220f49222cedfa"
     },
     {
       "path": "data/derived/skills.csv",
-      "size": 58380,
-      "sha256": "b384e9c9c8b836c2597eda56c3547b2ca57d88b750cee78457ceca9f1b35a9e9"
+      "size": 58152,
+      "sha256": "38d37f82f112332821bdd34fdd8f770ca50d8c1e185873fdb8d5f07abc9bb837"
     },
     {
       "path": "data/raw/settings.json",
@@ -234,8 +234,8 @@
     },
     {
       "path": "knowledge/battle_kernel_v0.4.md",
-      "size": 15908,
-      "sha256": "ba47a294eaf73ef499285bafbbed38bce55cdfc538c7aad7c69816ed18581c4c"
+      "size": 15658,
+      "sha256": "b198e31c748e86ebbbad51de67f393ba0cfdfc9701ef89fb06737ece5b1a8e4d"
     },
     {
       "path": "knowledge/battle_kernel_v0.5.md",
@@ -244,8 +244,8 @@
     },
     {
       "path": "knowledge/data_catalog.md",
-      "size": 117055,
-      "sha256": "4bf9dcbd3253fb6b7c01ba704ae5def529465053e31e13fd8d895b7db877c2b2"
+      "size": 116408,
+      "sha256": "fffb1f872f17c00bddb5051860d0ecf40436a7e6f7c4d9bc24db78e2fdef74f8"
     },
     {
       "path": "knowledge/kernel_current.txt",
@@ -269,8 +269,8 @@
     },
     {
       "path": "ledger/claims.json",
-      "size": 27570,
-      "sha256": "866c686ac6cb7008dbd1b6d717321e6862a908bba0e09916733cef81a3294747"
+      "size": 26828,
+      "sha256": "307fc8f6c2769b5d73265601e85765410d983fd1ceb1163ecc8a9681d92ac389"
     },
     {
       "path": "README.md",
@@ -279,13 +279,13 @@
     },
     {
       "path": "samples/sample_01_zhaoyun_machao_zhen_vs_shoujun.md",
-      "size": 5208,
-      "sha256": "345039979ca27803161d749cd79223640d2ee72d0e399f671d5de580b867e0e7"
+      "size": 5116,
+      "sha256": "31382018bc78f06b733c90f2b69927358b72c333e82749e740017270f768cec1"
     },
     {
       "path": "samples/sample_02_partial_xuchu_vs_lv7.md",
-      "size": 1657,
-      "sha256": "6fc994816ad4bf7d5e9374ad894bd324ac76bd3917362588d910bee4ab9b82e2"
+      "size": 1631,
+      "sha256": "63f98f918e27d2c6bd656a3254db71b85fb550e6ac87f4a1bcedd0fa842088fd"
     },
     {
       "path": "samples/sample_03_xuchu_sunjian_guojia_vs_lv7.md",
@@ -329,13 +329,13 @@
     },
     {
       "path": "tools/calc.py",
-      "size": 6722,
-      "sha256": "a3fb4bb6abe1b0eb9cb2941d9d78cc9c0ebb286495910483878c33b5e42905c3"
+      "size": 6584,
+      "sha256": "b87185b36424800207d0c7029db7f48e06c6d2c79c5ae29494e39b05711c7fa5"
     },
     {
       "path": "tools/collect_rounds.py",
-      "size": 2867,
-      "sha256": "4e07512c368d96c570585723e35461c00fb1de874a4cc63387ba31a764c2c47f"
+      "size": 2780,
+      "sha256": "73d0a29d6f5e9e5a802c2de074c05134bdfc30111dc20971d96f67f12ef578ea"
     },
     {
       "path": "tools/ocr_to_md.py",
@@ -344,8 +344,8 @@
     },
     {
       "path": "tools/pc_capture.py",
-      "size": 3410,
-      "sha256": "89481e144e0a65193883d2b77d83debdb8763e0730960f19790c55c2429c6e67"
+      "size": 3320,
+      "sha256": "8772d383065a58e0eff316da0988f3fe77474b2b0fbad717d5ce6a73aa4ac151"
     },
     {
       "path": "tools/pc_control.py",
@@ -354,8 +354,8 @@
     },
     {
       "path": "tools/query.py",
-      "size": 12023,
-      "sha256": "ae2a844cab2771c8f080253b0528c1dca7ba1bf352a4c14b8c46936fdd17ff82"
+      "size": 11760,
+      "sha256": "1fe7b4d6b5cff5ac0d835a21f0098410d0bd9fdc232a2c2cb4eb015a3fcde8e8"
     },
     {
       "path": "tools/stitch_rounds.py",
@@ -364,8 +364,8 @@
     },
     {
       "path": "tools/verify_output.py",
-      "size": 6637,
-      "sha256": "e2bffa6f6066392373147fda2839c3013bc56c8b70bdbbfa82f096773c48fe51"
+      "size": 6517,
+      "sha256": "e7417717568443ba41f3741b41f26a376c71b1e9d275a970057d1482be08b16d"
     }
   ],
   "mentor_analysis": "data/account/current_plans/answer_master_mentor.md",
