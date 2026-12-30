@@ -7,7 +7,7 @@
 User 级（所有项目可用，推荐）：
 
 ```bash
-git clone <本仓库URL> ~/.codex/skills/sgzwdtx-codex-skill
+git clone https://github.com/yips8011/slg-wdtx.git ~/.codex/skills/sgzwdtx-codex-skill
 cd ~/.codex/skills/sgzwdtx-codex-skill
 python smoke_test.py
 ```
@@ -15,7 +15,7 @@ python smoke_test.py
 Windows PowerShell：
 
 ```powershell
-git clone <本仓库URL> "$HOME\.codex\skills\sgzwdtx-codex-skill"
+git clone https://github.com/yips8011/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-codex-skill"
 cd "$HOME\.codex\skills\sgzwdtx-codex-skill"
 python smoke_test.py
 ```

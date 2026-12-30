@@ -9,7 +9,7 @@
     "<project>/.codex/skills/sgzwdtx-codex-skill/"
   ],
   "file_count": 67,
-  "total_bytes": 1055690,
+  "total_bytes": 1042643,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -224,8 +224,8 @@
     },
     {
       "path": "INSTALL_CODEX.md",
-      "size": 5452,
-      "sha256": "7a96b506142bfaacfddbd2ea0cc85ef5e32581484e5a189b85936103f74d4b51"
+      "size": 5504,
+      "sha256": "8604eef6c75a6a405041c44dd65f86143a11941564e630d28e11dd81d647ffbf"
     },
     {
       "path": "knowledge/battle_engine_spec.md",
@@ -274,8 +274,8 @@
     },
     {
       "path": "README.md",
-      "size": 6633,
-      "sha256": "32c4eb4b4a83753925af40e05516d761699ba5f88048fd8c8f6ade2ba3712471"
+      "size": 6685,
+      "sha256": "ca713a41246b18054203910d61ab92805c427bae2d854cf642b672de1a7e2d07"
     },
     {
       "path": "samples/sample_01_zhaoyun_machao_zhen_vs_shoujun.md",
@@ -309,8 +309,8 @@
     },
     {
       "path": "SKILL.md",
-      "size": 19923,
-      "sha256": "d4b7b2bf6f20a90cb381f717dea8406e571fcdeb457eda036cbaa2f8596769d5"
+      "size": 19932,
+      "sha256": "a21702e0acaba1302835f337a2233b48986b92066c17f6757da4c14d2675ad15"
     },
     {
       "path": "smoke_test.py",
