@@ -165,12 +165,13 @@ input[type="search"] { min-width: 230px; }
 .self-skill { font-size: 14px; color: var(--text-dim); margin: 9px 0 12px; }
 .self-skill b { color: var(--text); font-weight: 600; }
 .apt-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
-.apt { text-align: center; font-size: 14px; padding: 4px 0; border-radius: 6px; background: #f5efe3; }
-.apt small { display: block; color: inherit; font-size: 12px; opacity: .85; }
-.apt.r3 { color: #8a5a10; background: var(--gold-soft); border: 1px solid var(--line-strong); font-weight: 600; }
-.apt.r2 { color: var(--jade); background: var(--jade-soft); border: 1px solid #c3ddd7; }
-.apt.r1 { color: var(--text-dim); }
-.apt.r0 { color: #a99b86; opacity: .8; }
+.apt { text-align: center; font-size: 14px; padding: 4px 0; border-radius: 6px; background: #f5efe3; border: 1px solid transparent; }
+.apt small { display: block; color: inherit; font-size: 12px; opacity: .9; }
+/* 适性配色参考游戏内兵种标签：优=橙、良=紫、凡=蓝、无=灰 */
+.apt.r3 { color: #b4621a; background: #fff3e0; border-color: #e3a25c; font-weight: 700; }
+.apt.r2 { color: #7b4aa8; background: #f4ecfb; border-color: #c7ace6; font-weight: 600; }
+.apt.r1 { color: #3a7e9f; background: #eaf4f9; border-color: #a6cde0; }
+.apt.r0 { color: #8d8578; background: #efece6; border-color: #d6cfc1; opacity: 1; }
 .hero-add {
   margin-top: 12px; width: 100%; padding: 7px; border-radius: 7px;
   border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--crimson);
