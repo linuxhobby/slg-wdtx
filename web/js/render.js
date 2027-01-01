@@ -1,0 +1,229 @@
+/* 页面渲染 */
+import { $, APT_KEY, CODEX_CATS, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
+import { S } from './state.js';
+import { effectiveSelf, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
+import { checkPlan } from './validator.js';
+import { armModal, heroModal, modal, skillModal } from './modals.js';
+
+export function switchTab(tab) {
+  S.tab = tab;
+  document.querySelectorAll('.tab-btn').forEach((b) => {
+    const on = b.dataset.tab === tab;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-selected', String(on));
+  });
+  ['pool', 'builder', 'codex', 'rules'].forEach((t) => { $('tab-' + t).hidden = t !== tab; });
+}
+
+export function renderPoolStats() {
+  const m = S.roster.meta, b = m.book_count || {};
+  const stats = [
+    [m.owned_hero_count, 'S 级武将'],
+    [m.owned_skill_count, '可学战法'],
+    [m.skill_grade_counts.S + ' / ' + m.skill_grade_counts.A, 'S / A 分布'],
+    [Object.values(b).reduce((a, c) => a + c, 0), '本兵书'],
+  ];
+  $('poolStats').innerHTML = stats.map(([v, k]) =>
+    `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('');
+  $('poolBadge').textContent = `${m.owned_hero_count} 将 · ${m.owned_skill_count} 战法 · ${m.cap} 御`;
+  const d = S.roster.diff_from_20261229;
+  $('poolNotice').innerHTML =
+    `<b>来源</b>：${esc(m.source)}　｜　<b>等级</b>：笔记未给武将/战法等级，均按未知处理。<br>` +
+    `<b>较 2026-12-29 批次</b>：新增 ${d.added_heroes.length} 将 / ${d.added_skills.length} 战法，消失 ${d.removed_heroes.length} 将 / ${d.removed_skills.length} 战法` +
+    `（按名称计，含「男主公→主公」记法变更；实际新增 10 名、消失 5 名武将）；` +
+    `旧方案（v2 两队、南蛮三才阵等）已失效并归档。<br>` +
+    `<b>口径校正</b>：${(m.user_confirmed || []).concat(m.discrepancies || []).map(esc).join('；')}`;
+}
+
+export function renderHeroes() {
+  const q = $('heroSearch').value.trim().toLowerCase();
+  const list = S.roster.owned_heroes
+    .map((x) => S.H.get(x.name))
+    .filter(Boolean)
+    .filter((h) => S.camp === '全部' || (S.camp === '主' ? h.country === '群' && h.unit_cost === 3 : h.country === S.camp))
+    .filter((h) => !q || h.name.toLowerCase().includes(q) ||
+      (h.selfskill && h.selfskill.name.toLowerCase().includes(q)) ||
+      (lordSelf(h.name) || '').toLowerCase().includes(q));
+  $('heroCount').textContent = `(${list.length} / ${S.roster.owned_heroes.length})`;
+  $('heroGrid').innerHTML = list.map((h) => `
+    <div class="hero-card" data-hero="${esc(h.name)}">
+      <div class="hero-top">
+        <div class="hero-avatar">${esc(h.name[0])}</div>
+        <div>
+          <div class="hero-name">${esc(h.name)} <span class="tag cost">${h.unit_cost}御</span></div>
+          <div class="hero-sub">${esc(h.country)} · ${esc(h.archetype)}</div>
+        </div>
+      </div>
+      <div class="self-skill">${lordSelf(h.name) ? '当前专长' : '自带'} <b>${esc(effectiveSelf(h.name).name)}</b>${lordSelf(h.name) ? ' · 师承赵云' : ''}</div>
+      <div class="apt-row">${Object.keys(APT_KEY).map((k) =>
+        `<div class="apt ${RANK_CLASS[h.apt[k]]}">${k}<small>${h.apt[k]}</small></div>`).join('')}</div>
+      <button class="hero-add" data-add="${esc(h.name)}">加入配队 →</button>
+    </div>
+  `).join('');
+}
+
+export function renderSkills() {
+  const q = $('skillSearch').value.trim().toLowerCase();
+  const list = S.roster.owned_skills
+    .map((x) => S.SK.get(x.name))
+    .filter(Boolean)
+    .filter((s) => S.skillType === '全部' || s.type === S.skillType)
+    .filter((s) => !q || (s.name + ' ' + s.type + ' ' + (s.effect || []).join(' ') + ' ' + s.info)
+      .toLowerCase().includes(q));
+  const sList = list.filter((s) => s.quality === 'S');
+  const aList = list.filter((s) => s.quality === 'A');
+  const card = (s) => `
+    <div class="skill-card" data-skill="${esc(s.name)}">
+      <div class="row"><span class="name">${esc(s.name)}</span>${gradeTag(s.quality)}</div>
+      <div class="meta">${esc(fmtMeta(s))}</div>
+      <div class="meta">${esc((s.effect || []).join(' / '))}</div>
+    </div>`;
+  $('skillCount').textContent = `(${list.length} / ${S.roster.owned_skills.length})`;
+  $('skillCountS').textContent = `(${sList.length} / 21)`;
+  $('skillCountA').textContent = `(${aList.length} / 32)`;
+  $('skillGridS').innerHTML = sList.map(card).join('') || '<p class="muted">无匹配 S 级战法</p>';
+  $('skillGridA').innerHTML = aList.map(card).join('') || '<p class="muted">无匹配 A 级战法</p>';
+}
+
+export function renderBuilder() {
+  const ownedH = ownedHeroNames();
+  const allSkills = ownedSkillNames();
+  $('slots').innerHTML = S.slots.map((slot, i) => {
+    const h = slot.hero ? S.H.get(slot.hero) : null;
+    const arms = S.game.arms.filter((a) => !h || RANK_CLASS[h.apt[a.type[0]]] !== 'r0');
+    const usedElsewhere = new Set();
+    S.slots.forEach((sl, j) => { if (j !== i) sl.skills.forEach((x) => x && usedElsewhere.add(x)); });
+    const skillOpts = (val) => `<option value="">— 未选择 —</option>` + allSkills.map((sn) => {
+      const sk = S.SK.get(sn);
+      const taken = usedElsewhere.has(sn) && sn !== val;
+      return `<option value="${esc(sn)}"${sn === val ? ' selected' : ''}${taken ? ' disabled' : ''}>${esc(sn)} ${esc(sk ? fmtMeta(sk) : '')}${taken ? '（他位已选）' : ''}</option>`;
+    }).join('');
+    return `
+      <div class="slot">
+        <div class="slot-head">
+          <h3>${i === 0 ? '一' : i === 1 ? '二' : '三'}号位</h3>
+          <label>身份 <select data-role="${i}">
+            <option value="主"${slot.role === '主' ? ' selected' : ''}>主将</option>
+            <option value="副"${slot.role === '副' ? ' selected' : ''}>副将</option>
+          </select></label>
+        </div>
+        <div class="field"><label>武将（${esc(h ? h.country + ' · ' + h.unit_cost + '御' : '从当前卡池选择')}）</label>
+          <select data-hero="${i}"><option value="">— 未选择 —</option>${ownedH.map((n) => {
+            const x = S.H.get(n);
+            return `<option value="${esc(n)}"${n === slot.hero ? ' selected' : ''}>${esc(n)} · ${x.unit_cost}御 · ${esc(x.country)}</option>`;
+          }).join('')}</select>
+        </div>
+        <div class="field"><label>站位（社区经验口径）</label>
+          <select data-pos="${i}">${POSITIONS.map((p) =>
+            `<option value="${p}"${p === slot.pos ? ' selected' : ''}>${p}</option>`).join('')}</select>
+        </div>
+        <div class="field"><label>兵种卡${h ? '（仅列适性准入：良/优）' : ''}</label>
+          <select data-arm="${i}"><option value="">— 未选择 —</option>${arms.map((a) => {
+            const rank = h ? h.apt[a.type[0]] : '';
+            return `<option value="${esc(a.name)}"${a.name === slot.arm ? ' selected' : ''}>${esc(a.name)}（${esc(a.type)}${a.quality}阶${rank ? ' · ' + rank : ''}）</option>`;
+          }).join('')}</select>
+        </div>
+        <div class="field"><label>可学战法 ①</label><select data-skill="${i}-0">${skillOpts(slot.skills[0])}</select></div>
+        <div class="field"><label>可学战法 ②</label><select data-skill="${i}-1">${skillOpts(slot.skills[1])}</select></div>
+        <div class="self-box">${h && lordSelf(h.name) ? '当前专长（可切换）' : '自带（不可替换）'}：<b>${esc(h ? effectiveSelf(h.name).name : '—')}</b></div>
+      </div>`;
+  }).join('');
+  renderCheck();
+}
+
+export function renderCheck(result = checkPlan()) {
+  const r = result;
+  $('costMeter').textContent = `${r.total} / ${r.cap} 御`;
+  $('costMeter').style.color = r.total > r.cap ? 'var(--red)' : 'var(--gold)';
+  const lines = [];
+  if (r.ok) lines.push('<div class="check-line ok">✓ 规则校验通过（errors 0）；兵种加成 5%/10%/20% 与站位覆盖均为社区经验口径，官方未公布公式。</div>');
+  r.errors.forEach((e) => lines.push(`<div class="check-line error">✕ ${esc(e)}</div>`));
+  r.warnings.forEach((w) => lines.push(`<div class="check-line warn">! ${esc(w)}</div>`));
+  r.info.forEach((x) => lines.push(`<div class="check-line info">· ${esc(x)}</div>`));
+  $('checkResult').innerHTML = lines.join('');
+
+  const items = [];
+  S.slots.forEach((m, i) => {
+    const h = m.hero ? S.H.get(m.hero) : null;
+    const es = h ? effectiveSelf(h.name) : null;
+    if (es) {
+      items.push(`<div class="detail-item"><b>${esc(h.name)} · ${lordSelf(h.name) ? '当前专长' : '自带'} ${esc(es.name)}</b> ${esc(fmtMeta(es))}<br><span class="muted">${esc(es.info)}</span></div>`);
+    }
+    m.skills.filter(Boolean).forEach((sn) => {
+      const sk = S.SK.get(sn);
+      if (sk) items.push(`<div class="detail-item"><b>${i + 1}号位 · ${esc(sk.name)}</b> ${esc(fmtMeta(sk))}<br><span class="muted">${esc(sk.info)}</span></div>`);
+    });
+  });
+  $('builderDetail').innerHTML = items.length ? items.join('') : '选择武将与战法后，这里展示官方元数据与原文。';
+}
+
+function buildCodexRows() {
+  const q = $('codexSearch').value.trim().toLowerCase();
+  switch (S.codexCat) {
+    case 'heroes':
+      return S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
+        .map((x) => ({ name: x.name, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
+    case 'skills':
+      return S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
+        .map((x) => ({ name: x.name, tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
+    case 'arms':
+      return S.game.arms.filter((x) => !q || (x.name + x.type + (x.trait1_desc || '') + (x.trait2_desc || '')).toLowerCase().includes(q))
+        .map((x) => ({ name: x.name, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
+    case 'bonds':
+      return S.game.bonds.filter((x) => !q || (x.name + x.info + x.members.join('')).toLowerCase().includes(q))
+        .map((x) => ({ name: x.name, tags: [x.members.length + '人'], desc: x.info, fn: () => modal(esc(x.name), `<div class="info-text"><h4>成员</h4>${esc(x.members.join('、'))}</div><div class="info-text" style="margin-top:10px"><h4>效果原文</h4>${esc(x.info)}</div>`) }));
+    case 'equip':
+      return S.game.equip.filter((x) => !q || (x.name + x.type + x.effect).toLowerCase().includes(q))
+        .map((x) => ({ name: x.name, tags: [x.type], desc: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
+    case 'lords':
+      return S.game.lords.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
+        .map((x) => ({ name: x.name, tags: [x.country, x.unit_cost + '御'], desc: '自带 ' + (x.selfskill ? x.selfskill.name : '—'), fn: () => heroModal(x.name) }));
+    default:
+      return [];
+  }
+}
+
+export function renderCodex() {
+  $('codexTabs').innerHTML = CODEX_CATS.map(([k, label]) =>
+    `<button class="pill${S.codexCat === k ? ' active' : ''}" data-codex="${k}">${label} (${S.game.meta.counts[k]})</button>`).join('');
+  const rows = buildCodexRows();
+  rows.forEach((r, i) => { r._i = i; });
+  $('codexList').innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-row" data-codex-idx="${r._i}">
+      <div class="codex-main">
+        <b>${esc(r.name)}</b>
+        ${(r.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}
+        ${r.owned ? '<span class="tag owned">已拥有</span>' : ''}
+      </div>
+      <div class="codex-desc" title="${esc(r.desc)}">${esc(r.desc)}</div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  $('codexList')._rows = rows;
+}
+
+export function renderRules() {
+  $('rulesGrid').innerHTML = `
+    <div class="rule-card"><h3>数据口径（铁律）</h3><ul>
+      <li>武将、战法、缘分、兵种、装备特技名称与数值全部来自本包 <code>data/raw/*.json</code>，禁止凭记忆补写。</li>
+      <li>官方 <code>a→b</code> 不得只写上限，不得编造 1–10 级分档。</li>
+      <li>四档可信度：<code>确定 / 高概率 / 待验证 / 不可验证</code>。</li>
+      <li>不给模拟胜率；未指定对手时不称「唯一最强」。</li>
+    </ul></div>
+    <div class="rule-card"><h3>兵种与站位（社区经验口径）</h3><ul>
+      <li>兵种加成 <b>5% / 10% / 20%</b>、同阵营齐心最多 <b>+10%</b>、站位距离矩阵均为社区经验口径，<b>官方未公布公式</b>。</li>
+      <li>档位由<b>兵种卡阶位</b>决定；适性（优/良/凡/无）只是准入条件。</li>
+      <li>基础克制环：枪→骑、骑→盾、盾→弓、弓→枪；器械被所有兵种克制。3 阶卡上几乎不存在，实战以走格/追击体系为主。</li>
+    </ul></div>
+    <div class="rule-card"><h3>配队硬约束</h3><ul>
+      <li>3 人编队、1 名主将、御值上限 <b>18</b>；同队与跨队可学战法 <b>1/1 唯一</b>。</li>
+      <li>自带战法固定不可作为可学战法分配。</li>
+      <li>兵书条件：<code>追击之书</code> 需三人皆骑兵；<code>兵势之书</code> 需三人兵种类型互不相同。</li>
+      <li>输出前必须双校验：<code>python tools/query.py check plan.json</code> → errors 0；<code>python tools/verify_output.py 输出.md</code> → ERROR 0。</li>
+    </ul></div>
+    <div class="rule-card"><h3>本地刷新与部署</h3><ul>
+      <li>数据更新后运行 <code>python tools/build_web_data.py</code> 重建 <code>web/data/*.json</code>。</li>
+      <li>完整性自检：<code>python smoke_test.py</code>。</li>
+      <li>本页为纯静态站点，可直接部署到 GitHub Pages（仓库 <code>Settings → Pages</code> 选 <code>/web</code> 或启用内置 Actions 工作流）。</li>
+      <li><b>隐私提示</b>：若仓库公开，当前账号卡池与差异记录将随网页公开；介意请使用私有仓库或仅部署官方图鉴数据。</li>
+    </ul></div>
+  `;
+}
