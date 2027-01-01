@@ -1,15 +1,15 @@
 {
   "name": "sgzwdtx-codex-skill",
   "version": "v2.1-gh",
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "self_contained": true,
   "entry": "SKILL.md",
   "install_paths": [
     "~/.codex/skills/sgzwdtx-codex-skill/",
     "<project>/.codex/skills/sgzwdtx-codex-skill/"
   ],
-  "file_count": 67,
-  "total_bytes": 1042643,
+  "file_count": 72,
+  "total_bytes": 1323656,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -25,13 +25,12 @@
   "account_baseline": {
     "holder": "隋炀斋",
     "alliance": "整合运动",
-    "batch_date": "2026-12-28",
-    "owned_heroes": 17,
-    "owned_skills": 47,
+    "batch_date": "2027-01-01",
+    "owned_heroes": 22,
+    "owned_skills": 53,
     "cap": 18,
     "current_plans": [
-      "强攻校刀枪（保留）",
-      "兵势反骑阵"
+      "见 Obsidian 笔记 2027-01-01-队伍组建.md（主力五队 + 开荒两队）"
     ]
   },
   "kernel": "battle_kernel_v0.5.md",
@@ -49,8 +48,28 @@
     },
     {
       "path": "AGENTS.md",
-      "size": 14190,
-      "sha256": "a0e56c8f78c963084f4818b4e5113e8c174dc3c32a86c7f262ebc23449a10590"
+      "size": 14357,
+      "sha256": "a6f52cf50c35ec4864248a16c1240f98e02b5b1a15fe6fd3c9cf52137a2555a5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 18707,
+      "sha256": "c2802797fe1fad8ed98d33b73883c824a9c1b30b4cca966ca4da4de79de046c0"
+    },
+    {
+      "path": "INSTALL_CODEX.md",
+      "size": 5551,
+      "sha256": "3afeb49f03f9c1557662b854bbab5b2cf309ce7c1bed9c17c8dd2e7448a87210"
+    },
+    {
+      "path": "README.md",
+      "size": 8363,
+      "sha256": "dba3303e920f463f4a9ea738d3a908e1f384e8aa429568d50e35120a8e022560"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 20393,
+      "sha256": "3a680934713ae83e30d324edd5871e7f2d89bdb5032a0bd7487fe92f96259e54"
     },
     {
       "path": "assets/output_template.md",
@@ -58,14 +77,9 @@
       "sha256": "c9188540d447f930e6bd5c09b0e432877a0db4eb89e9267af43858d54f3b2f34"
     },
     {
-      "path": "CHANGELOG.md",
-      "size": 16355,
-      "sha256": "b6cd2daafebf10f538d64fb20b401a106f3033a91ba2f22a8adfd21f8f6f8831"
-    },
-    {
       "path": "data/account/account_baseline.md",
-      "size": 23627,
-      "sha256": "ae88a02023ba2738607f8893a5f451bf1803b05b93bc83b61e1fc50133482b02"
+      "size": 26315,
+      "sha256": "cbcdef7a93da30705a8142b12dddb0337555a2a8c2c370b39f6a97dd9d7483c0"
     },
     {
       "path": "data/account/current_plans/answer_2t_anti_cav.md",
@@ -129,8 +143,8 @@
     },
     {
       "path": "data/account/current_roster.json",
-      "size": 18778,
-      "sha256": "55a9c410da7b9a32c90ee82a35774146500fc9805b12710005145d98b623c402"
+      "size": 29210,
+      "sha256": "3f2c9c1607bf0cbb13a49513d269cf3ab2ccfc9b874cd5406f93c5e7a68aefad"
     },
     {
       "path": "data/account/ocr_corrections.md",
@@ -223,11 +237,6 @@
       "sha256": "906107e5fa932651728f9ca9c31a9134f524429d78d059e5f6fc09d5a779b485"
     },
     {
-      "path": "INSTALL_CODEX.md",
-      "size": 5504,
-      "sha256": "8604eef6c75a6a405041c44dd65f86143a11941564e630d28e11dd81d647ffbf"
-    },
-    {
       "path": "knowledge/battle_engine_spec.md",
       "size": 12165,
       "sha256": "a2812c485cc5597d1d530b591d2867cfd77585ea56cb6f314808ed7dec195ada"
@@ -273,11 +282,6 @@
       "sha256": "307fc8f6c2769b5d73265601e85765410d983fd1ceb1163ecc8a9681d92ac389"
     },
     {
-      "path": "README.md",
-      "size": 6685,
-      "sha256": "ca713a41246b18054203910d61ab92805c427bae2d854cf642b672de1a7e2d07"
-    },
-    {
       "path": "samples/sample_01_zhaoyun_machao_zhen_vs_shoujun.md",
       "size": 5116,
       "sha256": "31382018bc78f06b733c90f2b69927358b72c333e82749e740017270f768cec1"
@@ -308,11 +312,6 @@
       "sha256": "f97cb94658eb180604419c21d52ac6af6bf23b16b191c3aa586e37a3985505c7"
     },
     {
-      "path": "SKILL.md",
-      "size": 19932,
-      "sha256": "a21702e0acaba1302835f337a2233b48986b92066c17f6757da4c14d2675ad15"
-    },
-    {
       "path": "smoke_test.py",
       "size": 3726,
       "sha256": "6292bfc89356eccbddaf1ee71b900e98a83f404b784486b52db1a41a3012d335"
@@ -326,6 +325,11 @@
       "path": "templates/team_output.md",
       "size": 5508,
       "sha256": "c9188540d447f930e6bd5c09b0e432877a0db4eb89e9267af43858d54f3b2f34"
+    },
+    {
+      "path": "tools/build_web_data.py",
+      "size": 4231,
+      "sha256": "65bd63715dfa87cb5fdfd132fae2c2edbb073dcb2958ab3ea45c894aeba41d95"
     },
     {
       "path": "tools/calc.py",
@@ -366,6 +370,31 @@
       "path": "tools/verify_output.py",
       "size": 6517,
       "sha256": "e7417717568443ba41f3741b41f26a376c71b1e9d275a970057d1482be08b16d"
+    },
+    {
+      "path": "web/app.js",
+      "size": 29426,
+      "sha256": "4b78830cf1eeab3344b15bfd8f42a6b3aaa7406c0ed92c605c5b49935d730543"
+    },
+    {
+      "path": "web/data/game.json",
+      "size": 202572,
+      "sha256": "2e5641cbbac67e992ef22256254e1189ea8099c19819b840118c654ec557c575"
+    },
+    {
+      "path": "web/data/roster.json",
+      "size": 8642,
+      "sha256": "87d5293dd0b49474108dfe956f488090c6b3b815c6af25b88867ee3a67dcc7c9"
+    },
+    {
+      "path": "web/index.html",
+      "size": 5446,
+      "sha256": "72b9cfd62631641a53f11a118e3730ecd8e473d8cfc1a02ea4cb6c58ea43acab"
+    },
+    {
+      "path": "web/styles.css",
+      "size": 12871,
+      "sha256": "aba474d8d9d7f5f3a54e498c83db175f48a7e2c65390876a3b66cbb58b89cc02"
     }
   ],
   "mentor_analysis": "data/account/current_plans/answer_master_mentor.md",

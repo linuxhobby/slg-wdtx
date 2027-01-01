@@ -1,0 +1,460 @@
+{
+  "meta": {
+    "account_holder": "隋炀斋",
+    "alliance": "整合运动",
+    "batch_date": "2027-01-01",
+    "source": "Obsidian 笔记「008三国志.王道天下/2026-12-28-拥有的武将和战法.md」（文件更新 2027-01-01；22 名全 S 级武将 + 53 本携带战法）",
+    "cap": 18,
+    "book_count": {
+      "追击之书": 1
+    },
+    "formation_count": 0,
+    "valid_bond_count": 0,
+    "note": "当前生效卡池；已按用户明示以 Obsidian 笔记覆盖 2026-12-29 截图批次。笔记未给武将等级/战法等级，均标未知，不臆造；自带战法不在 53 本可学战法池内。",
+    "owned_hero_count": 22,
+    "owned_skill_count": 53,
+    "skill_grade_counts": {
+      "S": 21,
+      "A": 32
+    },
+    "levels_known": false,
+    "discrepancies": [
+      "主公 → 男主公（官方库名称；笔记自带写作「攻守自如（专长）」）"
+    ],
+    "user_confirmed": [
+      "法正御值 = 5（用户 2027-01-01 确认，笔记表格中 3 为笔误；与官方库一致）"
+    ]
+  },
+  "owned_heroes": [
+    {
+      "name": "男主公",
+      "cost": 3,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "天命之人",
+      "note_as_written": "主公",
+      "lord_specialty": "攻守自如（专长，当前；可切换）"
+    },
+    {
+      "name": "夏侯惇",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "烈气御侮"
+    },
+    {
+      "name": "典韦",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "古之恶来"
+    },
+    {
+      "name": "荀彧",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "驱虎吞狼"
+    },
+    {
+      "name": "曹仁",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "坚若磐石"
+    },
+    {
+      "name": "乐进",
+      "cost": 5,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "先登之志"
+    },
+    {
+      "name": "曹纯",
+      "cost": 5,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "虎豹督军"
+    },
+    {
+      "name": "郭嘉",
+      "cost": 5,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "十胜十败"
+    },
+    {
+      "name": "甄氏",
+      "cost": 3,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "玉肌花貌"
+    },
+    {
+      "name": "赵云",
+      "cost": 6,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "云龙七现"
+    },
+    {
+      "name": "马云騄",
+      "cost": 6,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "云蒸龙变"
+    },
+    {
+      "name": "陈到",
+      "cost": 5,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "忠勇昭著"
+    },
+    {
+      "name": "法正",
+      "cost": 5,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "出奇制胜"
+    },
+    {
+      "name": "周瑜",
+      "cost": 7,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "焚焰照云"
+    },
+    {
+      "name": "孙策",
+      "cost": 6,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "霸王破军"
+    },
+    {
+      "name": "黄盖",
+      "cost": 6,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "苦肉计"
+    },
+    {
+      "name": "孙坚",
+      "cost": 5,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "江东猛虎"
+    },
+    {
+      "name": "张纮",
+      "cost": 5,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "谏帅诫主"
+    },
+    {
+      "name": "大乔",
+      "cost": 5,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "阵曲交鸣"
+    },
+    {
+      "name": "公孙瓒",
+      "cost": 5,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "白马驰射"
+    },
+    {
+      "name": "马腾",
+      "cost": 5,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "铁骑踏蹈"
+    },
+    {
+      "name": "蔡琰",
+      "cost": 3,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "胡笳哀歌"
+    }
+  ],
+  "owned_skills": [
+    {
+      "name": "诱敌之策",
+      "grade": "S"
+    },
+    {
+      "name": "风掣雷行",
+      "grade": "S"
+    },
+    {
+      "name": "兵不厌诈",
+      "grade": "S"
+    },
+    {
+      "name": "兵行诡道",
+      "grade": "S"
+    },
+    {
+      "name": "毒流四海",
+      "grade": "S"
+    },
+    {
+      "name": "正兵无隙",
+      "grade": "S"
+    },
+    {
+      "name": "驱侵敌后",
+      "grade": "S"
+    },
+    {
+      "name": "追击之书",
+      "grade": "S"
+    },
+    {
+      "name": "威震三军",
+      "grade": "S"
+    },
+    {
+      "name": "无坚不摧",
+      "grade": "S"
+    },
+    {
+      "name": "洞若观火",
+      "grade": "S"
+    },
+    {
+      "name": "虚实彼己",
+      "grade": "S"
+    },
+    {
+      "name": "风声鹤唳",
+      "grade": "S"
+    },
+    {
+      "name": "神机妙算",
+      "grade": "S"
+    },
+    {
+      "name": "以逸待劳",
+      "grade": "S"
+    },
+    {
+      "name": "后发制人",
+      "grade": "S"
+    },
+    {
+      "name": "流言四起",
+      "grade": "S"
+    },
+    {
+      "name": "兵以诈立",
+      "grade": "S"
+    },
+    {
+      "name": "擂鼓助威",
+      "grade": "S"
+    },
+    {
+      "name": "推波助澜",
+      "grade": "S"
+    },
+    {
+      "name": "出其不虞",
+      "grade": "S"
+    },
+    {
+      "name": "心领神会",
+      "grade": "A"
+    },
+    {
+      "name": "强袭",
+      "grade": "A"
+    },
+    {
+      "name": "怒骂恫吓",
+      "grade": "A"
+    },
+    {
+      "name": "声东击西",
+      "grade": "A"
+    },
+    {
+      "name": "挫其心志",
+      "grade": "A"
+    },
+    {
+      "name": "乘敌不虞",
+      "grade": "A"
+    },
+    {
+      "name": "以力破巧",
+      "grade": "A"
+    },
+    {
+      "name": "虚张声势",
+      "grade": "A"
+    },
+    {
+      "name": "因势而谋",
+      "grade": "A"
+    },
+    {
+      "name": "击其惰归",
+      "grade": "A"
+    },
+    {
+      "name": "烈火计",
+      "grade": "A"
+    },
+    {
+      "name": "屈人之兵",
+      "grade": "A"
+    },
+    {
+      "name": "力慑三军",
+      "grade": "A"
+    },
+    {
+      "name": "扰乱军心",
+      "grade": "A"
+    },
+    {
+      "name": "扶危救困",
+      "grade": "A"
+    },
+    {
+      "name": "鸩攻",
+      "grade": "A"
+    },
+    {
+      "name": "激流",
+      "grade": "A"
+    },
+    {
+      "name": "成竹在胸",
+      "grade": "A"
+    },
+    {
+      "name": "刚勇",
+      "grade": "A"
+    },
+    {
+      "name": "太平符兵",
+      "grade": "A"
+    },
+    {
+      "name": "哀兵必胜",
+      "grade": "A"
+    },
+    {
+      "name": "规谏",
+      "grade": "A"
+    },
+    {
+      "name": "义愤",
+      "grade": "A"
+    },
+    {
+      "name": "擒贼擒王",
+      "grade": "A"
+    },
+    {
+      "name": "驰援",
+      "grade": "A"
+    },
+    {
+      "name": "百战之师",
+      "grade": "A"
+    },
+    {
+      "name": "以牙还牙",
+      "grade": "A"
+    },
+    {
+      "name": "左右进剑",
+      "grade": "A"
+    },
+    {
+      "name": "严法典刑",
+      "grade": "A"
+    },
+    {
+      "name": "穷追不舍",
+      "grade": "A"
+    },
+    {
+      "name": "安抚军心",
+      "grade": "A"
+    },
+    {
+      "name": "游击",
+      "grade": "A"
+    }
+  ],
+  "diff_from_20261229": {
+    "added_heroes": [
+      "典韦",
+      "周瑜",
+      "夏侯惇",
+      "张纮",
+      "曹仁",
+      "曹纯",
+      "荀彧",
+      "赵云",
+      "马云騄",
+      "马腾"
+    ],
+    "removed_heroes": [
+      "孟获",
+      "左慈",
+      "李儒",
+      "许褚",
+      "黄忠"
+    ],
+    "added_skills": [
+      "以逸待劳",
+      "兵不厌诈",
+      "兵行诡道",
+      "出其不虞",
+      "后发制人",
+      "威震三军",
+      "擂鼓助威",
+      "毒流四海",
+      "洞若观火",
+      "神机妙算",
+      "虚实彼己",
+      "诱敌之策",
+      "风声鹤唳",
+      "风掣雷行",
+      "驱侵敌后"
+    ],
+    "removed_skills": [
+      "兵势之书",
+      "合军聚众",
+      "合围并击",
+      "强攻之书",
+      "救死扶伤",
+      "横扫千军",
+      "百步穿杨",
+      "落井下石",
+      "飞沙走石"
+    ],
+    "books": {
+      "before": {
+        "强攻之书": 1,
+        "追击之书": 1,
+        "兵势之书": 1
+      },
+      "after": {
+        "追击之书": 1
+      }
+    }
+  },
+  "related_note": "Obsidian 笔记「008三国志.王道天下/2027-01-01-队伍组建.md」另载主力五队与开荒两队配置，本文件未转录；配队前按需读原笔记。"
+}

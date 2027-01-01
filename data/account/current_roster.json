@@ -2,805 +2,1267 @@
   "meta": {
     "account_holder": "隋炀斋",
     "alliance": "整合运动",
-    "batch_date": "2026-12-29",
-    "source": "2026-12-29 用户上传 14 张卡池/战法截图 + 2 张现队伍配置截图",
+    "batch_date": "2027-01-01",
+    "source": "Obsidian 笔记「008三国志.王道天下/2026-12-28-拥有的武将和战法.md」（文件更新 2027-01-01；22 名全 S 级武将 + 53 本携带战法）",
     "cap": 18,
     "book_count": {
-      "强攻之书": 1,
-      "追击之书": 1,
-      "兵势之书": 1
+      "追击之书": 1
     },
     "formation_count": 0,
     "valid_bond_count": 0,
-    "note": "当前生效卡池；勿与 52将/53战法、37橙将/54战法等历史批次混用",
-    "owned_hero_count": 17,
-    "owned_skill_count": 47,
-    "skill_levels": {
-      "10": 12,
-      "5": 6,
-      "1": 29
-    }
+    "note": "当前生效卡池；已按用户明示以 Obsidian 笔记覆盖 2026-12-29 截图批次。笔记未给武将等级/战法等级，均标未知，不臆造；自带战法不在 53 本可学战法池内。",
+    "owned_hero_count": 22,
+    "owned_skill_count": 53,
+    "skill_grade_counts": {
+      "S": 21,
+      "A": 32
+    },
+    "levels_known": false,
+    "discrepancies": [
+      "主公 → 男主公（官方库名称；笔记自带写作「攻守自如（专长）」）"
+    ],
+    "user_confirmed": [
+      "法正御值 = 5（用户 2027-01-01 确认，笔记表格中 3 为笔误；与官方库一致）"
+    ]
   },
   "owned_heroes": [
     {
-      "name": "许褚",
-      "level": 43
-    },
-    {
-      "name": "郭嘉",
-      "level": 43
-    },
-    {
-      "name": "孙坚",
-      "level": 43
-    },
-    {
-      "name": "左慈",
-      "level": 20
-    },
-    {
       "name": "男主公",
-      "level": 20
+      "cost": 3,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "天命之人",
+      "note_as_written": "主公",
+      "lord_specialty": "攻守自如（专长，当前；可切换）"
     },
     {
-      "name": "蔡琰",
-      "level": 20
+      "name": "夏侯惇",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "烈气御侮"
     },
     {
-      "name": "黄忠",
-      "level": 34
+      "name": "典韦",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "古之恶来"
     },
     {
-      "name": "法正",
-      "level": 34
+      "name": "荀彧",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "驱虎吞狼"
     },
     {
-      "name": "陈到",
-      "level": 33
-    },
-    {
-      "name": "公孙瓒",
-      "level": 22
+      "name": "曹仁",
+      "cost": 6,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "坚若磐石"
     },
     {
       "name": "乐进",
-      "level": 22
+      "cost": 5,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "先登之志"
+    },
+    {
+      "name": "曹纯",
+      "cost": 5,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "虎豹督军"
+    },
+    {
+      "name": "郭嘉",
+      "cost": 5,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "十胜十败"
     },
     {
       "name": "甄氏",
-      "level": 22
+      "cost": 3,
+      "camp": "魏",
+      "quality": "S",
+      "self_skill": "玉肌花貌"
     },
     {
-      "name": "孟获",
-      "level": 20
+      "name": "赵云",
+      "cost": 6,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "云龙七现"
+    },
+    {
+      "name": "马云騄",
+      "cost": 6,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "云蒸龙变"
+    },
+    {
+      "name": "陈到",
+      "cost": 5,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "忠勇昭著"
+    },
+    {
+      "name": "法正",
+      "cost": 5,
+      "camp": "蜀",
+      "quality": "S",
+      "self_skill": "出奇制胜"
+    },
+    {
+      "name": "周瑜",
+      "cost": 7,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "焚焰照云"
     },
     {
       "name": "孙策",
-      "level": 20
+      "cost": 6,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "霸王破军"
     },
     {
       "name": "黄盖",
-      "level": 20
+      "cost": 6,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "苦肉计"
+    },
+    {
+      "name": "孙坚",
+      "cost": 5,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "江东猛虎"
+    },
+    {
+      "name": "张纮",
+      "cost": 5,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "谏帅诫主"
     },
     {
       "name": "大乔",
-      "level": 20
+      "cost": 5,
+      "camp": "吴",
+      "quality": "S",
+      "self_skill": "阵曲交鸣"
     },
     {
-      "name": "李儒",
-      "level": 20
+      "name": "公孙瓒",
+      "cost": 5,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "白马驰射"
+    },
+    {
+      "name": "马腾",
+      "cost": 5,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "铁骑踏蹈"
+    },
+    {
+      "name": "蔡琰",
+      "cost": 3,
+      "camp": "群",
+      "quality": "S",
+      "self_skill": "胡笳哀歌"
     }
   ],
   "owned_skills": [
     {
-      "name": "救死扶伤",
-      "level": 1
+      "name": "诱敌之策",
+      "grade": "S"
     },
     {
-      "name": "落井下石",
-      "level": 1
+      "name": "风掣雷行",
+      "grade": "S"
     },
     {
-      "name": "无坚不摧",
-      "level": 1
+      "name": "兵不厌诈",
+      "grade": "S"
     },
     {
-      "name": "兵以诈立",
-      "level": 1
+      "name": "兵行诡道",
+      "grade": "S"
     },
     {
-      "name": "横扫千军",
-      "level": 1
-    },
-    {
-      "name": "飞沙走石",
-      "level": 1
+      "name": "毒流四海",
+      "grade": "S"
     },
     {
       "name": "正兵无隙",
-      "level": 1
+      "grade": "S"
     },
     {
-      "name": "兵势之书",
-      "level": 1
-    },
-    {
-      "name": "心领神会",
-      "level": 1
-    },
-    {
-      "name": "强袭",
-      "level": 1
-    },
-    {
-      "name": "挫其心志",
-      "level": 1
-    },
-    {
-      "name": "乘敌不虞",
-      "level": 1
-    },
-    {
-      "name": "以力破巧",
-      "level": 1
-    },
-    {
-      "name": "因势而谋",
-      "level": 1
-    },
-    {
-      "name": "烈火计",
-      "level": 1
-    },
-    {
-      "name": "力慑三军",
-      "level": 1
-    },
-    {
-      "name": "扰乱军心",
-      "level": 1
-    },
-    {
-      "name": "扶危救困",
-      "level": 1
-    },
-    {
-      "name": "左右进剑",
-      "level": 1
-    },
-    {
-      "name": "鸩攻",
-      "level": 1
-    },
-    {
-      "name": "百战之师",
-      "level": 1
-    },
-    {
-      "name": "以牙还牙",
-      "level": 1
-    },
-    {
-      "name": "刚勇",
-      "level": 1
-    },
-    {
-      "name": "严法典刑",
-      "level": 1
-    },
-    {
-      "name": "太平符兵",
-      "level": 1
-    },
-    {
-      "name": "哀兵必胜",
-      "level": 1
-    },
-    {
-      "name": "义愤",
-      "level": 1
-    },
-    {
-      "name": "合军聚众",
-      "level": 10
-    },
-    {
-      "name": "合围并击",
-      "level": 10
-    },
-    {
-      "name": "百步穿杨",
-      "level": 10
-    },
-    {
-      "name": "流言四起",
-      "level": 10
-    },
-    {
-      "name": "强攻之书",
-      "level": 10
-    },
-    {
-      "name": "怒骂恫吓",
-      "level": 10
-    },
-    {
-      "name": "声东击西",
-      "level": 10
-    },
-    {
-      "name": "虚张声势",
-      "level": 10
-    },
-    {
-      "name": "击其惰归",
-      "level": 10
-    },
-    {
-      "name": "驰援",
-      "level": 10
-    },
-    {
-      "name": "成竹在胸",
-      "level": 10
-    },
-    {
-      "name": "规谏",
-      "level": 10
+      "name": "驱侵敌后",
+      "grade": "S"
     },
     {
       "name": "追击之书",
-      "level": 5
+      "grade": "S"
     },
     {
-      "name": "安抚军心",
-      "level": 5
+      "name": "威震三军",
+      "grade": "S"
     },
     {
-      "name": "屈人之兵",
-      "level": 5
+      "name": "无坚不摧",
+      "grade": "S"
     },
     {
-      "name": "游击",
-      "level": 5
+      "name": "洞若观火",
+      "grade": "S"
     },
     {
-      "name": "穷追不舍",
-      "level": 5
+      "name": "虚实彼己",
+      "grade": "S"
     },
     {
-      "name": "擒贼擒王",
-      "level": 5
+      "name": "风声鹤唳",
+      "grade": "S"
+    },
+    {
+      "name": "神机妙算",
+      "grade": "S"
+    },
+    {
+      "name": "以逸待劳",
+      "grade": "S"
+    },
+    {
+      "name": "后发制人",
+      "grade": "S"
+    },
+    {
+      "name": "流言四起",
+      "grade": "S"
+    },
+    {
+      "name": "兵以诈立",
+      "grade": "S"
+    },
+    {
+      "name": "擂鼓助威",
+      "grade": "S"
     },
     {
       "name": "推波助澜",
-      "level": 1
+      "grade": "S"
+    },
+    {
+      "name": "出其不虞",
+      "grade": "S"
+    },
+    {
+      "name": "心领神会",
+      "grade": "A"
+    },
+    {
+      "name": "强袭",
+      "grade": "A"
+    },
+    {
+      "name": "怒骂恫吓",
+      "grade": "A"
+    },
+    {
+      "name": "声东击西",
+      "grade": "A"
+    },
+    {
+      "name": "挫其心志",
+      "grade": "A"
+    },
+    {
+      "name": "乘敌不虞",
+      "grade": "A"
+    },
+    {
+      "name": "以力破巧",
+      "grade": "A"
+    },
+    {
+      "name": "虚张声势",
+      "grade": "A"
+    },
+    {
+      "name": "因势而谋",
+      "grade": "A"
+    },
+    {
+      "name": "击其惰归",
+      "grade": "A"
+    },
+    {
+      "name": "烈火计",
+      "grade": "A"
+    },
+    {
+      "name": "屈人之兵",
+      "grade": "A"
+    },
+    {
+      "name": "力慑三军",
+      "grade": "A"
+    },
+    {
+      "name": "扰乱军心",
+      "grade": "A"
+    },
+    {
+      "name": "扶危救困",
+      "grade": "A"
+    },
+    {
+      "name": "鸩攻",
+      "grade": "A"
     },
     {
       "name": "激流",
-      "level": 1
-    }
-  ],
-  "current_teams": [
-    {
-      "name": "现队1",
-      "issues": [
-        "许褚 优·藤甲兵 惧火硬伤（打 8 级地第二队有火必触发）"
-      ],
-      "members": [
-        {
-          "hero": "许褚",
-          "role": "主",
-          "arm": "藤甲兵",
-          "skills": [
-            "怒骂恫吓",
-            "安抚军心"
-          ],
-          "skill_levels": [
-            10,
-            10,
-            10
-          ]
-        },
-        {
-          "hero": "孙坚",
-          "role": "副",
-          "arm": "先登死士",
-          "skills": [
-            "成竹在胸",
-            "横扫千军"
-          ],
-          "skill_levels": [
-            10,
-            10,
-            10
-          ]
-        },
-        {
-          "hero": "郭嘉",
-          "role": "副",
-          "arm": "虎贲卫",
-          "skills": [
-            "规谏",
-            "流言四起"
-          ],
-          "skill_levels": [
-            10,
-            10,
-            10
-          ]
-        }
-      ]
+      "grade": "A"
     },
     {
-      "name": "现队2",
-      "issues": [
-        "全 2 阶紫兵",
-        "无兵书",
-        "无稳定承伤与稳定治疗",
-        "五维 64"
-      ],
-      "members": [
-        {
-          "hero": "黄忠",
-          "role": "主",
-          "arm": "长枪兵",
-          "skills": [
-            "合围并击",
-            "无坚不摧"
-          ],
-          "skill_levels": [
-            10,
-            10,
-            9
-          ]
-        },
-        {
-          "hero": "法正",
-          "role": "副",
-          "arm": "长枪兵",
-          "skills": [
-            "严法典刑",
-            "扶危救困"
-          ],
-          "skill_levels": [
-            10,
-            10,
-            10
-          ]
-        },
-        {
-          "hero": "陈到",
-          "role": "副",
-          "arm": "铁戟兵",
-          "skills": [
-            "穷追不舍",
-            "刚勇"
-          ],
-          "skill_levels": [
-            10,
-            10,
-            10
-          ]
-        }
-      ]
+      "name": "成竹在胸",
+      "grade": "A"
     },
     {
-      "name": "现队3",
-      "issues": [
-        "1 阶轻骑",
-        "3 个可学槽空置",
-        "战法等级 1–5 级",
-        "士气 4（乘区约 ×0.328）",
-        "五维 76"
-      ],
-      "members": [
-        {
-          "hero": "公孙瓒",
-          "role": "主",
-          "arm": "轻骑兵",
-          "skills": [
-            "百战之师"
-          ],
-          "skill_levels": [
-            5,
-            1
-          ]
-        },
-        {
-          "hero": "乐进",
-          "role": "副",
-          "arm": "轻骑兵",
-          "skills": [
-            "太平符兵"
-          ],
-          "skill_levels": [
-            4,
-            1
-          ]
-        },
-        {
-          "hero": "甄氏",
-          "role": "副",
-          "arm": "轻骑兵",
-          "skills": [
-            "鸩攻"
-          ],
-          "skill_levels": [
-            10,
-            1
-          ]
-        }
-      ]
+      "name": "刚勇",
+      "grade": "A"
+    },
+    {
+      "name": "太平符兵",
+      "grade": "A"
+    },
+    {
+      "name": "哀兵必胜",
+      "grade": "A"
+    },
+    {
+      "name": "规谏",
+      "grade": "A"
+    },
+    {
+      "name": "义愤",
+      "grade": "A"
+    },
+    {
+      "name": "擒贼擒王",
+      "grade": "A"
+    },
+    {
+      "name": "驰援",
+      "grade": "A"
+    },
+    {
+      "name": "百战之师",
+      "grade": "A"
+    },
+    {
+      "name": "以牙还牙",
+      "grade": "A"
+    },
+    {
+      "name": "左右进剑",
+      "grade": "A"
+    },
+    {
+      "name": "严法典刑",
+      "grade": "A"
+    },
+    {
+      "name": "穷追不舍",
+      "grade": "A"
+    },
+    {
+      "name": "安抚军心",
+      "grade": "A"
+    },
+    {
+      "name": "游击",
+      "grade": "A"
     }
   ],
-  "recommended_plan": {
-    "file": "current_plans/plan_15h_44s_3t.json",
-    "output": "current_plans/plan_15h_44s_3t_output.md",
-    "scores": [
-      89,
-      84,
-      85
+  "current_teams": [],
+  "related_note": "Obsidian 笔记「008三国志.王道天下/2027-01-01-队伍组建.md」另载主力五队与开荒两队配置，本文件未转录；配队前按需读原笔记。",
+  "diff_from_20261229": {
+    "added_heroes": [
+      "典韦",
+      "周瑜",
+      "夏侯惇",
+      "张纮",
+      "曹仁",
+      "曹纯",
+      "荀彧",
+      "赵云",
+      "马云騄",
+      "马腾"
     ],
-    "check": "query.py check errors 0 / warnings 0；verify_output.py ERROR 0 / WARN 36",
-    "teams": [
+    "removed_heroes": [
+      "孟获",
+      "左慈",
+      "李儒",
+      "许褚",
+      "黄忠"
+    ],
+    "added_skills": [
+      "以逸待劳",
+      "兵不厌诈",
+      "兵行诡道",
+      "出其不虞",
+      "后发制人",
+      "威震三军",
+      "擂鼓助威",
+      "毒流四海",
+      "洞若观火",
+      "神机妙算",
+      "虚实彼己",
+      "诱敌之策",
+      "风声鹤唳",
+      "风掣雷行",
+      "驱侵敌后"
+    ],
+    "removed_skills": [
+      "兵势之书",
+      "合军聚众",
+      "合围并击",
+      "强攻之书",
+      "救死扶伤",
+      "横扫千军",
+      "百步穿杨",
+      "落井下石",
+      "飞沙走石"
+    ],
+    "books": {
+      "before": {
+        "强攻之书": 1,
+        "追击之书": 1,
+        "兵势之书": 1
+      },
+      "after": {
+        "追击之书": 1
+      }
+    }
+  },
+  "archived_20261229": {
+    "current_teams": [
       {
-        "name": "虎卫先登盾",
+        "name": "现队1",
+        "issues": [
+          "许褚 优·藤甲兵 惧火硬伤（打 8 级地第二队有火必触发）"
+        ],
         "members": [
           {
             "hero": "许褚",
             "role": "主",
-            "pos": "行2前",
-            "arm": "先登死士",
-            "point": "全武力",
+            "arm": "藤甲兵",
             "skills": [
               "怒骂恫吓",
               "安抚军心"
+            ],
+            "skill_levels": [
+              10,
+              10,
+              10
             ]
           },
           {
             "hero": "孙坚",
             "role": "副",
-            "pos": "行1前",
-            "arm": "钩镶锐士",
-            "point": "全武力",
+            "arm": "先登死士",
             "skills": [
               "成竹在胸",
               "横扫千军"
+            ],
+            "skill_levels": [
+              10,
+              10,
+              10
             ]
           },
           {
             "hero": "郭嘉",
             "role": "副",
-            "pos": "行2后",
             "arm": "虎贲卫",
-            "point": "全智力",
             "skills": [
               "规谏",
               "流言四起"
+            ],
+            "skill_levels": [
+              10,
+              10,
+              10
             ]
           }
         ]
       },
       {
-        "name": "强攻校刀枪",
+        "name": "现队2",
+        "issues": [
+          "全 2 阶紫兵",
+          "无兵书",
+          "无稳定承伤与稳定治疗",
+          "五维 64"
+        ],
         "members": [
           {
             "hero": "黄忠",
             "role": "主",
-            "pos": "行2后",
-            "arm": "校刀武卫",
-            "point": "全武力",
+            "arm": "长枪兵",
             "skills": [
-              "强攻之书",
-              "合围并击"
+              "合围并击",
+              "无坚不摧"
+            ],
+            "skill_levels": [
+              10,
+              10,
+              9
             ]
           },
           {
             "hero": "法正",
             "role": "副",
-            "pos": "行2前",
-            "arm": "虎卫军",
-            "point": "全智力",
+            "arm": "长枪兵",
             "skills": [
               "严法典刑",
               "扶危救困"
+            ],
+            "skill_levels": [
+              10,
+              10,
+              10
             ]
           },
           {
             "hero": "陈到",
             "role": "副",
-            "pos": "行1前",
-            "arm": "青州兵",
-            "point": "全武力",
+            "arm": "铁戟兵",
             "skills": [
-              "左右进剑",
+              "穷追不舍",
               "刚勇"
+            ],
+            "skill_levels": [
+              10,
+              10,
+              10
             ]
           }
         ]
       },
       {
-        "name": "白马追击骑",
+        "name": "现队3",
+        "issues": [
+          "1 阶轻骑",
+          "3 个可学槽空置",
+          "战法等级 1–5 级",
+          "士气 4（乘区约 ×0.328）",
+          "五维 76"
+        ],
         "members": [
           {
             "hero": "公孙瓒",
             "role": "主",
-            "pos": "行1前",
-            "arm": "白马义从",
-            "point": "全武力",
+            "arm": "轻骑兵",
             "skills": [
-              "追击之书",
               "百战之师"
+            ],
+            "skill_levels": [
+              5,
+              1
             ]
           },
           {
             "hero": "乐进",
             "role": "副",
-            "pos": "行2前",
-            "arm": "凉州铁骑",
-            "point": "全武力",
+            "arm": "轻骑兵",
             "skills": [
-              "穷追不舍",
-              "以力破巧"
+              "太平符兵"
+            ],
+            "skill_levels": [
+              4,
+              1
             ]
           },
           {
             "hero": "甄氏",
             "role": "副",
-            "pos": "行2后",
-            "arm": "飞熊军",
-            "point": "全智力",
+            "arm": "轻骑兵",
             "skills": [
-              "鸩攻",
-              "合军聚众"
+              "鸩攻"
+            ],
+            "skill_levels": [
+              10,
+              1
             ]
           }
         ]
       }
-    ]
-  },
-  "alternative_plan_B": {
-    "file": "current_plans/plan_15h_44s_3t_altB.json",
-    "note": "郭嘉与左慈对调，18 本战法完全相同；十胜十败点杀残血 vs 三才道法全体治疗驱散，未指定对手时不能断言唯一最强"
-  },
-  "p0_actions": [
-    "许褚 藤甲兵 → 先登死士，去惧火硬伤",
-    "第3队士气由 4 恢复至 100 附近，战法等级 1–5 级拉满",
-    "42/32 级六人上 3 阶橙兵；22 级三人先上 2 阶紫骑"
-  ],
-  "mentor_analysis": {
-    "file": "current_plans/answer_master_mentor.md",
-    "mechanism": "亲密度10级解锁；主公继承师傅属性/御值/阵营/进阶数/缘分/兵种适性/自带战法；师傅未获得时继承80%属性（以游戏内面板为准）",
-    "missing_one_bonds": {
-      "江东二乔": "小乔",
-      "虎卫双雄": "典韦",
-      "英雄美人": "孙策",
-      "义之所从": "赵云"
-    },
-    "ranking": [
-      {
-        "master": "曹操",
-        "score": 91,
-        "team": "许褚/郭嘉/主公(曹操位)",
-        "tag": "纯强度第一·全魏超世盾"
-      },
-      {
-        "master": "典韦",
-        "score": 86,
-        "team": "许褚/郭嘉/主公(典韦位)",
-        "tag": "缘分补齐第一·虎卫双雄"
-      },
-      {
-        "master": "诸葛亮",
-        "score": 84,
-        "team": "黄忠/法正/主公(诸葛亮位)",
-        "tag": "泛用容错·全蜀锦囊枪"
-      },
-      {
-        "master": "张飞",
-        "score": 81,
-        "team": "黄忠/法正/主公(张飞位)",
-        "tag": "全蜀咆哮枪"
-      },
-      {
-        "master": "小乔",
-        "score": 74,
-        "team": "孙坚/大乔/主公(小乔位)",
-        "tag": "江东二乔"
-      },
-      {
-        "master": "赵云",
-        "score": 55,
-        "team": "公孙瓒/乐进/主公(赵云位)",
-        "tag": "义之所从"
-      }
     ],
-    "check": "六套拜师等价代理方案 query.py check errors 0 / warnings 0；verify_output.py ERROR 0 / WARN 15",
-    "to_verify": [
-      "80%属性折算基准",
-      "拜师是否覆盖主公专长天命之人"
-    ]
-  },
-  "sunce_addition": {
-    "date": "2026-12-28",
-    "file": "current_plans/answer_sunce.md",
-    "bond": "英雄美人（孙策+大乔）自然成立：全队武力、速度+10",
-    "selfskill": "霸王破军（指挥·100%·射3·全体）",
-    "best_team": "S2 全吴英雄美人枪：孙策/孙坚/大乔，16/18御，85分",
-    "mentor_target_unchanged": "仍拜师曹操（全魏超世盾 91 分），无需拜师孙策",
-    "comparison": {
-      "S2_全吴枪": 85,
-      "S3_双缘分枪": 80,
-      "S1_追击骑": 73,
-      "原白马追击骑": 81
-    },
-    "key_point": "大乔全速度加点（阵曲交鸣两段效果均受速度影响）",
-    "check": "三套候选 query.py check errors 0 / warnings 0；verify_output.py ERROR 0 / WARN 4"
-  },
-  "anti_cav_plan": {
-    "file": "current_plans/answer_2t_anti_cav.md",
-    "date": "2026-12-29",
-    "context": "对面全是骑兵，原全盾队（许褚/孙坚/郭嘉）持续被吃克制；保留黄忠/法正/陈到队",
-    "team_A": "强攻校刀枪（黄忠/法正/陈到，16/18御，78分，保留三人不动；提分靠35级3阶橙枪、士气60→100、补兵）",
-    "team_B": "兵势反骑阵（许褚/孙策/大乔，17/18御，91分；三兵种互不相同+兵势之书+英雄美人；割裂/震慑/计穷/挑衅反骑链）",
-    "new_resources": {
-      "heroes": [
-        "黄盖"
+    "recommended_plan": {
+      "file": "current_plans/plan_15h_44s_3t.json",
+      "output": "current_plans/plan_15h_44s_3t_output.md",
+      "scores": [
+        89,
+        84,
+        85
       ],
-      "skills": [
-        "落井下石",
-        "正兵无隙",
-        "兵势之书"
-      ]
-    },
-    "check": "两队 query.py check errors 0 / warnings 0、射程全 6/6；verify_output.py ERROR 0 / WARN 6"
-  },
-  "teamA_upgrade": {
-    "file": "current_plans/answer_teamA_upgrade.md",
-    "date": "2026-12-29",
-    "intent": "拆掉其他队战法，全库 47 本重新分配，优先提升陈到队（黄忠/法正/陈到）",
-    "changes": [
-      "黄忠 声东击西→百步穿杨（被动100% 自身增伤16%→32%）",
-      "法正 虚张声势→流言四起（指挥100% 前3回合群体割裂35%→70%，受智力影响，克走格）",
-      "队B大乔 流言四起拆走→改带 虚张声势/合军聚众"
-    ],
-    "team_A_final": {
-      "黄忠": [
-        "百步穿杨",
-        "合围并击"
-      ],
-      "法正": [
-        "规谏",
-        "流言四起"
-      ],
-      "陈到": [
-        "强攻之书",
-        "驰援"
-      ]
-    },
-    "team_B_final": {
-      "许褚": [
-        "兵势之书",
-        "怒骂恫吓"
-      ],
-      "孙策": [
-        "成竹在胸",
-        "击其惰归"
-      ],
-      "大乔": [
-        "虚张声势",
-        "合军聚众"
-      ]
-    },
-    "scores": {
-      "team_A": 87,
-      "team_A_before": 78,
-      "team_B": 89,
-      "team_B_before": 91,
-      "total": 176,
-      "total_before": 169
-    },
-    "check": "两队 query.py check errors 0 / warnings 0、射程全 6/6；verify_output.py ERROR 0 / WARN 6；六本队A战法均10级满级",
-    "deliverables": [
-      "E:/workbuddy/2026-12-24-18-28-46/两队配置.json",
-      "E:/workbuddy/2026-12-24-18-28-46/两队配置卡.md"
-    ]
-  },
-  "huanggai_best_single": {
-    "file": "current_plans/answer_huanggai_best_single.md",
-    "plan": "current_plans/plan_huanggai_best_single.json",
-    "scope": "单队最强/连穿，不考虑其他队伍适配、不考虑武将等级；不与当前生效 v2 两队同时上阵（战法跨队冲突）",
-    "team": {
-      "name": "苦肉三才阵",
-      "members": {
-        "左慈": {
-          "role": "主",
-          "pos": "行2前",
-          "arm": "虎贲卫",
-          "point": "全智力",
-          "skills": [
-            "兵势之书",
-            "规谏"
+      "check": "query.py check errors 0 / warnings 0；verify_output.py ERROR 0 / WARN 36",
+      "teams": [
+        {
+          "name": "虎卫先登盾",
+          "members": [
+            {
+              "hero": "许褚",
+              "role": "主",
+              "pos": "行2前",
+              "arm": "先登死士",
+              "point": "全武力",
+              "skills": [
+                "怒骂恫吓",
+                "安抚军心"
+              ]
+            },
+            {
+              "hero": "孙坚",
+              "role": "副",
+              "pos": "行1前",
+              "arm": "钩镶锐士",
+              "point": "全武力",
+              "skills": [
+                "成竹在胸",
+                "横扫千军"
+              ]
+            },
+            {
+              "hero": "郭嘉",
+              "role": "副",
+              "pos": "行2后",
+              "arm": "虎贲卫",
+              "point": "全智力",
+              "skills": [
+                "规谏",
+                "流言四起"
+              ]
+            }
           ]
         },
-        "黄盖": {
-          "role": "副",
-          "pos": "行1前",
-          "arm": "锦帆义卒",
-          "point": "全统率",
-          "skills": [
-            "驰援",
-            "怒骂恫吓"
+        {
+          "name": "强攻校刀枪",
+          "members": [
+            {
+              "hero": "黄忠",
+              "role": "主",
+              "pos": "行2后",
+              "arm": "校刀武卫",
+              "point": "全武力",
+              "skills": [
+                "强攻之书",
+                "合围并击"
+              ]
+            },
+            {
+              "hero": "法正",
+              "role": "副",
+              "pos": "行2前",
+              "arm": "虎卫军",
+              "point": "全智力",
+              "skills": [
+                "严法典刑",
+                "扶危救困"
+              ]
+            },
+            {
+              "hero": "陈到",
+              "role": "副",
+              "pos": "行1前",
+              "arm": "青州兵",
+              "point": "全武力",
+              "skills": [
+                "左右进剑",
+                "刚勇"
+              ]
+            }
           ]
         },
-        "郭嘉": {
-          "role": "副",
-          "pos": "行2后",
-          "arm": "飞熊军",
-          "point": "全智力",
-          "skills": [
-            "合军聚众",
-            "流言四起"
+        {
+          "name": "白马追击骑",
+          "members": [
+            {
+              "hero": "公孙瓒",
+              "role": "主",
+              "pos": "行1前",
+              "arm": "白马义从",
+              "point": "全武力",
+              "skills": [
+                "追击之书",
+                "百战之师"
+              ]
+            },
+            {
+              "hero": "乐进",
+              "role": "副",
+              "pos": "行2前",
+              "arm": "凉州铁骑",
+              "point": "全武力",
+              "skills": [
+                "穷追不舍",
+                "以力破巧"
+              ]
+            },
+            {
+              "hero": "甄氏",
+              "role": "副",
+              "pos": "行2后",
+              "arm": "飞熊军",
+              "point": "全智力",
+              "skills": [
+                "鸩攻",
+                "合军聚众"
+              ]
+            }
           ]
         }
-      }
+      ]
     },
-    "score": 88,
-    "check": "query.py check errors 0 / warnings 0, 射程全 6/6; verify_output.py ERROR 0 / WARN 22(机制词白名单盲区)",
-    "alt_without_huanggai": "左慈主/郭嘉/法正，16/18御，兵势之书成立，query.py check 0 errors / 0 warnings"
-  },
-  "best_single_team": {
-    "file": "current_plans/answer_best_single_team.md",
-    "plan": "current_plans/plan_best_single_team.json",
-    "battle_review": "samples/sample_05_seven_battles_review.md",
-    "in_game_actual": "用户游戏内实际仍在用旧版 v1 队A（黄忠 老当益壮/合围并击/强袭；法正 出奇制胜/强攻之书/驰援；陈到 忠勇昭著/规谏/流言四起），7场2胜5负，未同步 v2 或新方案",
-    "team": {
-      "name": "南蛮三才阵",
-      "members": {
-        "孟获": {
-          "role": "主",
-          "pos": "行2前",
-          "arm": "校刀武卫",
-          "point": "全武力",
-          "skills": [
-            "兵势之书",
-            "驰援"
-          ]
-        },
-        "左慈": {
-          "role": "副",
-          "pos": "行1前",
-          "arm": "虎贲卫",
-          "point": "全智力",
-          "skills": [
-            "规谏",
-            "合军聚众"
-          ]
-        },
-        "郭嘉": {
-          "role": "副",
-          "pos": "行2后",
-          "arm": "飞熊军",
-          "point": "全智力",
-          "skills": [
-            "流言四起",
-            "严法典刑"
-          ]
-        }
-      }
+    "alternative_plan_B": {
+      "file": "current_plans/plan_15h_44s_3t_altB.json",
+      "note": "郭嘉与左慈对调，18 本战法完全相同；十胜十败点杀残血 vs 三才道法全体治疗驱散，未指定对手时不能断言唯一最强"
     },
-    "score": 91,
-    "check": "query.py check errors 0 / warnings 0, 18/18御, 射程全6/6; verify_output.py ERROR 0 / WARN 11",
-    "notes": "用户要求不规定武将战法、不考虑统御值与等级；本队即使恢复18御与35级门槛亦合规。放弃上一轮黄盖方案，因孟获主将输出上限更高且左慈副将带虎贲卫可完整触发护卫主将条款"
-  },
-  "lord_unlock_20261230": {
-    "all_10_specialties": true,
-    "mentor_options": [
-      "关羽",
-      "刘备"
+    "p0_actions": [
+      "许褚 藤甲兵 → 先登死士，去惧火硬伤",
+      "第3队士气由 4 恢复至 100 附近，战法等级 1–5 级拉满",
+      "42/32 级六人上 3 阶橙兵；22 级三人先上 2 阶紫骑"
     ],
-    "stack_rule": "pending K55",
-    "source": "用户 2026-12-30 明示"
+    "mentor_analysis": {
+      "file": "current_plans/answer_master_mentor.md",
+      "mechanism": "亲密度10级解锁；主公继承师傅属性/御值/阵营/进阶数/缘分/兵种适性/自带战法；师傅未获得时继承80%属性（以游戏内面板为准）",
+      "missing_one_bonds": {
+        "江东二乔": "小乔",
+        "虎卫双雄": "典韦",
+        "英雄美人": "孙策",
+        "义之所从": "赵云"
+      },
+      "ranking": [
+        {
+          "master": "曹操",
+          "score": 91,
+          "team": "许褚/郭嘉/主公(曹操位)",
+          "tag": "纯强度第一·全魏超世盾"
+        },
+        {
+          "master": "典韦",
+          "score": 86,
+          "team": "许褚/郭嘉/主公(典韦位)",
+          "tag": "缘分补齐第一·虎卫双雄"
+        },
+        {
+          "master": "诸葛亮",
+          "score": 84,
+          "team": "黄忠/法正/主公(诸葛亮位)",
+          "tag": "泛用容错·全蜀锦囊枪"
+        },
+        {
+          "master": "张飞",
+          "score": 81,
+          "team": "黄忠/法正/主公(张飞位)",
+          "tag": "全蜀咆哮枪"
+        },
+        {
+          "master": "小乔",
+          "score": 74,
+          "team": "孙坚/大乔/主公(小乔位)",
+          "tag": "江东二乔"
+        },
+        {
+          "master": "赵云",
+          "score": 55,
+          "team": "公孙瓒/乐进/主公(赵云位)",
+          "tag": "义之所从"
+        }
+      ],
+      "check": "六套拜师等价代理方案 query.py check errors 0 / warnings 0；verify_output.py ERROR 0 / WARN 15",
+      "to_verify": [
+        "80%属性折算基准",
+        "拜师是否覆盖主公专长天命之人"
+      ]
+    },
+    "sunce_addition": {
+      "date": "2026-12-28",
+      "file": "current_plans/answer_sunce.md",
+      "bond": "英雄美人（孙策+大乔）自然成立：全队武力、速度+10",
+      "selfskill": "霸王破军（指挥·100%·射3·全体）",
+      "best_team": "S2 全吴英雄美人枪：孙策/孙坚/大乔，16/18御，85分",
+      "mentor_target_unchanged": "仍拜师曹操（全魏超世盾 91 分），无需拜师孙策",
+      "comparison": {
+        "S2_全吴枪": 85,
+        "S3_双缘分枪": 80,
+        "S1_追击骑": 73,
+        "原白马追击骑": 81
+      },
+      "key_point": "大乔全速度加点（阵曲交鸣两段效果均受速度影响）",
+      "check": "三套候选 query.py check errors 0 / warnings 0；verify_output.py ERROR 0 / WARN 4"
+    },
+    "anti_cav_plan": {
+      "file": "current_plans/answer_2t_anti_cav.md",
+      "date": "2026-12-29",
+      "context": "对面全是骑兵，原全盾队（许褚/孙坚/郭嘉）持续被吃克制；保留黄忠/法正/陈到队",
+      "team_A": "强攻校刀枪（黄忠/法正/陈到，16/18御，78分，保留三人不动；提分靠35级3阶橙枪、士气60→100、补兵）",
+      "team_B": "兵势反骑阵（许褚/孙策/大乔，17/18御，91分；三兵种互不相同+兵势之书+英雄美人；割裂/震慑/计穷/挑衅反骑链）",
+      "new_resources": {
+        "heroes": [
+          "黄盖"
+        ],
+        "skills": [
+          "落井下石",
+          "正兵无隙",
+          "兵势之书"
+        ]
+      },
+      "check": "两队 query.py check errors 0 / warnings 0、射程全 6/6；verify_output.py ERROR 0 / WARN 6"
+    },
+    "teamA_upgrade": {
+      "file": "current_plans/answer_teamA_upgrade.md",
+      "date": "2026-12-29",
+      "intent": "拆掉其他队战法，全库 47 本重新分配，优先提升陈到队（黄忠/法正/陈到）",
+      "changes": [
+        "黄忠 声东击西→百步穿杨（被动100% 自身增伤16%→32%）",
+        "法正 虚张声势→流言四起（指挥100% 前3回合群体割裂35%→70%，受智力影响，克走格）",
+        "队B大乔 流言四起拆走→改带 虚张声势/合军聚众"
+      ],
+      "team_A_final": {
+        "黄忠": [
+          "百步穿杨",
+          "合围并击"
+        ],
+        "法正": [
+          "规谏",
+          "流言四起"
+        ],
+        "陈到": [
+          "强攻之书",
+          "驰援"
+        ]
+      },
+      "team_B_final": {
+        "许褚": [
+          "兵势之书",
+          "怒骂恫吓"
+        ],
+        "孙策": [
+          "成竹在胸",
+          "击其惰归"
+        ],
+        "大乔": [
+          "虚张声势",
+          "合军聚众"
+        ]
+      },
+      "scores": {
+        "team_A": 87,
+        "team_A_before": 78,
+        "team_B": 89,
+        "team_B_before": 91,
+        "total": 176,
+        "total_before": 169
+      },
+      "check": "两队 query.py check errors 0 / warnings 0、射程全 6/6；verify_output.py ERROR 0 / WARN 6；六本队A战法均10级满级",
+      "deliverables": [
+        "E:/workbuddy/2026-12-24-18-28-46/两队配置.json",
+        "E:/workbuddy/2026-12-24-18-28-46/两队配置卡.md"
+      ]
+    },
+    "huanggai_best_single": {
+      "file": "current_plans/answer_huanggai_best_single.md",
+      "plan": "current_plans/plan_huanggai_best_single.json",
+      "scope": "单队最强/连穿，不考虑其他队伍适配、不考虑武将等级；不与当前生效 v2 两队同时上阵（战法跨队冲突）",
+      "team": {
+        "name": "苦肉三才阵",
+        "members": {
+          "左慈": {
+            "role": "主",
+            "pos": "行2前",
+            "arm": "虎贲卫",
+            "point": "全智力",
+            "skills": [
+              "兵势之书",
+              "规谏"
+            ]
+          },
+          "黄盖": {
+            "role": "副",
+            "pos": "行1前",
+            "arm": "锦帆义卒",
+            "point": "全统率",
+            "skills": [
+              "驰援",
+              "怒骂恫吓"
+            ]
+          },
+          "郭嘉": {
+            "role": "副",
+            "pos": "行2后",
+            "arm": "飞熊军",
+            "point": "全智力",
+            "skills": [
+              "合军聚众",
+              "流言四起"
+            ]
+          }
+        }
+      },
+      "score": 88,
+      "check": "query.py check errors 0 / warnings 0, 射程全 6/6; verify_output.py ERROR 0 / WARN 22(机制词白名单盲区)",
+      "alt_without_huanggai": "左慈主/郭嘉/法正，16/18御，兵势之书成立，query.py check 0 errors / 0 warnings"
+    },
+    "best_single_team": {
+      "file": "current_plans/answer_best_single_team.md",
+      "plan": "current_plans/plan_best_single_team.json",
+      "battle_review": "samples/sample_05_seven_battles_review.md",
+      "in_game_actual": "用户游戏内实际仍在用旧版 v1 队A（黄忠 老当益壮/合围并击/强袭；法正 出奇制胜/强攻之书/驰援；陈到 忠勇昭著/规谏/流言四起），7场2胜5负，未同步 v2 或新方案",
+      "team": {
+        "name": "南蛮三才阵",
+        "members": {
+          "孟获": {
+            "role": "主",
+            "pos": "行2前",
+            "arm": "校刀武卫",
+            "point": "全武力",
+            "skills": [
+              "兵势之书",
+              "驰援"
+            ]
+          },
+          "左慈": {
+            "role": "副",
+            "pos": "行1前",
+            "arm": "虎贲卫",
+            "point": "全智力",
+            "skills": [
+              "规谏",
+              "合军聚众"
+            ]
+          },
+          "郭嘉": {
+            "role": "副",
+            "pos": "行2后",
+            "arm": "飞熊军",
+            "point": "全智力",
+            "skills": [
+              "流言四起",
+              "严法典刑"
+            ]
+          }
+        }
+      },
+      "score": 91,
+      "check": "query.py check errors 0 / warnings 0, 18/18御, 射程全6/6; verify_output.py ERROR 0 / WARN 11",
+      "notes": "用户要求不规定武将战法、不考虑统御值与等级；本队即使恢复18御与35级门槛亦合规。放弃上一轮黄盖方案，因孟获主将输出上限更高且左慈副将带虎贲卫可完整触发护卫主将条款"
+    },
+    "lord_unlock_20261230": {
+      "all_10_specialties": true,
+      "mentor_options": [
+        "关羽",
+        "刘备"
+      ],
+      "stack_rule": "pending K55",
+      "source": "用户 2026-12-30 明示"
+    },
+    "meta": {
+      "account_holder": "隋炀斋",
+      "alliance": "整合运动",
+      "batch_date": "2026-12-29",
+      "source": "2026-12-29 用户上传 14 张卡池/战法截图 + 2 张现队伍配置截图",
+      "cap": 18,
+      "book_count": {
+        "强攻之书": 1,
+        "追击之书": 1,
+        "兵势之书": 1
+      },
+      "formation_count": 0,
+      "valid_bond_count": 0,
+      "note": "当前生效卡池；勿与 52将/53战法、37橙将/54战法等历史批次混用",
+      "owned_hero_count": 17,
+      "owned_skill_count": 47,
+      "skill_levels": {
+        "10": 12,
+        "5": 6,
+        "1": 29
+      }
+    },
+    "owned_heroes": [
+      {
+        "name": "许褚",
+        "level": 43
+      },
+      {
+        "name": "郭嘉",
+        "level": 43
+      },
+      {
+        "name": "孙坚",
+        "level": 43
+      },
+      {
+        "name": "左慈",
+        "level": 20
+      },
+      {
+        "name": "男主公",
+        "level": 20
+      },
+      {
+        "name": "蔡琰",
+        "level": 20
+      },
+      {
+        "name": "黄忠",
+        "level": 34
+      },
+      {
+        "name": "法正",
+        "level": 34
+      },
+      {
+        "name": "陈到",
+        "level": 33
+      },
+      {
+        "name": "公孙瓒",
+        "level": 22
+      },
+      {
+        "name": "乐进",
+        "level": 22
+      },
+      {
+        "name": "甄氏",
+        "level": 22
+      },
+      {
+        "name": "孟获",
+        "level": 20
+      },
+      {
+        "name": "孙策",
+        "level": 20
+      },
+      {
+        "name": "黄盖",
+        "level": 20
+      },
+      {
+        "name": "大乔",
+        "level": 20
+      },
+      {
+        "name": "李儒",
+        "level": 20
+      }
+    ],
+    "owned_skills": [
+      {
+        "name": "救死扶伤",
+        "level": 1
+      },
+      {
+        "name": "落井下石",
+        "level": 1
+      },
+      {
+        "name": "无坚不摧",
+        "level": 1
+      },
+      {
+        "name": "兵以诈立",
+        "level": 1
+      },
+      {
+        "name": "横扫千军",
+        "level": 1
+      },
+      {
+        "name": "飞沙走石",
+        "level": 1
+      },
+      {
+        "name": "正兵无隙",
+        "level": 1
+      },
+      {
+        "name": "兵势之书",
+        "level": 1
+      },
+      {
+        "name": "心领神会",
+        "level": 1
+      },
+      {
+        "name": "强袭",
+        "level": 1
+      },
+      {
+        "name": "挫其心志",
+        "level": 1
+      },
+      {
+        "name": "乘敌不虞",
+        "level": 1
+      },
+      {
+        "name": "以力破巧",
+        "level": 1
+      },
+      {
+        "name": "因势而谋",
+        "level": 1
+      },
+      {
+        "name": "烈火计",
+        "level": 1
+      },
+      {
+        "name": "力慑三军",
+        "level": 1
+      },
+      {
+        "name": "扰乱军心",
+        "level": 1
+      },
+      {
+        "name": "扶危救困",
+        "level": 1
+      },
+      {
+        "name": "左右进剑",
+        "level": 1
+      },
+      {
+        "name": "鸩攻",
+        "level": 1
+      },
+      {
+        "name": "百战之师",
+        "level": 1
+      },
+      {
+        "name": "以牙还牙",
+        "level": 1
+      },
+      {
+        "name": "刚勇",
+        "level": 1
+      },
+      {
+        "name": "严法典刑",
+        "level": 1
+      },
+      {
+        "name": "太平符兵",
+        "level": 1
+      },
+      {
+        "name": "哀兵必胜",
+        "level": 1
+      },
+      {
+        "name": "义愤",
+        "level": 1
+      },
+      {
+        "name": "合军聚众",
+        "level": 10
+      },
+      {
+        "name": "合围并击",
+        "level": 10
+      },
+      {
+        "name": "百步穿杨",
+        "level": 10
+      },
+      {
+        "name": "流言四起",
+        "level": 10
+      },
+      {
+        "name": "强攻之书",
+        "level": 10
+      },
+      {
+        "name": "怒骂恫吓",
+        "level": 10
+      },
+      {
+        "name": "声东击西",
+        "level": 10
+      },
+      {
+        "name": "虚张声势",
+        "level": 10
+      },
+      {
+        "name": "击其惰归",
+        "level": 10
+      },
+      {
+        "name": "驰援",
+        "level": 10
+      },
+      {
+        "name": "成竹在胸",
+        "level": 10
+      },
+      {
+        "name": "规谏",
+        "level": 10
+      },
+      {
+        "name": "追击之书",
+        "level": 5
+      },
+      {
+        "name": "安抚军心",
+        "level": 5
+      },
+      {
+        "name": "屈人之兵",
+        "level": 5
+      },
+      {
+        "name": "游击",
+        "level": 5
+      },
+      {
+        "name": "穷追不舍",
+        "level": 5
+      },
+      {
+        "name": "擒贼擒王",
+        "level": 5
+      },
+      {
+        "name": "推波助澜",
+        "level": 1
+      },
+      {
+        "name": "激流",
+        "level": 1
+      }
+    ],
+    "_status": "已归档历史批次，武将/战法/方案均不适用于当前生效卡池，仅供战报复盘与历史对照"
   }
 }

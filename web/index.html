@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王道天下 · 配将台</title>
+  <meta name="description" content="《三国志：王道天下》S1 个人账号卡池、配队合规校验与官方全量数据图鉴">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">王</span>
+      <div>
+        <h1>王道天下 · 配将台</h1>
+        <p>S1 官方全量数据 × 个人账号底座</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="主导航">
+      <button class="tab-btn active" data-tab="pool" role="tab" aria-selected="true">账号卡池</button>
+      <button class="tab-btn" data-tab="builder" role="tab" aria-selected="false">配队工作台</button>
+      <button class="tab-btn" data-tab="codex" role="tab" aria-selected="false">全量图鉴</button>
+      <button class="tab-btn" data-tab="rules" role="tab" aria-selected="false">规则速查</button>
+    </nav>
+    <div class="pool-badge" id="poolBadge">加载中…</div>
+  </header>
+
+  <main id="app" class="container">
+    <div id="loading" class="loading">正在读取本地数据…</div>
+
+    <!-- 账号卡池 -->
+    <section id="tab-pool" class="panel" hidden>
+      <div class="hero-banner">
+        <div>
+          <p class="eyebrow">当前生效卡池 · 2027-01-01</p>
+          <h2>22 名 S 级武将 / 53 本可学战法</h2>
+          <p class="muted" id="poolSource">转录自 Obsidian 笔记「008三国志.王道天下 / 2026-12-28-拥有的武将和战法」；武将与战法等级未知，不臆造。</p>
+        </div>
+        <div class="stat-grid" id="poolStats"></div>
+      </div>
+
+      <div class="notice" id="poolNotice"></div>
+
+      <div class="section-head">
+        <h3>武将池 <span class="count" id="heroCount"></span></h3>
+        <div class="filters">
+          <input type="search" id="heroSearch" placeholder="搜索武将 / 自带战法" aria-label="搜索武将">
+          <div class="pills" id="campPills"></div>
+        </div>
+      </div>
+      <div class="hero-grid" id="heroGrid"></div>
+
+      <div class="section-head">
+        <h3>可学战法池 <span class="count" id="skillCount"></span></h3>
+        <div class="filters">
+          <input type="search" id="skillSearch" placeholder="搜索战法 / 效果 / 类型" aria-label="搜索战法">
+          <div class="pills" id="gradePills"></div>
+          <div class="pills" id="typePills"></div>
+        </div>
+      </div>
+      <div class="skill-grid" id="skillGrid"></div>
+    </section>
+
+    <!-- 配队工作台 -->
+    <section id="tab-builder" class="panel" hidden>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">合规校验 · 与 tools/query.py check 同口径</p>
+          <h2>配队工作台</h2>
+          <p class="muted">从当前 22 将 / 53 战法中选择三人；实时校验御值、适性、战法唯一性、兵书条件与缘分。</p>
+        </div>
+        <div class="actions">
+          <button id="btnClear" class="btn ghost">清空</button>
+          <button id="btnCopy" class="btn ghost">复制摘要</button>
+          <button id="btnExport" class="btn primary">导出 plan.json</button>
+        </div>
+      </div>
+
+      <div class="slots" id="slots"></div>
+
+      <div class="builder-bottom">
+        <div class="card check-card">
+          <div class="card-head">
+            <h3>校验结果</h3>
+            <span class="cost-meter" id="costMeter">0 / 18 御</span>
+          </div>
+          <div id="checkResult" class="check-result"></div>
+        </div>
+        <div class="card detail-card">
+          <div class="card-head"><h3>选中内容速览</h3></div>
+          <div id="builderDetail" class="muted">选择武将与战法后，这里展示官方元数据与原文。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 全量图鉴 -->
+    <section id="tab-codex" class="panel" hidden>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">官方全量数据 · 110 将 / 227 战法 / 33 兵种</p>
+          <h2>全量图鉴</h2>
+          <p class="muted">标注「已拥有」的条目即当前账号卡池；点击任意条目查看官方全文。</p>
+        </div>
+        <div class="filters">
+          <input type="search" id="codexSearch" placeholder="搜索名称 / 效果 / 原文" aria-label="搜索图鉴">
+        </div>
+      </div>
+      <div class="pills" id="codexTabs"></div>
+      <div class="codex-list" id="codexList"></div>
+    </section>
+
+    <!-- 规则速查 -->
+    <section id="tab-rules" class="panel" hidden>
+      <p class="eyebrow">口径与边界 · 数据只来自本包</p>
+      <h2>规则速查</h2>
+      <div class="rules-grid" id="rulesGrid"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button class="icon-btn" data-close="1" aria-label="关闭">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="./app.js"></script>
+</body>
+</html>

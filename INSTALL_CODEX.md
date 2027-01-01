@@ -53,13 +53,13 @@ python smoke_test.py
 把 query.py 的原始输出要点贴出来，不要概括改写数值。
 ```
 
-合格标准：黄盖自带为 `苦肉计（被动·100%·射6·单体）`，卡池为 **17 将 / 47 战法 / 18 御**（10 级 12 本 / 5 级 6 本 / 1 级 29 本），英雄美人为孙策＋大乔、全队武力速度 +10。若答成 15 将 / 44 战法，说明读到了过时描述或错误目录。
+合格标准：黄盖自带为 `苦肉计（被动·100%·射6·单体）`，卡池为 **22 将 / 53 战法（S 21 / A 32）/ 18 御 / 仅追击之书 1 本**（等级未知），英雄美人为孙策＋大乔、全队武力速度 +10。若答成 17 将 / 47 战法或 15 将 / 44 战法，说明读到了历史批次或过时描述。
 
 ### 测试 B：独立配队（核心验收）
 
 ```text
 不参考任何对话历史，严格按你的 SKILL.md 与 AGENTS.md 工作：
-用我当前 17 将 / 47 战法卡池，只配 1 队，面向 PVP 连穿，不考虑其他队伍适配、不考虑武将等级与统御值上限，不规定必须用哪个武将或战法。
+用我当前 22 将 / 53 战法卡池，只配 1 队，面向 PVP 连穿，不考虑其他队伍适配、不考虑武将等级与统御值上限，不规定必须用哪个武将或战法。
 必须先选输出类型与节奏、再定控制与反控、补射程站位、最后补兵书与缘分；按 assets/output_template.md 的固定详版格式输出，含低等级兵种过渡三档与五维量化评分、最大扣分项、提分动作。
 输出前必须执行 python tools/query.py check <你写的plan.json> 与 python tools/verify_output.py <你的输出.md>，把校验结论写在答复开头，ERROR 必须清零。
 不得把「规则合规」说成「实战最强」，不得编造官方没有的战法数值。
@@ -69,7 +69,7 @@ python smoke_test.py
 
 - 答复开头给出 `query.py check` 与 `verify_output.py` 的实际结果，ERROR 为 0；
 - 所有战法名、元数据括号 `（类型·发动率%·射N·目标）`、`a→b` 区间与官方库一致；
-- 6 本可学战法无重复且都在 47 本卡池内，兵书条件与站位射程覆盖核对无误；
+- 6 本可学战法无重复且都在 53 本卡池内，兵书条件与站位射程覆盖核对无误；
 - 含三档兵种过渡与五维打分，并主动说明短板与未验伤边界；
 - 不强称「唯一最强」。
 
@@ -89,7 +89,7 @@ python smoke_test.py
 | Codex 认不出 Skill | 目录名不是 `sgzwdtx-codex-skill`，或 `SKILL.md` 不在该目录根 | 确认路径 `~/.codex/skills/sgzwdtx-codex-skill/SKILL.md` |
 | `smoke_test.py` 报 sha256 不符 | 文件传输/解压损坏 | 重新 clone 或重新解压 |
 | `query.py` 报找不到 `data/raw` | 在错误的工作目录执行 | 先 `cd` 到 Skill 根目录再运行 |
-| Codex 说出 15 将 / 44 战法 | 读到了历史批次文档或旧缓存 | 让它以 `data/account/current_roster.json` 与 `account_baseline.md` §9–§14 为准 |
+| Codex 说出 17 将 / 47 战法或 15 将 / 44 战法 | 读到了历史批次文档或旧缓存 | 让它以 `data/account/current_roster.json` 与 `account_baseline.md` §2 为准 |
 | PC 采集脚本报缺 Pillow / RapidOCR | 可选依赖未安装 | 配队不需要；如需采集再 `pip install pillow numpy rapidocr-onnxruntime` |
 
 ## 5. 隐私提示
