@@ -53,11 +53,10 @@ export function renderHeroes() {
       <div class="hero-top">
         <div class="hero-avatar ${CAMP_CLASS[camp] || 'camp-qun'}" title="阵营：${esc(camp)}">${esc(camp)}</div>
         <div>
-          <div class="hero-name">${esc(h.name)} <span class="tag cost">${h.unit_cost}御</span></div>
-          <div class="hero-sub">${esc(h.country)} · ${esc(h.archetype)}</div>
+          <div class="hero-name">${esc(h.name)} <span class="tag cost">${h.unit_cost}御</span><span class="self-inline">${lordSelf(h.name) ? '当前专长' : '自带'} <b>${esc(effectiveSelf(h.name).name)}</b>${lordSelf(h.name) ? ' · 师承赵云' : ''}</span></div>
+          <div class="hero-sub">${esc((h.archetype || []).join(' · '))}</div>
         </div>
       </div>
-      <div class="self-skill">${lordSelf(h.name) ? '当前专长' : '自带'} <b>${esc(effectiveSelf(h.name).name)}</b>${lordSelf(h.name) ? ' · 师承赵云' : ''}</div>
       <div class="apt-row">${Object.keys(APT_KEY).map((k) =>
         `<div class="apt ${RANK_CLASS[aptMap[k]]}">${k}<small>${aptMap[k]}</small></div>`).join('')}</div>
       <button class="hero-add" data-add="${esc(h.name)}">加入配队 →</button>

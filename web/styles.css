@@ -152,8 +152,10 @@ input[type="search"] { min-width: 230px; }
 .hero-avatar.camp-wu { background: linear-gradient(160deg, #c44a3e, #9a2d25); }
 .hero-avatar.camp-qun { background: linear-gradient(160deg, #c9a04a, #96701f); }
 .hero-avatar.camp-zhu { background: linear-gradient(160deg, var(--crimson), var(--crimson-deep)); }
-.hero-name { font-size: 18px; font-weight: 650; color: var(--crimson-deep); }
-.hero-sub { font-size: 13px; color: var(--text-dim); }
+.hero-name { font-size: 18px; font-weight: 650; color: var(--crimson-deep); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; line-height: 1.45; }
+.self-inline { font-size: 15px; font-weight: 500; color: var(--text-dim); }
+.self-inline b { color: var(--text); font-weight: 650; }
+.hero-sub { font-size: 16px; color: var(--text-dim); margin-top: 4px; }
 .tag {
   display: inline-block; font-size: 15px; padding: 3px 10px; border-radius: 6px;
   background: var(--bg-soft); border: 1px solid var(--line); color: var(--text-dim);
