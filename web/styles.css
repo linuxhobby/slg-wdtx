@@ -155,7 +155,7 @@ input[type="search"] { min-width: 230px; }
 .hero-name { font-size: 18px; font-weight: 650; color: var(--crimson-deep); }
 .hero-sub { font-size: 13px; color: var(--text-dim); }
 .tag {
-  display: inline-block; font-size: 13px; padding: 2px 8px; border-radius: 5px;
+  display: inline-block; font-size: 15px; padding: 3px 10px; border-radius: 6px;
   background: var(--bg-soft); border: 1px solid var(--line); color: var(--text-dim);
 }
 .tag.cost { color: var(--gold); border-color: var(--line-strong); background: var(--gold-soft); font-weight: 600; }
@@ -185,17 +185,17 @@ input[type="search"] { min-width: 230px; }
   display: flex; align-items: center; gap: 8px; font-size: 19px; color: var(--crimson-deep);
   padding-bottom: 10px; margin-bottom: 14px; border-bottom: 2px solid var(--line-strong);
 }
-.skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
 .skill-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: 9px;
-  padding: 13px 15px; cursor: pointer; transition: .15s;
+  padding: 16px 18px; cursor: pointer; transition: .15s;
 }
 .skill-card:hover { border-color: var(--gold); background: var(--surface-2); box-shadow: var(--shadow); }
 .skill-card .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.skill-card .name { font-weight: 600; font-size: 16px; color: var(--text); }
+.skill-card .name { font-weight: 650; font-size: 20px; color: var(--text); }
 .skill-card.q-S .name { color: #b56515; }
 .skill-card.q-A .name { color: #7a4aa8; }
-.skill-card .meta { font-size: 13px; color: var(--text-dim); margin-top: 5px; }
+.skill-card .meta { font-size: 15.5px; color: var(--text-dim); margin-top: 8px; line-height: 1.55; }
 
 .btn {
   border: 1px solid var(--line-strong); border-radius: 8px; padding: 9px 16px;
