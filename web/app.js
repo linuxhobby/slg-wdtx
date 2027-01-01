@@ -10,7 +10,7 @@
   const S = {
     game: null, roster: null,
     H: new Map(), SK: new Map(), AR: new Map(),
-    tab: 'pool', camp: '全部', grade: '全部', skillType: '全部',
+    tab: 'pool', camp: '全部', skillType: '全部',
     codexCat: 'heroes',
     slots: [
       { role: '主', hero: '', pos: '行1前', arm: '', skills: ['', ''] },
@@ -154,18 +154,22 @@
     const list = S.roster.owned_skills
       .map((x) => S.SK.get(x.name))
       .filter(Boolean)
-      .filter((s) => S.grade === '全部' || s.quality === S.grade)
       .filter((s) => S.skillType === '全部' || s.type === S.skillType)
       .filter((s) => !q || (s.name + ' ' + s.type + ' ' + (s.effect || []).join(' ') + ' ' + s.info)
         .toLowerCase().includes(q));
-    $('skillCount').textContent = `(${list.length} / ${S.roster.owned_skills.length})`;
-    $('skillGrid').innerHTML = list.map((s) => `
+    const sList = list.filter((s) => s.quality === 'S');
+    const aList = list.filter((s) => s.quality === 'A');
+    const card = (s) => `
       <div class="skill-card" data-skill="${esc(s.name)}">
         <div class="row"><span class="name">${esc(s.name)}</span>${gradeTag(s.quality)}</div>
         <div class="meta">${esc(fmtMeta(s))}</div>
         <div class="meta">${esc((s.effect || []).join(' / '))}</div>
-      </div>
-    `).join('');
+      </div>`;
+    $('skillCount').textContent = `(${list.length} / ${S.roster.owned_skills.length})`;
+    $('skillCountS').textContent = `(${sList.length} / 21)`;
+    $('skillCountA').textContent = `(${aList.length} / 32)`;
+    $('skillGridS').innerHTML = sList.map(card).join('') || '<p class="muted">无匹配 S 级战法</p>';
+    $('skillGridA').innerHTML = aList.map(card).join('') || '<p class="muted">无匹配 A 级战法</p>';
   }
 
   function renderBuilder() {
@@ -468,7 +472,6 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
     $('campPills').innerHTML = CAMPS.map((c) => `<button class="pill${c === '全部' ? ' active' : ''}" data-camp="${c}">${c}</button>`).join('');
-    $('gradePills').innerHTML = ['全部', 'S', 'A'].map((g) => `<button class="pill${g === '全部' ? ' active' : ''}" data-grade="${g}">${g}</button>`).join('');
     const types = ['全部'].concat(Array.from(new Set(S.roster.owned_skills.map((n) => S.SK.get(n) && S.SK.get(n).type).filter(Boolean))));
     $('typePills').innerHTML = types.map((t) => `<button class="pill${t === '全部' ? ' active' : ''}" data-stype="${t}">${t}</button>`).join('');
 
@@ -477,12 +480,6 @@
       S.camp = b.dataset.camp;
       $('campPills').querySelectorAll('.pill').forEach((x) => x.classList.toggle('active', x === b));
       renderHeroes();
-    });
-    $('gradePills').addEventListener('click', (e) => {
-      const b = e.target.closest('[data-grade]'); if (!b) return;
-      S.grade = b.dataset.grade;
-      $('gradePills').querySelectorAll('.pill').forEach((x) => x.classList.toggle('active', x === b));
-      renderSkills();
     });
     $('typePills').addEventListener('click', (e) => {
       const b = e.target.closest('[data-stype]'); if (!b) return;
@@ -508,10 +505,10 @@
       const card = e.target.closest('[data-hero]');
       if (card) heroModal(card.dataset.hero);
     });
-    $('skillGrid').addEventListener('click', (e) => {
+    ['skillGridS', 'skillGridA'].forEach((id) => $(id).addEventListener('click', (e) => {
       const card = e.target.closest('[data-skill]');
       if (card) skillModal(card.dataset.skill);
-    });
+    }));
 
     $('slots').addEventListener('change', (e) => {
       const t = e.target;
