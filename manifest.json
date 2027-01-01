@@ -9,7 +9,7 @@
     "<project>/.codex/skills/sgzwdtx-codex-skill/"
   ],
   "file_count": 79,
-  "total_bytes": 1336220,
+  "total_bytes": 1337581,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -53,8 +53,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 21661,
-      "sha256": "3cc323e478341e43450b2f56f2dd8a097f1eac953fa0a69138558f404489f0a0"
+      "size": 22389,
+      "sha256": "3754b0d7f0352c56cbc911c92281dbd256285813f603e450650d61ab34cff4ac"
     },
     {
       "path": "INSTALL_CODEX.md",
@@ -78,8 +78,8 @@
     },
     {
       "path": "data/account/account_baseline.md",
-      "size": 27707,
-      "sha256": "1ec778c4ad32b7264871890410ee8d09e3fcfe2d9deb10dc001afabdb275687b"
+      "size": 27853,
+      "sha256": "e0e1bf6c46d26a27e79715cac99d02bfd3426121858d2edf86f84dfed2742297"
     },
     {
       "path": "data/account/current_plans/answer_2t_anti_cav.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "data/account/current_roster.json",
-      "size": 30943,
-      "sha256": "746942f1ab8dd54c1fd21de762c487db299d86e39e877ade00687efcc10a857b"
+      "size": 31048,
+      "sha256": "d43fbc4ae7b74025b2b8125713940d95fe0c97fc8bb533d68c5564ca958b4ff4"
     },
     {
       "path": "data/account/ocr_corrections.md",
@@ -383,8 +383,8 @@
     },
     {
       "path": "web/data/roster.json",
-      "size": 10553,
-      "sha256": "33d9a492332ce99be7decfd052a6f91e069b4ebe89e7e58061aa36f97ca3736d"
+      "size": 10658,
+      "sha256": "15758a885e57840bf6a7e8ed7e05af8e2cfd9066c39a44419d51e6aa1a22d143"
     },
     {
       "path": "web/index.html",
@@ -393,8 +393,8 @@
     },
     {
       "path": "web/js/actions.js",
-      "size": 2473,
-      "sha256": "edfde6f363d8dff505bf310b36502d446a6c9fff9bd40ce8e1fcc2ad0a0fd92d"
+      "size": 2513,
+      "sha256": "4bb58f3dae569c9dbe49d9fc8d296246863f0c58b1d5af75039a79d5442791ba"
     },
     {
       "path": "web/js/constants.js",
@@ -403,18 +403,18 @@
     },
     {
       "path": "web/js/data.js",
-      "size": 1233,
-      "sha256": "8a9cdf2706bede4cdb5ad3bf67ab4894128558f846eb39d6f134afa5901613ff"
+      "size": 1373,
+      "sha256": "a2806c2e26fe39524b964425cecae3e8fe83f12e07755ff69a012a4766624560"
     },
     {
       "path": "web/js/modals.js",
       "size": 4057,
-      "sha256": "12598dd47aea655664c29415d19c0a14f0cbc22455217fd164db4d4dd6835235"
+      "sha256": "e024abd479042f168b83980349743b8c330865a5f10fef86fe5e6769ed359adf"
     },
     {
       "path": "web/js/render.js",
-      "size": 14618,
-      "sha256": "cc34ac015dc1c06bc1796224779c59514a62cc5e08c9dad19d23bd68f2710e73"
+      "size": 14675,
+      "sha256": "0495c0607eb26df0420b39a97456c12e4d3f194659d5294ac3efbd56be2e402b"
     },
     {
       "path": "web/js/state.js",
@@ -423,8 +423,8 @@
     },
     {
       "path": "web/js/validator.js",
-      "size": 3370,
-      "sha256": "667ab6db546ee7a18b747f69f3b863a54787d1a4a91087a2f959a1dec142bb48"
+      "size": 3410,
+      "sha256": "dd373afb799144156df44cb9ef0e71145d3e1802ca8a4a722df41335488858bb"
     },
     {
       "path": "web/styles.css",

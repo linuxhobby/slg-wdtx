@@ -42,7 +42,7 @@ export function heroModal(name) {
   const h = S.H.get(name);
   if (!h) return;
   const owned = isOwnedHero(name);
-  const lp = h.name === '男主公' ? S.roster.lord_profile : null;
+  const lp = h.name === '女主公' ? S.roster.lord_profile : null;
   const aptMap = lp ? lp.aptitudes : h.apt;
   const apt = Object.keys(APT_KEY).map((k) =>
     `<div class="apt ${RANK_CLASS[aptMap[k]]}">${k}<small>${aptMap[k]}</small></div>`).join('');

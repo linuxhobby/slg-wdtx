@@ -1,7 +1,7 @@
 /* 配队合规校验：与 tools/query.py check 同口径 */
 import { RANK_VALUE } from './constants.js';
 import { S } from './state.js';
-import { effectiveSelf, isOwnedHero, isOwnedSkill } from './data.js';
+import { effectiveSelf, heroApt, isOwnedHero, isOwnedSkill } from './data.js';
 
 export function checkPlan() {
   const errors = [], info = [], warnings = [];
@@ -23,9 +23,10 @@ export function checkPlan() {
     if (!h) { errors.push(`${label} 尚未选择武将`); return; }
     if (!isOwnedHero(h.name)) errors.push(`${label} 武将不在卡池：${h.name}`);
     if (a) {
+      const apt = heroApt(h.name);
       const need = a.quality === 3 ? '优' : '良';
-      if (RANK_VALUE[h.apt[a.type[0]]] < RANK_VALUE[need]) {
-        errors.push(`${label} ${h.name} 带 ${a.name}（${a.quality}阶需${need}）但适性为${h.apt[a.type[0]]}`);
+      if (RANK_VALUE[apt[a.type[0]]] < RANK_VALUE[need]) {
+        errors.push(`${label} ${h.name} 带 ${a.name}（${a.quality}阶需${need}）但适性为${apt[a.type[0]]}`);
       }
     } else {
       warnings.push(`${label} 未选择兵种卡`);

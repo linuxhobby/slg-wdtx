@@ -1,6 +1,6 @@
 /* 配队操作：加入武将、导出 plan.json、复制摘要 */
 import { S } from './state.js';
-import { effectiveSelf, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
+import { effectiveSelf, heroApt, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
 import { checkPlan } from './validator.js';
 import { toast } from './modals.js';
 import { renderBuilder, switchTab } from './render.js';
@@ -12,7 +12,8 @@ export function addHeroToSlot(name) {
   const h = S.H.get(name);
   if (h) {
     S.slots[idx].arm = '';
-    const eligible = S.game.arms.filter((a) => h.apt[a.type[0]] !== '无');
+    const apt = heroApt(h.name);
+    const eligible = S.game.arms.filter((a) => apt[a.type[0]] !== '无');
     const best = eligible.find((a) => a.quality === 3) || eligible[0];
     if (best) S.slots[idx].arm = best.name;
   }

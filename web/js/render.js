@@ -1,7 +1,7 @@
 /* 页面渲染 */
 import { $, APT_KEY, CODEX_CATS, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
 import { S } from './state.js';
-import { effectiveSelf, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
+import { effectiveSelf, heroApt, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
 import { checkPlan } from './validator.js';
 import { armModal, heroModal, modal, skillModal } from './modals.js';
 
@@ -30,7 +30,7 @@ export function renderPoolStats() {
   $('poolNotice').innerHTML =
     `<b>来源</b>：${esc(m.source)}　｜　<b>等级</b>：笔记未给武将/战法等级，均按未知处理。<br>` +
     `<b>较 2026-12-29 批次</b>：新增 ${d.added_heroes.length} 将 / ${d.added_skills.length} 战法，消失 ${d.removed_heroes.length} 将 / ${d.removed_skills.length} 战法` +
-    `（按名称计，含「男主公→主公」记法变更；实际新增 10 名、消失 5 名武将）；` +
+    `（含主公由「男主公」换为「女主公」）；` +
     `旧方案（v2 两队、南蛮三才阵等）已失效并归档。<br>` +
     `<b>口径校正</b>：${(m.user_confirmed || []).concat(m.discrepancies || []).map(esc).join('；')}`;
 }
@@ -45,7 +45,9 @@ export function renderHeroes() {
       (h.selfskill && h.selfskill.name.toLowerCase().includes(q)) ||
       (lordSelf(h.name) || '').toLowerCase().includes(q));
   $('heroCount').textContent = `(${list.length} / ${S.roster.owned_heroes.length})`;
-  $('heroGrid').innerHTML = list.map((h) => `
+  $('heroGrid').innerHTML = list.map((h) => {
+    const aptMap = heroApt(h.name);
+    return `
     <div class="hero-card" data-hero="${esc(h.name)}">
       <div class="hero-top">
         <div class="hero-avatar">${esc(h.name[0])}</div>
@@ -56,10 +58,10 @@ export function renderHeroes() {
       </div>
       <div class="self-skill">${lordSelf(h.name) ? '当前专长' : '自带'} <b>${esc(effectiveSelf(h.name).name)}</b>${lordSelf(h.name) ? ' · 师承赵云' : ''}</div>
       <div class="apt-row">${Object.keys(APT_KEY).map((k) =>
-        `<div class="apt ${RANK_CLASS[h.apt[k]]}">${k}<small>${h.apt[k]}</small></div>`).join('')}</div>
+        `<div class="apt ${RANK_CLASS[aptMap[k]]}">${k}<small>${aptMap[k]}</small></div>`).join('')}</div>
       <button class="hero-add" data-add="${esc(h.name)}">加入配队 →</button>
-    </div>
-  `).join('');
+    </div>`;
+  }).join('');
 }
 
 export function renderSkills() {
@@ -90,7 +92,8 @@ export function renderBuilder() {
   const allSkills = ownedSkillNames();
   $('slots').innerHTML = S.slots.map((slot, i) => {
     const h = slot.hero ? S.H.get(slot.hero) : null;
-    const arms = S.game.arms.filter((a) => !h || RANK_CLASS[h.apt[a.type[0]]] !== 'r0');
+    const apt = h ? heroApt(h.name) : null;
+    const arms = S.game.arms.filter((a) => !apt || RANK_CLASS[apt[a.type[0]]] !== 'r0');
     const usedElsewhere = new Set();
     S.slots.forEach((sl, j) => { if (j !== i) sl.skills.forEach((x) => x && usedElsewhere.add(x)); });
     const skillOpts = (val) => `<option value="">— 未选择 —</option>` + allSkills.map((sn) => {
@@ -119,7 +122,7 @@ export function renderBuilder() {
         </div>
         <div class="field"><label>兵种卡${h ? '（仅列适性准入：良/优）' : ''}</label>
           <select data-arm="${i}"><option value="">— 未选择 —</option>${arms.map((a) => {
-            const rank = h ? h.apt[a.type[0]] : '';
+            const rank = apt ? apt[a.type[0]] : '';
             return `<option value="${esc(a.name)}"${a.name === slot.arm ? ' selected' : ''}>${esc(a.name)}（${esc(a.type)}${a.quality}阶${rank ? ' · ' + rank : ''}）</option>`;
           }).join('')}</select>
         </div>

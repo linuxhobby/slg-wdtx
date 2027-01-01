@@ -13,7 +13,7 @@ export async function loadData() {
   g.arms.forEach((a) => S.AR.set(a.name, a));
 }
 
-export const lordSelf = (name) => (name === '男主公' && S.roster.lord_profile
+export const lordSelf = (name) => (name === '女主公' && S.roster.lord_profile
   ? S.roster.lord_profile.current_specialty : null);
 
 export function effectiveSelf(name) {
@@ -26,6 +26,11 @@ export function effectiveSelf(name) {
     };
   }
   return h && h.selfskill ? h.selfskill : null;
+}
+
+export function heroApt(name) {
+  const h = S.H.get(name);
+  return lordSelf(name) ? S.roster.lord_profile.aptitudes : (h ? h.apt : {});
 }
 
 export const isOwnedHero = (name) => S.roster.owned_heroes.some((x) => x.name === name);
