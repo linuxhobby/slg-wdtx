@@ -159,8 +159,9 @@ input[type="search"] { min-width: 230px; }
   background: var(--bg-soft); border: 1px solid var(--line); color: var(--text-dim);
 }
 .tag.cost { color: var(--gold); border-color: var(--line-strong); background: var(--gold-soft); font-weight: 600; }
-.tag.s { color: #fff9ec; border-color: var(--crimson); background: linear-gradient(145deg, var(--crimson), var(--crimson-deep)); }
-.tag.a { color: var(--jade); border-color: #a9cfc8; background: var(--jade-soft); }
+/* 战法品质配色借鉴游戏内：S=橙、A=紫 */
+.tag.s { color: #fff9ec; border-color: #b56715; background: linear-gradient(145deg, #df9140, #ad6015); }
+.tag.a { color: #fff9ec; border-color: #6f439a; background: linear-gradient(145deg, #9b6ac6, #71449e); }
 .tag.owned { color: var(--jade); border-color: #a9cfc8; background: var(--jade-soft); }
 .self-skill { font-size: 14px; color: var(--text-dim); margin: 9px 0 12px; }
 .self-skill b { color: var(--text); font-weight: 600; }
@@ -192,6 +193,8 @@ input[type="search"] { min-width: 230px; }
 .skill-card:hover { border-color: var(--gold); background: var(--surface-2); box-shadow: var(--shadow); }
 .skill-card .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .skill-card .name { font-weight: 600; font-size: 16px; color: var(--text); }
+.skill-card.q-S .name { color: #b56515; }
+.skill-card.q-A .name { color: #7a4aa8; }
 .skill-card .meta { font-size: 13px; color: var(--text-dim); margin-top: 5px; }
 
 .btn {

@@ -76,7 +76,7 @@ export function renderSkills() {
   const sList = list.filter((s) => s.quality === 'S');
   const aList = list.filter((s) => s.quality === 'A');
   const card = (s) => `
-    <div class="skill-card" data-skill="${esc(s.name)}">
+    <div class="skill-card q-${esc(s.quality)}" data-skill="${esc(s.name)}">
       <div class="row"><span class="name">${esc(s.name)}</span>${gradeTag(s.quality)}</div>
       <div class="meta">${esc(fmtMeta(s))}</div>
       <div class="meta">${esc((s.effect || []).join(' / '))}</div>
