@@ -31,9 +31,11 @@
       "cost": 3,
       "camp": "群",
       "quality": "S",
-      "self_skill": "天命之人",
+      "self_skill": "攻守自如",
+      "base_specialty": "天命之人",
       "note_as_written": "主公",
-      "lord_specialty": "攻守自如（专长，当前；可切换）"
+      "lord_specialty": "攻守自如（当前；3 御档，可换全部 10 个专长）",
+      "mentor": "赵云（名将·赵云传授）"
     },
     {
       "name": "夏侯惇",
@@ -397,6 +399,29 @@
       "grade": "A"
     }
   ],
+  "lord_profile": {
+    "source": "用户 2027-01-01 上传「专长战法更换」截图（确定）",
+    "mentor": "赵云（名将·赵云传授）",
+    "current_specialty": "攻守自如",
+    "specialty_grade": "S",
+    "specialty_cost": 3,
+    "specialty_meta": "主动·50%·射5·群体",
+    "specialty_effect_lv1": "对射程5以内敌军群体（2人）造成兵刃伤害（伤害率68%），然后为自己施加1次抵御，持续1回合",
+    "specialty_effect_official": "对射程4以内敌军群体(2人)造成兵刃伤害(伤害率68%→136%)，然后为自己施加1次抵御，持续1回合（官方原文射程4，游戏内显示射程5；1级68%）",
+    "all_specialties_unlocked": true,
+    "archetype": "前阵 / 输出 / 兵刃",
+    "aptitudes": {"枪": "优", "骑": "优", "盾": "优", "弓": "优", "器": "凡"},
+    "attributes": {
+      "武力": {"value": 121.91, "grow": 1.68},
+      "智力": {"value": 97.25, "grow": 0.85},
+      "统率": {"value": 126.36, "grow": 1.84},
+      "速度": {"value": 64.16, "grow": 0.64},
+      "政治": {"value": 115.87, "grow": 1.60},
+      "魅力": {"value": 116.96, "grow": 1.60}
+    },
+    "attribute_growth_matches": "男主公官方成长（1.68/0.85/1.84/0.64/1.60/1.60）",
+    "notes": "截图同时显示「名将·赵云传授」与「攻守自如」当前专长，且将御值为 3、适性枪骑盾弓全优（攻守自如专长口径），说明拜师与换专长可并存、御值按当前专长档位而非师傅赵云 6 御；K55 此项由 pending 升级为确定（仅限本组合，80% 属性折算基准仍待验证）。"
+  },
   "current_teams": [],
   "related_note": "Obsidian 笔记「008三国志.王道天下/2027-01-01-队伍组建.md」另载主力五队与开荒两队配置，本文件未转录；配队前按需读原笔记。",
   "diff_from_20261229": {

@@ -9,7 +9,7 @@
     "<project>/.codex/skills/sgzwdtx-codex-skill/"
   ],
   "file_count": 72,
-  "total_bytes": 1323656,
+  "total_bytes": 1331503,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -53,8 +53,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 18707,
-      "sha256": "c2802797fe1fad8ed98d33b73883c824a9c1b30b4cca966ca4da4de79de046c0"
+      "size": 19881,
+      "sha256": "0b839edec7ca354b17b7bc35ea42a555275c3c3c03f92a67a2a99a3d3816e308"
     },
     {
       "path": "INSTALL_CODEX.md",
@@ -78,8 +78,8 @@
     },
     {
       "path": "data/account/account_baseline.md",
-      "size": 26315,
-      "sha256": "cbcdef7a93da30705a8142b12dddb0337555a2a8c2c370b39f6a97dd9d7483c0"
+      "size": 27707,
+      "sha256": "1ec778c4ad32b7264871890410ee8d09e3fcfe2d9deb10dc001afabdb275687b"
     },
     {
       "path": "data/account/current_plans/answer_2t_anti_cav.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "data/account/current_roster.json",
-      "size": 29210,
-      "sha256": "3f2c9c1607bf0cbb13a49513d269cf3ab2ccfc9b874cd5406f93c5e7a68aefad"
+      "size": 30943,
+      "sha256": "746942f1ab8dd54c1fd21de762c487db299d86e39e877ade00687efcc10a857b"
     },
     {
       "path": "data/account/ocr_corrections.md",
@@ -328,8 +328,8 @@
     },
     {
       "path": "tools/build_web_data.py",
-      "size": 4231,
-      "sha256": "65bd63715dfa87cb5fdfd132fae2c2edbb073dcb2958ab3ea45c894aeba41d95"
+      "size": 4283,
+      "sha256": "001d055516ed4125eacc437a170ca0153f0c0be0001b25f83a745708112d1e33"
     },
     {
       "path": "tools/calc.py",
@@ -373,8 +373,8 @@
     },
     {
       "path": "web/app.js",
-      "size": 29426,
-      "sha256": "4b78830cf1eeab3344b15bfd8f42a6b3aaa7406c0ed92c605c5b49935d730543"
+      "size": 31011,
+      "sha256": "ce25cd4f999ef13f67dac5fa6d7492ff0f99d1cba556d3e705e302aeb7f06101"
     },
     {
       "path": "web/data/game.json",
@@ -383,8 +383,8 @@
     },
     {
       "path": "web/data/roster.json",
-      "size": 8642,
-      "sha256": "87d5293dd0b49474108dfe956f488090c6b3b815c6af25b88867ee3a67dcc7c9"
+      "size": 10553,
+      "sha256": "33d9a492332ce99be7decfd052a6f91e069b4ebe89e7e58061aa36f97ca3736d"
     },
     {
       "path": "web/index.html",

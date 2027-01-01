@@ -91,6 +91,7 @@ def main():
         "meta": roster["meta"],
         "owned_heroes": roster["owned_heroes"],
         "owned_skills": roster["owned_skills"],
+        "lord_profile": roster.get("lord_profile"),
         "diff_from_20261229": roster["diff_from_20261229"],
         "related_note": roster["related_note"],
     }

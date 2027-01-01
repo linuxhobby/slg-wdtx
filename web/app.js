@@ -63,10 +63,12 @@
     const h = S.H.get(name);
     if (!h) return;
     const owned = isOwnedHero(name);
+    const lp = h.name === '男主公' ? S.roster.lord_profile : null;
+    const aptMap = lp ? lp.aptitudes : h.apt;
     const apt = Object.keys(APT_KEY).map((k) =>
-      `<div class="apt ${RANK_CLASS[h.apt[k]]}">${k}<small>${h.apt[k]}</small></div>`).join('');
-    const stats = Object.entries(h.stats).map(([k, v]) =>
-      `<div class="kv"><span>${esc(k)}</span><b>${v}</b></div>`).join('');
+      `<div class="apt ${RANK_CLASS[aptMap[k]]}">${k}<small>${aptMap[k]}</small></div>`).join('');
+    const stats = Object.entries(lp ? lp.attributes : h.stats).map(([k, v]) =>
+      `<div class="kv"><span>${esc(k)}</span><b>${typeof v === 'object' ? v.value + '(+' + v.grow + ')' : v}</b></div>`).join('');
     modal(`${esc(h.name)} ${h.country} · ${h.unit_cost}御`, `
       <div class="kv-grid">
         <div class="kv"><span>阵营 / 御值</span><b>${esc(h.country)} · ${h.unit_cost} 御</b></div>
@@ -75,12 +77,26 @@
         <div class="kv"><span>账号卡池</span><b>${owned ? '已拥有' : '未拥有'}</b></div>
       </div>
       <div class="apt-row" style="margin-bottom:14px">${apt}</div>
-      <div class="info-text" style="margin-bottom:12px"><h4>自带战法：${esc(h.selfskill ? h.selfskill.name : '—')}</h4>${
-        h.selfskill ? fmtMeta(h.selfskill) + '\n' + esc(h.selfskill.info) : '—'}</div>
+      <div class="info-text" style="margin-bottom:12px"><h4>${lp ? '当前专长（基础自带：天命之人）' : '自带战法'}：${esc(effectiveSelf(h.name).name)}</h4>${
+        fmtMeta(effectiveSelf(h.name)) + '\n' + esc(effectiveSelf(h.name).info)}</div>
       <div class="kv-grid">${stats}</div>
+      ${h.name === '男主公' && S.roster.lord_profile ? (() => {
+        const lp = S.roster.lord_profile;
+        return `<div class="info-text" style="margin-top:12px"><h4>主公当前资料（用户截图 · 确定）</h4>` +
+          `师承：${esc(lp.mentor)}　｜　当前专长：${esc(lp.current_specialty)}（${esc(lp.specialty_meta)}，${lp.specialty_cost} 御，10 专长可切换）<br>` +
+          `专长效果（游戏内显示，1 级）：${esc(lp.specialty_effect_lv1)}</div>`;
+      })() : ''}
     `);
   }
 
+  const lordSelf = (name) => (name === '男主公' && S.roster.lord_profile
+    ? S.roster.lord_profile.current_specialty : null);
+  const effectiveSelf = (name) => {
+    const h = S.H.get(name);
+    const ls = lordSelf(name);
+    if (ls) return S.SK.get(ls) || { name: ls, type: '主动', pr: 50, attack_range: 5, aims: '群体', info: S.roster.lord_profile.specialty_effect_lv1 };
+    return h && h.selfskill ? h.selfskill : null;
+  };
   const isOwnedHero = (name) => S.roster.owned_heroes.some((x) => x.name === name);
   const isOwnedSkill = (name) => S.roster.owned_skills.some((x) => x.name === name);
   const ownedHeroNames = () => S.roster.owned_heroes.map((x) => x.name);
@@ -113,7 +129,8 @@
       .filter(Boolean)
       .filter((h) => S.camp === '全部' || (S.camp === '主' ? h.country === '群' && h.unit_cost === 3 : h.country === S.camp))
       .filter((h) => !q || h.name.toLowerCase().includes(q) ||
-        (h.selfskill && h.selfskill.name.toLowerCase().includes(q)));
+        (h.selfskill && h.selfskill.name.toLowerCase().includes(q)) ||
+        (lordSelf(h.name) || '').toLowerCase().includes(q));
     $('heroCount').textContent = `(${list.length} / ${S.roster.owned_heroes.length})`;
     $('heroGrid').innerHTML = list.map((h) => `
       <div class="hero-card" data-hero="${esc(h.name)}">
@@ -124,7 +141,7 @@
             <div class="hero-sub">${esc(h.country)} · ${esc(h.archetype)}</div>
           </div>
         </div>
-        <div class="self-skill">自带 <b>${esc(h.selfskill ? h.selfskill.name : '—')}</b></div>
+        <div class="self-skill">${lordSelf(h.name) ? '当前专长' : '自带'} <b>${esc(effectiveSelf(h.name).name)}</b>${lordSelf(h.name) ? ' · 师承赵云' : ''}</div>
         <div class="apt-row">${Object.keys(APT_KEY).map((k) =>
           `<div class="apt ${RANK_CLASS[h.apt[k]]}">${k}<small>${h.apt[k]}</small></div>`).join('')}</div>
         <button class="hero-add" data-add="${esc(h.name)}">加入配队 →</button>
@@ -195,7 +212,7 @@
           </div>
           <div class="field"><label>可学战法 ①</label><select data-skill="${i}-0">${skillOpts(slot.skills[0])}</select></div>
           <div class="field"><label>可学战法 ②</label><select data-skill="${i}-1">${skillOpts(slot.skills[1])}</select></div>
-          <div class="self-box">自带（不可替换）：<b>${esc(h && h.selfskill ? h.selfskill.name : '—')}</b></div>
+          <div class="self-box">${h && lordSelf(h.name) ? '当前专长（可切换）' : '自带（不可替换）'}：<b>${esc(h ? effectiveSelf(h.name).name : '—')}</b></div>
         </div>`;
     }).join('');
     renderCheck();
@@ -240,7 +257,8 @@
         if (sk.type === '兵书') allBooks.push({ name: sn, pos: i });
       });
 
-      const names = sl.concat(h.selfskill ? [h.selfskill.name] : []);
+      const es = effectiveSelf(h.name);
+      const names = sl.concat(es ? [es.name] : []);
       const maxr = Math.max(0, ...names.map((n) => S.SK.get(n) ? S.SK.get(n).attack_range : 0));
       const cover = (S.game.posTable[m.pos] || []).filter((d) => d <= maxr).length;
       info.push(`${h.name} ${m.pos} 最大战法射程 ${maxr}，覆盖敌位 ${cover}/6`);
@@ -282,8 +300,9 @@
     const items = [];
     S.slots.forEach((m, i) => {
       const h = m.hero ? S.H.get(m.hero) : null;
-      if (h && h.selfskill) {
-        items.push(`<div class="detail-item"><b>${esc(h.name)} · 自带 ${esc(h.selfskill.name)}</b> ${esc(fmtMeta(h.selfskill))}<br><span class="muted">${esc(h.selfskill.info)}</span></div>`);
+      const es = h ? effectiveSelf(h.name) : null;
+      if (es) {
+        items.push(`<div class="detail-item"><b>${esc(h.name)} · ${lordSelf(h.name) ? '当前专长' : '自带'} ${esc(es.name)}</b> ${esc(fmtMeta(es))}<br><span class="muted">${esc(es.info)}</span></div>`);
       }
       m.skills.filter(Boolean).forEach((sn) => {
         const sk = S.SK.get(sn);
@@ -338,7 +357,8 @@
     S.slots.forEach((m, i) => {
       const h = m.hero ? S.H.get(m.hero) : null;
       if (!h) return;
-      lines.push(`${i + 1}号位 ${m.role}｜${h.name}（${h.country} ${h.unit_cost}御）${m.pos} ${m.arm || '未选兵种'}｜自带 ${h.selfskill ? h.selfskill.name : '—'}｜可学 ${m.skills.filter(Boolean).join('、') || '—'}`);
+      const es = effectiveSelf(h.name);
+      lines.push(`${i + 1}号位 ${m.role}｜${h.name}（${h.country} ${h.unit_cost}御）${m.pos} ${m.arm || '未选兵种'}｜${lordSelf(h.name) ? '当前专长' : '自带'} ${es ? es.name : '—'}｜可学 ${m.skills.filter(Boolean).join('、') || '—'}`);
     });
     r.errors.forEach((e) => lines.push('✕ ' + e));
     r.info.forEach((x) => lines.push('· ' + x));
@@ -361,7 +381,7 @@
     let rows = [];
     if (cat === 'heroes') {
       rows = S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.country, x.unit_cost + '御'], desc: '自带 ' + (x.selfskill ? x.selfskill.name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
+        .map((x) => ({ name: x.name, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     } else if (cat === 'skills') {
       rows = S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
