@@ -4,6 +4,7 @@ export const RANK_CLASS = { '优': 'r3', '良': 'r2', '凡': 'r1', '无': 'r0' }
 export const RANK_VALUE = { '无': 0, '凡': 1, '良': 2, '优': 3 };
 export const POSITIONS = ['行1前', '行1后', '行2前', '行2后', '行3前', '行3后'];
 export const CAMPS = ['全部', '主', '魏', '蜀', '吴', '群'];
+export const CAMP_CLASS = { '魏': 'camp-wei', '蜀': 'camp-shu', '吴': 'camp-wu', '群': 'camp-qun', '主': 'camp-zhu' };
 export const CODEX_CATS = [
   ['heroes', '武将'], ['skills', '战法'], ['arms', '兵种'],
   ['bonds', '缘分'], ['equip', '装备特技'], ['lords', '主公专长'],

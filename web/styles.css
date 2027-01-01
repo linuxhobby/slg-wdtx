@@ -144,8 +144,14 @@ input[type="search"] { min-width: 230px; }
 .hero-avatar {
   width: 44px; height: 44px; border-radius: 9px; display: grid; place-items: center;
   background: var(--gold-soft); border: 1px solid var(--line-strong); color: var(--crimson);
-  font-weight: 700; font-size: 20px; flex: none;
+  font-weight: 700; font-size: 20px; flex: none; color: #fff9ec; border: none;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.18), 0 2px 5px rgba(60,35,10,.18);
 }
+.hero-avatar.camp-wei { background: linear-gradient(160deg, #5a7bb8, #3a5c98); }
+.hero-avatar.camp-shu { background: linear-gradient(160deg, #56a06e, #357a50); }
+.hero-avatar.camp-wu { background: linear-gradient(160deg, #c44a3e, #9a2d25); }
+.hero-avatar.camp-qun { background: linear-gradient(160deg, #c9a04a, #96701f); }
+.hero-avatar.camp-zhu { background: linear-gradient(160deg, var(--crimson), var(--crimson-deep)); }
 .hero-name { font-size: 18px; font-weight: 650; color: var(--crimson-deep); }
 .hero-sub { font-size: 13px; color: var(--text-dim); }
 .tag {

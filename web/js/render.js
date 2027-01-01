@@ -1,7 +1,7 @@
 /* 页面渲染 */
-import { $, APT_KEY, CODEX_CATS, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
+import { $, APT_KEY, CAMP_CLASS, CODEX_CATS, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
 import { S } from './state.js';
-import { effectiveSelf, heroApt, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
+import { campOf, effectiveSelf, heroApt, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
 import { checkPlan } from './validator.js';
 import { armModal, heroModal, modal, skillModal } from './modals.js';
 
@@ -47,10 +47,11 @@ export function renderHeroes() {
   $('heroCount').textContent = `(${list.length} / ${S.roster.owned_heroes.length})`;
   $('heroGrid').innerHTML = list.map((h) => {
     const aptMap = heroApt(h.name);
+    const camp = campOf(h);
     return `
     <div class="hero-card" data-hero="${esc(h.name)}">
       <div class="hero-top">
-        <div class="hero-avatar">${esc(h.name[0])}</div>
+        <div class="hero-avatar ${CAMP_CLASS[camp] || 'camp-qun'}" title="阵营：${esc(camp)}">${esc(camp)}</div>
         <div>
           <div class="hero-name">${esc(h.name)} <span class="tag cost">${h.unit_cost}御</span></div>
           <div class="hero-sub">${esc(h.country)} · ${esc(h.archetype)}</div>

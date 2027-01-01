@@ -34,6 +34,19 @@ export function heroApt(name) {
 }
 
 export const isOwnedHero = (name) => S.roster.owned_heroes.some((x) => x.name === name);
+
+/* 阵营徽记：普通武将为魏/蜀/吴/群；主公未拜师前显示「主」，拜师后取师父阵营 */
+export function campOf(h) {
+  if (!h) return '';
+  const isLord = /主公$/.test(h.name) || (h.selfskill && h.selfskill.self === '主公');
+  if (!isLord) return h.country || '';
+  const lp = S.roster.lord_profile;
+  if (h.name === '女主公' && lp && lp.mentor) {
+    const mentor = (S.game.heroes || []).find((x) => lp.mentor.includes(x.name));
+    if (mentor && mentor.country) return mentor.country;
+  }
+  return '主';
+}
 export const isOwnedSkill = (name) => S.roster.owned_skills.some((x) => x.name === name);
 export const ownedHeroNames = () => S.roster.owned_heroes.map((x) => x.name);
 export const ownedSkillNames = () => S.roster.owned_skills.map((x) => x.name);
