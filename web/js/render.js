@@ -194,7 +194,7 @@ function buildCodexRows() {
   switch (S.codexCat) {
     case 'heroes':
       return S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     case 'skills':
       return S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, img: x.img || '', tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
