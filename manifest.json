@@ -9,7 +9,7 @@
     "<project>/.codex/skills/sgzwdtx-codex-skill/"
   ],
   "file_count": 79,
-  "total_bytes": 1339335,
+  "total_bytes": 1343379,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -48,28 +48,28 @@
     },
     {
       "path": "AGENTS.md",
-      "size": 14357,
-      "sha256": "a6f52cf50c35ec4864248a16c1240f98e02b5b1a15fe6fd3c9cf52137a2555a5"
+      "size": 14501,
+      "sha256": "cbacc12e7485e2592c0fe84bf87fc903138e4aca77660aa76e7ec0d1e698283f"
     },
     {
       "path": "CHANGELOG.md",
-      "size": 22389,
-      "sha256": "3754b0d7f0352c56cbc911c92281dbd256285813f603e450650d61ab34cff4ac"
+      "size": 23740,
+      "sha256": "fb992591f0cfaeb8f310d58f5313b1c8bac6bbaee16bb8407ea255b3963d0003"
     },
     {
       "path": "INSTALL_CODEX.md",
-      "size": 5551,
-      "sha256": "3afeb49f03f9c1557662b854bbab5b2cf309ce7c1bed9c17c8dd2e7448a87210"
+      "size": 5572,
+      "sha256": "21efba417c28668178df68e39f02e795b16c1acf955ab8f523403199f920f451"
     },
     {
       "path": "README.md",
-      "size": 8363,
-      "sha256": "dba3303e920f463f4a9ea738d3a908e1f384e8aa429568d50e35120a8e022560"
+      "size": 8462,
+      "sha256": "67501e8a099bf693a0a82b8cbc1cc421257b7f527d570f7f4f39408999459273"
     },
     {
       "path": "SKILL.md",
-      "size": 20393,
-      "sha256": "3a680934713ae83e30d324edd5871e7f2d89bdb5032a0bd7487fe92f96259e54"
+      "size": 20545,
+      "sha256": "cb2531a85ce4292f6543c5b4bd7e989fbf884502a190831a2f1f94bc1be09eb4"
     },
     {
       "path": "assets/output_template.md",
@@ -78,8 +78,8 @@
     },
     {
       "path": "data/account/account_baseline.md",
-      "size": 27853,
-      "sha256": "e0e1bf6c46d26a27e79715cac99d02bfd3426121858d2edf86f84dfed2742297"
+      "size": 28710,
+      "sha256": "6086b35611000776460b6c2bc45d2b5962afbc5f6cb051f126f47bd52b796a5a"
     },
     {
       "path": "data/account/current_plans/answer_2t_anti_cav.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "data/account/current_roster.json",
-      "size": 31048,
-      "sha256": "d43fbc4ae7b74025b2b8125713940d95fe0c97fc8bb533d68c5564ca958b4ff4"
+      "size": 31773,
+      "sha256": "28f1640e4fe7ffbbcbfd8ed58a9402ed47d59fbb1c7451c40adc5801ba53d4c0"
     },
     {
       "path": "data/account/ocr_corrections.md",
@@ -383,13 +383,13 @@
     },
     {
       "path": "web/data/roster.json",
-      "size": 10658,
-      "sha256": "15758a885e57840bf6a7e8ed7e05af8e2cfd9066c39a44419d51e6aa1a22d143"
+      "size": 11205,
+      "sha256": "658cce6cbd4ee6a1aa27ae1c4cd2be5b92d39af046f612a0a660571009984c5c"
     },
     {
       "path": "web/index.html",
-      "size": 5802,
-      "sha256": "26d1bd638e43501a8deb36ac2e87c3ea91e14ce3de27258eef1ffe4267ebe455"
+      "size": 5877,
+      "sha256": "3d480362d189db3ff90cef939dd0a957f88c26e662ada962389f4f62c7920641"
     },
     {
       "path": "web/js/actions.js",
@@ -413,8 +413,8 @@
     },
     {
       "path": "web/js/render.js",
-      "size": 14766,
-      "sha256": "87550f2b35110118b337a1e15e60382ecf393ebd644d95af3015d8cd6210617b"
+      "size": 14839,
+      "sha256": "8f0935bf8145692aeeb26d4e252e7ff5c649a9896ea585aa257a0aa8a0837a1e"
     },
     {
       "path": "web/js/state.js",

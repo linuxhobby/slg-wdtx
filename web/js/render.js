@@ -81,8 +81,9 @@ export function renderSkills() {
       <div class="meta">${esc((s.effect || []).join(' / '))}</div>
     </div>`;
   $('skillCount').textContent = `(${list.length} / ${S.roster.owned_skills.length})`;
-  $('skillCountS').textContent = `(${sList.length} / 21)`;
-  $('skillCountA').textContent = `(${aList.length} / 32)`;
+  const gc = S.roster.meta.skill_grade_counts || {};
+  $('skillCountS').textContent = `(${sList.length} / ${gc.S ?? 0})`;
+  $('skillCountA').textContent = `(${aList.length} / ${gc.A ?? 0})`;
   $('skillGridS').innerHTML = sList.map(card).join('') || '<p class="muted">无匹配 S 级战法</p>';
   $('skillGridA').innerHTML = aList.map(card).join('') || '<p class="muted">无匹配 A 级战法</p>';
 }

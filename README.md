@@ -53,7 +53,7 @@ python smoke_test.py
 | 全量可读目录 | 117 KB | `knowledge/data_catalog.md` | 109 将六维适性自带、227 战法全文、20 缘分、33 兵种、57 特技、27 状态、43 官方阵容 |
 | 快速 CSV | 7 张 | `data/derived/*.csv` | heroes / skills / arms / equip_skills / bonds / lords / official_teams |
 
-同时打包了**用户本人账号底座**（`data/account/`）：**22 将 / 53 战法 / 18 御上限 / 仅追击之书 1 本**（2027-01-01 转录自 Obsidian 笔记，等级未知）、OCR 校正表、用户偏好与纠错红线，以及 2026-12-29 历史批次的完整归档、现配置与战报诊断、v2 两队与单队主推候选等。因此 Codex 一开口就知道「这个账号有什么、该按哪套规则配、哪些批次不能混用」。
+同时打包了**用户本人账号底座**（`data/account/`）：**23 将 / 54 战法 / 18 御上限 / 追击之书 1 本 + 阵法锋矢阵 1 本**（2027-01-01 转录自 Obsidian 笔记并追加用户明示新增黄月英、锋矢阵，等级未知）、OCR 校正表、用户偏好与纠错红线，以及 2026-12-29 历史批次的完整归档、现配置与战报诊断、v2 两队与单队主推候选等。因此 Codex 一开口就知道「这个账号有什么、该按哪套规则配、哪些批次不能混用」。
 
 ## 三、其他内置能力
 
@@ -88,7 +88,7 @@ python tools/verify_output.py data/account/current_plans/answer_best_single_team
 ## 五、使用约定（给 Codex）
 
 1. 每次新会话先读 `SKILL.md` → `data/account/account_baseline.md` → `AGENTS.md`。
-2. 当前生效卡池为 **22 将 / 53 战法 / 18 御**（2027-01-01 Obsidian 笔记转录），不得与历史批次混用；用户发新卡池时以最新明示覆盖底座并提示差异。
+2. 当前生效卡池为 **23 将 / 54 战法 / 18 御**（2027-01-01 Obsidian 笔记转录并追加黄月英、锋矢阵），不得与历史批次混用；用户发新卡池时以最新明示覆盖底座并提示差异。
 3. 配将输出前必须双校验，校验结论写在答复开头；`verify_output.py` ERROR 必须为 0。
 4. 不擅自执行继承、下阵、改游戏配置；不把「规则合规」说成「实战最强」；未指定对手时须列出同级替代与验伤需求。
 5. 用户发新战报时按 `templates/battle_intake.md` 建档，并以「净损失 = 敌方累计杀 − 我方累计疗」先校验转录，再追加 `ledger/claims.json`。
@@ -97,7 +97,7 @@ python tools/verify_output.py data/account/current_plans/answer_best_single_team
 
 ## 六、网页版与 GitHub Pages 部署
 
-`web/` 是纯静态前端（无框架、无 CDN、无后端），包含四个页面：账号卡池（22 将 / 53 战法，筛选与官方全文）、配队工作台（与 `tools/query.py check` 同口径的实时合规校验，可导出 `plan.json`）、全量图鉴（110 将 / 227 战法 / 33 兵种 / 20 缘分 / 57 特技 / 10 主公专长）、规则速查。
+`web/` 是纯静态前端（无框架、无 CDN、无后端），包含四个页面：账号卡池（23 将 / 54 战法，筛选与官方全文）、配队工作台（与 `tools/query.py check` 同口径的实时合规校验，可导出 `plan.json`）、全量图鉴（110 将 / 227 战法 / 33 兵种 / 20 缘分 / 57 特技 / 10 主公专长）、规则速查。
 
 数据更新后先重建静态数据：
 
@@ -118,4 +118,4 @@ python3 -m http.server 8765 --directory web
 1. **推荐：GitHub Actions 自动部署** —— 仓库 `Settings → Pages → Build and deployment → Source` 选 **GitHub Actions**；推送到 `main` 后 `.github/workflows/deploy.yml` 会自动重建 `web/data/` 并发布，地址形如 `https://<用户名>.github.io/<仓库名>/`。
 2. **免工作流** —— `Settings → Pages → Source` 选 **Deploy from a branch**，`branch = main`、`folder = /web`；每次更新卡池后需把重建后的 `web/data/*.json` 一并提交。
 
-**隐私提示**：网页包含当前账号卡池（22 将 / 53 战法）与批次差异记录；若仓库设为 public，这些内容也会公开。介意请使用私有仓库（GitHub Pages 需 Pro/Enterprise 或内部可见性方案），或只部署官方图鉴数据。
+**隐私提示**：网页包含当前账号卡池（23 将 / 54 战法）与批次差异记录；若仓库设为 public，这些内容也会公开。介意请使用私有仓库（GitHub Pages 需 Pro/Enterprise 或内部可见性方案），或只部署官方图鉴数据。
