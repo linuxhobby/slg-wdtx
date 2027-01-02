@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 79,
-  "total_bytes": 1359846,
+  "file_count": 80,
+  "total_bytes": 1360954,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -361,6 +361,11 @@
       "path": "tools/query.py",
       "size": 11760,
       "sha256": "1fe7b4d6b5cff5ac0d835a21f0098410d0bd9fdc232a2c2cb4eb015a3fcde8e8"
+    },
+    {
+      "path": "tools/stamp_web.py",
+      "size": 1108,
+      "sha256": "917ff031c4f505bca480244d8e420b28837250a623f741b7058e4045a3629bb4"
     },
     {
       "path": "tools/stitch_rounds.py",

@@ -24,6 +24,8 @@ jobs:
           python-version: '3.11'
       - name: Build static web data
         run: python tools/build_web_data.py
+      - name: Stamp cache-busting version onto web assets
+        run: python tools/stamp_web.py "$GITHUB_SHA"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
