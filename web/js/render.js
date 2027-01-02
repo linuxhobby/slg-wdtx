@@ -299,7 +299,7 @@ export function renderCodex() {
   } else if (S.codexCat === 'equip') {
     listEl.className = 'codex-list codex-grid';
     listEl.innerHTML = rows.length ? rows.map((r) => `
-    <div class="codex-card is-equip" data-codex-idx="${r._i}">
+      <div class="codex-card is-equip equip-${({ 宝物: 'treasure', 武器: 'weapon', 甲胄: 'armor' })[r.type] || 'treasure'}" data-codex-idx="${r._i}">
       <div class="codex-card-portrait">
         <span class="codex-card-grade"><span class="tag equip-type">${esc(r.type)}</span></span>
         <div class="equip-cover">
