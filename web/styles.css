@@ -518,6 +518,15 @@ input[type="search"] { min-width: 230px; }
 .codex-card-head.skill-head { align-items: center; }
 .codex-card-head.skill-head b { font-size: 19px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .codex-card-meta { font-size: 13px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.codex-card.is-equip .codex-card-meta.equip-max { font-size: 13.5px; color: var(--crimson); font-weight: 600; white-space: normal; }
+.codex-card.is-equip .codex-card-meta.equip-max em {
+  font-style: normal; font-size: 12px; font-weight: 500; color: var(--text-dim);
+  background: var(--bg-soft); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; margin-right: 6px;
+}
+.codex-card-effect {
+  font-size: 13px; line-height: 1.55; color: var(--text-dim);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
 
 .rules-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 18px; }
 .rule-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }

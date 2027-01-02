@@ -210,7 +210,7 @@ function buildCodexRows() {
         .map((x) => ({ name: x.name, icons: x.member_icons || [], members: x.members, tags: [x.members.length + '人'], desc: x.info, fn: () => modal(esc(x.name), `<div class="info-text"><h4>成员</h4>${esc(x.members.join('、'))}</div><div class="info-text" style="margin-top:10px"><h4>效果原文</h4>${esc(x.info)}</div>`) }));
     case 'equip':
       return S.game.equip.filter((x) => !q || (x.name + x.type + x.effect).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, type: x.type, tags: [x.type], desc: x.effect + '（满值 ' + x.max_value + '）', metaLine: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
+        .map((x) => ({ name: x.name, type: x.type, tags: [x.type], effect: x.effect, maxValue: x.max_value, desc: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
     case 'lords':
       return S.game.lords.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
         .map((x) => {
@@ -306,7 +306,8 @@ export function renderCodex() {
       </div>
       <div class="codex-card-body">
         <div class="codex-card-head"><b>${esc(r.name)}</b></div>
-        <span class="codex-card-meta" title="${esc(r.desc)}">${esc(r.metaLine)}</span>
+        <span class="codex-card-meta equip-max"><em>满值</em>${esc(r.maxValue)}</span>
+        <span class="codex-card-effect" title="${esc(r.effect)}">${esc(r.effect)}</span>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
   } else {
