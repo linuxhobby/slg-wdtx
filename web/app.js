@@ -11,8 +11,8 @@ import { addHeroToSlot, copySummary, exportPlan } from './js/actions.js';
 
 const NAV_CATS = ['heroes', 'skills', 'arms', 'bonds', 'equip', 'lords'];
 
-function syncNav(tab, cat) {
-  const key = tab === 'codex' ? (cat === 'skills' ? 'skills' : 'heroes') : tab;
+function syncNav(tab) {
+  const key = tab === 'codex' ? 'codex' : tab;
   document.querySelectorAll('.topbar .tab-link[data-nav]').forEach((a) => {
     const on = a.dataset.nav === key;
     a.classList.toggle('active', on);
@@ -47,7 +47,7 @@ function bind() {
   $('codexTabs').addEventListener('click', (e) => {
     const b = e.target.closest('[data-codex]'); if (!b) return;
     S.codexCat = b.dataset.codex; renderCodex();
-    syncNav('codex', S.codexCat);
+    syncNav('codex');
     try { history.replaceState(null, '', '?tab=codex&cat=' + encodeURIComponent(S.codexCat)); } catch (_) { /* 静态预览忽略 */ }
   });
   $('codexList').addEventListener('click', (e) => {
@@ -110,7 +110,7 @@ async function init() {
     const wantTab = params.get('tab');
     const tab = ['pool', 'builder', 'codex', 'rules'].includes(wantTab) ? wantTab : 'pool';
     switchTab(tab);
-    syncNav(tab, S.codexCat);
+    syncNav(tab);
   } catch (err) {
     $('loading').textContent = '数据加载失败：' + err.message + '（请通过 HTTP 服务或 GitHub Pages 打开，不要直接双击 file://）';
   }
