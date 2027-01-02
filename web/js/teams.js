@@ -41,8 +41,8 @@ function renderMember(m) {
     </div>
     <div class="share-arm-row"><span class="share-arm-name arm-${esc(m.armQuality)}">${esc(m.arm)}</span><span class="share-arm-stat">射${esc(m.armRange)} 移${esc(m.armMove)}</span></div>
     <div class="share-role-row"><span class="share-role${m.role === '主' ? '' : ' sub'}">${esc(m.role || '副')}</span>${esc(m.pos || '—')}</div>
-    <div class="share-point-row"><span class="share-point-label">推荐加点数</span><span class="share-point-val">${esc(m.points || '—')}</span></div>
     <div class="share-skills">${skills}</div>
+    <div class="share-point-row"><span class="share-point-label">推荐加点数</span><span class="share-point-val">${esc(m.points || '—')}</span></div>
   </div>`;
 }
 

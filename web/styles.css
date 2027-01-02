@@ -267,8 +267,9 @@ input[type="search"] { min-width: 230px; }
   display: flex; align-items: center; gap: 6px; padding: 0 4px 3px; font-size: 12.5px; color: #bda98c;
 }
 .share-point-row {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px 8px;
-  border-bottom: 1px solid rgba(183, 146, 88, .25); font-size: 12.5px; color: #bda98c;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-top: 9px; padding: 9px 4px 2px;
+  border-top: 1px solid rgba(183, 146, 88, .25); font-size: 12.5px; color: #bda98c;
 }
 .share-point-label {
   flex: none; padding: 1px 6px; border-radius: 4px; font-size: 11.5px; line-height: 1.5;

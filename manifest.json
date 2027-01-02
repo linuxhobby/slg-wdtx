@@ -10,7 +10,7 @@
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
   "file_count": 588,
-  "total_bytes": 13919953,
+  "total_bytes": 13919971,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -2960,7 +2960,7 @@
     {
       "path": "web/js/teams.js",
       "size": 7936,
-      "sha256": "2d6984ba5d7c3d88a9fd03a2e27b8c5403af899b7bd62e05f7e25e90b07c3ac3"
+      "sha256": "66d2e35ce2cbde88fe4f7e85fb7c482aa1edc4400df0cabec0a5df319136d1c5"
     },
     {
       "path": "web/js/validator.js",
@@ -2969,13 +2969,13 @@
     },
     {
       "path": "web/styles.css",
-      "size": 39949,
-      "sha256": "8bd09b79455a0e66a9ac4a129b00790c8dd360511422dea9ec194ad7b20ac61b"
+      "size": 39967,
+      "sha256": "477589ce816dd01c0cf12c10732aa0514e5f0e8b5e3aebac2dd1f069648fa1c2"
     },
     {
       "path": "web/teams.html",
       "size": 16680,
-      "sha256": "071fc0f98dab2000c91cae67c7b8bcd6852d93027cf6cf8c5a2f0e3678574f7d"
+      "sha256": "8760c09222914f873cf571df4a5ae3369de46a4fbdf3e2284c7a2a978ce46880"
     }
   ],
   "mentor_analysis": "data/account/current_plans/answer_master_mentor.md",
