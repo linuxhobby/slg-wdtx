@@ -68,6 +68,16 @@
         </a>
       </div>
     </section>
+
+    <section class="home-section" id="homeTeams" aria-labelledby="homeTeamsTitle">
+      <div class="section-head team-section-head">
+        <h3 id="homeTeamsTitle">精选组队</h3>
+        <p class="team-section-sub">刘备队 · 孙权队 · 曹操队　<a class="section-link" href="./teams.html">查看全部 43 套官方配将 →</a></p>
+      </div>
+      <div class="share-stack home-team-grid" id="homeTeamList">
+        <p class="team-loading">正在载入精选组队…</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -92,5 +102,6 @@
       if (foot) foot.textContent = (m.server ? '服务器：' + m.server + '　｜　' : '') + '卡池：' + m.owned_hero_count + ' 将 / ' + m.owned_skill_count + ' 战法　｜　收集时间：' + (m.collected_at || m.batch_date || '');
     } catch (e) { /* 静态兜底文案已写好 */ }
   </script>
+  <script type="module" src="./js/home.js"></script>
 </body>
 </html>

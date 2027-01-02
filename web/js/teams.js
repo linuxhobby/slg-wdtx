@@ -46,7 +46,7 @@ function renderMember(m) {
   </div>`;
 }
 
-function renderTeam(t, cap) {
+export function renderTeam(t, cap) {
   const members = t.members || [];
   const posMap = new Map(members.map((m) => [m.pos, m]));
   const hexes = BOARD.map((pos) => {
@@ -169,4 +169,4 @@ async function main() {
   apply();
 }
 
-main();
+if (document.getElementById('teamList')) main();

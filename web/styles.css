@@ -156,6 +156,12 @@ input[type="search"] { min-width: 230px; }
 .home-card b { font-size: 17px; color: var(--crimson-deep); }
 .home-card span { font-size: 13.5px; color: var(--text-dim); line-height: 1.65; }
 .home-card em { font-style: normal; font-size: 12.5px; color: var(--crimson); margin-top: 4px; }
+.section-link { color: var(--crimson); font-weight: 600; text-decoration: none; }
+.section-link:hover { text-decoration: underline; }
+.share-stack.home-team-grid { grid-template-columns: minmax(0, 1fr); }
+.share-stack.home-team-grid .share-body { grid-template-columns: minmax(0, 3fr) minmax(230px, 1fr); }
+.share-stack.home-team-grid .share-portrait { height: clamp(220px, 20vw, 280px); }
+@media (max-width: 1080px) { .share-stack.home-team-grid .share-body { grid-template-columns: 1fr; } }
 .team-link-card {
   display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 8px;
   border: 1px solid var(--line-strong); background: var(--surface);
