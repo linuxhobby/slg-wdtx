@@ -10,7 +10,7 @@
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
   "file_count": 585,
-  "total_bytes": 13840073,
+  "total_bytes": 13840868,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -394,8 +394,8 @@
     },
     {
       "path": "web/app.html",
-      "size": 6749,
-      "sha256": "6fabb524f77d9d199202fa41dacef240c938a377fb63934c0731eb6348abe3a3"
+      "size": 6787,
+      "sha256": "cdf9f800c50a93ee6418ba85902618645eed82f4ed1304fada353b1e3927c0bc"
     },
     {
       "path": "web/app.js",
@@ -2939,18 +2939,18 @@
     },
     {
       "path": "web/js/render.js",
-      "size": 26564,
-      "sha256": "9241d35ef5f82e07d96beec3f81262075bb3b899e03dace246c6de7962249b36"
+      "size": 26776,
+      "sha256": "89b291740ad78a4b8b17fc4bd76e4e23dd91cbdd909b52ee155883c39444dd69"
     },
     {
       "path": "web/js/state.js",
-      "size": 512,
-      "sha256": "b674c16a599e64b1219417eff1bf4c544fd90989ce0bc8b40de2ca0f35bf9e2f"
+      "size": 1011,
+      "sha256": "dc689e771cf79a03cfea8a44539a72feb676968a9d397bc5630e54814539e8eb"
     },
     {
       "path": "web/js/validator.js",
-      "size": 3591,
-      "sha256": "32755a9a6bc5f704f26239b9fd6e60566a1ccc7e6aa5e5ead0d0361b1d7394eb"
+      "size": 3637,
+      "sha256": "c77cd18cb1ecedfb0d8f91f7983d9c18a3880f398ba6e6842ab460bb4973f3b6"
     },
     {
       "path": "web/styles.css",

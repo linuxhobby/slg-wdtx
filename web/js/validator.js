@@ -22,7 +22,7 @@ export function checkPlan() {
     const h = m.hero ? S.H.get(m.hero) : null;
     const a = m.arm ? S.AR.get(m.arm) : null;
     if (!h) { errors.push(`${label} 尚未选择武将`); return; }
-    if (!isOwnedHero(h.name)) errors.push(`${label} 武将不在卡池：${h.name}`);
+    if (!isOwnedHero(h.name)) warnings.push(`${label} 武将未拥有（不在当前卡池）：${h.name}`);
     if (usedHero.has(h.name)) errors.push(`武将重复：${h.name}（${usedHero.get(h.name)} 与 ${label}）`);
     else usedHero.set(h.name, label);
     if (a) {
@@ -39,7 +39,7 @@ export function checkPlan() {
       const sk = S.SK.get(sn);
       if (!sk) { errors.push(`${label} 战法不存在：${sn}`); return; }
       if (sk.self) errors.push(`${label} ${sn} 是 ${sk.self} 的自带战法，不可学习`);
-      if (!isOwnedSkill(sn)) errors.push(`${label} 战法不在卡池：${sn}`);
+      if (!isOwnedSkill(sn)) warnings.push(`${label} 战法未拥有（不在当前卡池）：${sn}`);
       if (used.has(sn)) errors.push(`战法重复：${sn}（${used.get(sn)} 与 ${label}）`);
       else used.set(sn, label);
       if (sk.type === '兵书') allBooks.push(sn);

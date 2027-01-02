@@ -217,6 +217,8 @@ export function renderBuilder() {
     : '<p><b>缘分 / 齐心</b>：选齐三人后自动提示成立的缘分与同阵营齐心。</p>');
   const stateText = !done ? `已选 ${picked.length}/3 人`
     : (check.errors.length ? `${check.errors.length} 项待修正` : '校验通过');
+  const bondHit = (check.info.find((x) => x.startsWith('缘分成立：')) || '').match(/^缘分成立：([^（]+)/);
+  const teamSub = done ? ((bondHit && bondHit[1]) ? `${bondHit[1]} · 三人齐备` : '三人齐备') : `已选 ${picked.length}/3 人`;
   const hasError = done && check.errors.length > 0;
   panel.innerHTML = `
     <div class="share-panel bld-share${hasError ? ' bld-has-error' : ''}">
@@ -224,7 +226,7 @@ export function renderBuilder() {
         <div class="share-header-left">
           <span class="share-badge">配将台</span>
           <div>
-            <h4 class="share-team-name">我的配队 <span>${done ? '三人齐备' : `已选 ${picked.length}/3 人`}</span></h4>
+            <h4 class="share-team-name">我的配队 <span>${esc(teamSub)}</span></h4>
             <p class="share-team-kicker">在卡片内选择武将与战法，头像、兵种、战法标签与站位板实时更新（与「推荐配队」同一版式）。</p>
           </div>
         </div>
