@@ -235,7 +235,7 @@ export function renderBuilder() {
       <div class="share-body">
         <div class="share-cards">${cardsHtml}</div>
         <aside class="share-board">
-          <div class="board-head"><span>站位</span><small>6 格部署 · 上3下1</small></div>
+          <div class="board-head"><span>阵型</span><small>6 格部署 · 上3下1</small></div>
           <div class="hex-grid">${hex}</div>
           <div class="board-notes">${notes.join('')}<p><b>校验</b>：${hasError ? '✕ ' + check.errors.length + ' 项错误' : done ? '✓ errors 0' : '选齐三人后自动校验'}${check.warnings.length ? ` · ${check.warnings.length} 项提醒` : ''}</p></div>
         </aside>

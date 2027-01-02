@@ -83,7 +83,7 @@ export function renderTeam(t, cap) {
     <div class="share-body">
       <div class="share-cards">${members.map(renderMember).join('')}</div>
       <aside class="share-board">
-        <div class="board-head"><span>站位</span><small>6 格部署 · ${esc(t.cost)} 御</small></div>
+        <div class="board-head"><span>阵型</span><small>6 格部署 · ${esc(t.cost)} 御</small></div>
         <div class="hex-grid">${hexes}</div>
         <div class="board-notes">
           ${desc}
