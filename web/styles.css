@@ -434,7 +434,13 @@ input[type="search"] { min-width: 230px; }
 
 /* 配将台：推荐配队版式的实时预览与内嵌编辑 */
 .builder-panel { margin-bottom: 18px; }
-.bld-share .share-body { grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr); }
+.bld-share .share-body { grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr); }
+.bld-share .share-board { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "grid" "notes"; }
+.bld-share .board-notes {
+  align-self: stretch; gap: 5px;
+  border-left: none; border-top: 1px dashed rgba(190, 152, 92, .3);
+  padding: 10px 2px 2px; margin-top: 2px;
+}
 .bld-share .share-portrait { height: clamp(170px, 17vw, 230px); }
 .bld-share.bld-has-error .share-score { color: #ffb9ad; border-color: #a94a3e; background: rgba(122, 28, 22, .55); }
 .bld-slot-label {
