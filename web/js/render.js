@@ -301,12 +301,13 @@ export function renderCodex() {
     listEl.innerHTML = rows.length ? rows.map((r) => `
     <div class="codex-card is-equip" data-codex-idx="${r._i}">
       <div class="codex-card-portrait">
-        <span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>
-        <span class="codex-card-grade"><span class="tag">${esc(r.type)}</span></span>
+        <span class="codex-card-grade"><span class="tag equip-type">${esc(r.type)}</span></span>
+        <div class="equip-cover">
+          <span class="equip-name">${esc(r.name)}</span>
+          <span class="equip-max"><em>满值</em>${esc(r.maxValue)}</span>
+        </div>
       </div>
       <div class="codex-card-body">
-        <div class="codex-card-head"><b>${esc(r.name)}</b></div>
-        <span class="codex-card-meta equip-max"><em>满值</em>${esc(r.maxValue)}</span>
         <span class="codex-card-effect" title="${esc(r.effect)}">${esc(r.effect)}</span>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
