@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 549,
-  "total_bytes": 13564425,
+  "file_count": 550,
+  "total_bytes": 13584118,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -404,8 +404,8 @@
     },
     {
       "path": "web/data/game.json",
-      "size": 223665,
-      "sha256": "54ad66936f8d531ed8d70742c6a8dd3b1233c4ac1e10790061fb181cf4be18c9"
+      "size": 223717,
+      "sha256": "4e00689b247bb8a7875d44741918607f2185d326b306129b75ab4d7ab29938ad"
     },
     {
       "path": "web/data/roster.json",
@@ -2646,6 +2646,11 @@
       "path": "web/img/codex/skill_1229.jpg",
       "size": 21334,
       "sha256": "c7ecfee591907ee708896a21d6b2e42d9d7f0df92d60156f86244c2d52f7aea3"
+    },
+    {
+      "path": "web/img/codex/skill_1230.jpg",
+      "size": 19641,
+      "sha256": "f2c758fff604a77386ea5f3b629670a5a217c33b162b35fd5cfea48b7d77e660"
     },
     {
       "path": "web/img/daqiao.jpg",
