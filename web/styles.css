@@ -497,6 +497,17 @@ input[type="search"] { min-width: 230px; }
 .codex-card-head .tag { font-size: 15px; padding: 2px 9px; border-radius: 5px; flex: none; margin-left: auto; align-self: center; }
 .codex-card-skill { font-size: 13.5px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1; }
 
+
+.codex-card.is-skill .codex-card-portrait { aspect-ratio: 267 / 396; }
+.codex-card-grade { position: absolute; top: 8px; left: 8px; z-index: 1; display: flex; }
+.codex-card-grade .tag {
+  font-size: 12.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
+}
+.codex-card-head.skill-head { align-items: center; }
+.codex-card-head.skill-head b { font-size: 19px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.codex-card-meta { font-size: 13px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
 .rules-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 18px; }
 .rule-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
 .rule-card h3 { color: var(--crimson); margin-bottom: 12px; }

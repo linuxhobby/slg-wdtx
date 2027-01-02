@@ -1,5 +1,5 @@
 /* 页面渲染 */
-import { $, APT_KEY, CAMP_CLASS, CODEX_CATS, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
+import { $, APT_KEY, CAMP_CLASS, CODEX_CATS, GRADE_CN, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
 import { S } from './state.js';
 import { campOf, effectiveSelf, heroApt, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
 import { checkPlan } from './validator.js';
@@ -197,7 +197,7 @@ function buildCodexRows() {
         .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     case 'skills':
       return S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, img: x.img || '', tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.img || '', quality: x.quality, tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, metaLine: `${x.type} · ${x.pr}% · 射${x.attack_range} · ${x.aims}`, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
     case 'arms':
       return S.game.arms.filter((x) => !q || (x.name + x.type + (x.trait1_desc || '') + (x.trait2_desc || '')).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
@@ -232,6 +232,21 @@ export function renderCodex() {
       </div>
       <div class="codex-card-body">
         <div class="codex-card-head"><b>${esc(r.name)}</b><span class="codex-card-skill" title="${esc(r.desc)}">${esc(r.desc)}</span><span class="tag">${esc(r.camp)}</span></div>
+      </div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  } else if (S.codexCat === 'skills') {
+    const gradeCls = { S: 's', A: 'a', B: 'b' };
+    listEl.className = 'codex-list codex-grid';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-card is-skill" data-codex-idx="${r._i}">
+      <div class="codex-card-portrait">
+        ${r.img ? `<img src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">` : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
+        <span class="codex-card-grade"><span class="tag ${gradeCls[r.quality] || 'a'}">${esc(r.quality)} ${esc(GRADE_CN[r.quality] || '')}</span></span>
+        ${r.owned ? '<span class="codex-card-owned">已拥有</span>' : ''}
+      </div>
+      <div class="codex-card-body">
+        <div class="codex-card-head skill-head"><b>${esc(r.name)}</b></div>
+        <span class="codex-card-meta">${esc(r.metaLine)}</span>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
   } else {
