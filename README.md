@@ -11,7 +11,7 @@
 ```bash
 # macOS / Linux
 mkdir -p ~/.codex/skills
-git clone https://github.com/yips8011/slg-wdtx.git ~/.codex/skills/sgzwdtx-codex-skill
+git clone https://github.com/linuxhobby/slg-wdtx.git ~/.codex/skills/sgzwdtx-codex-skill
 cd ~/.codex/skills/sgzwdtx-codex-skill
 python smoke_test.py
 ```
@@ -19,7 +19,7 @@ python smoke_test.py
 ```powershell
 # Windows PowerShell
 New-Item -ItemType Directory -Force "$HOME\.codex\skills" | Out-Null
-git clone https://github.com/yips8011/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-codex-skill"
+git clone https://github.com/linuxhobby/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-codex-skill"
 cd "$HOME\.codex\skills\sgzwdtx-codex-skill"
 python smoke_test.py
 ```
@@ -97,7 +97,14 @@ python tools/verify_output.py data/account/current_plans/answer_best_single_team
 
 ## 六、网页版与 GitHub Pages 部署
 
-`web/` 是纯静态前端（无框架、无 CDN、无后端），包含四个页面：账号卡池（23 将 / 54 战法，筛选与官方全文）、配队工作台（与 `tools/query.py check` 同口径的实时合规校验，可导出 `plan.json`）、全量图鉴（110 将 / 227 战法 / 33 兵种 / 20 缘分 / 57 特技 / 10 主公专长）、规则速查。
+`web/` 是纯静态前端（无框架、无 CDN、无后端），代码已按 ES 模块拆分为 `app.js`（入口与事件绑定）与 `js/{constants,state,data,validator,modals,render,actions}.js`，包含四个页面：
+
+- **账号卡池**：23 将 / 54 战法（S 22 / A 32）。顶部显示收集时间与「收集时间轴」（来自 `meta.timeline`）；武将卡显示阵营徽记（魏蓝 / 蜀绿 / 吴红 / 群金褐 / 主朱红，女主公按拜师赵云显示蜀）、御值、自带或当前专长（与御同款鎏金标签）、已拥有标记、来源与获得日期提示；适性标签按优橙 / 良紫 / 凡蓝 / 无灰配色；战法按 S 橙 / A 紫分区，名称与徽标同色，字体已放大。
+- **配队工作台**：与 `tools/query.py check` 同口径的实时合规校验（御值 ≤18、战法 1/1 唯一、兵书条件、适性准入、射程覆盖、缘分与齐心），可导出 `plan.json`。
+- **全量图鉴**：110 将 / 227 战法 / 33 兵种 / 20 缘分 / 57 特技 / 10 主公专长；已拥有条目带标记，点击查看官方全文与主公当前资料。
+- **规则速查**：数据口径、兵种与站位、配队硬约束、部署说明。
+
+账号数据约定：`data/account/current_roster.json` 中每个武将/战法条目带 `acquired_at`（获知日期，未知为 `null`，页面显示「获得日期待补录」）与 `source`（来源）；`meta.timeline` 维护收集时间轴事件，`meta.additions` 维护批次内追加记录。新增卡池条目时补齐这两项即可自动显示在卡池卡片与详情弹窗中。
 
 数据更新后先重建静态数据：
 
@@ -118,4 +125,4 @@ python3 -m http.server 8765 --directory web
 1. **推荐：GitHub Actions 自动部署** —— 仓库 `Settings → Pages → Build and deployment → Source` 选 **GitHub Actions**；推送到 `main` 后 `.github/workflows/deploy.yml` 会自动重建 `web/data/` 并发布，地址形如 `https://<用户名>.github.io/<仓库名>/`。
 2. **免工作流** —— `Settings → Pages → Source` 选 **Deploy from a branch**，`branch = main`、`folder = /web`；每次更新卡池后需把重建后的 `web/data/*.json` 一并提交。
 
-**隐私提示**：网页包含当前账号卡池（23 将 / 54 战法）与批次差异记录；若仓库设为 public，这些内容也会公开。介意请使用私有仓库（GitHub Pages 需 Pro/Enterprise 或内部可见性方案），或只部署官方图鉴数据。
+**隐私提示**：网页包含当前账号卡池（23 将 / 54 战法）、来源与获得日期记录；若仓库设为 public，这些内容也会公开。介意请使用私有仓库（GitHub Pages 需 Pro/Enterprise 或内部可见性方案），或只部署官方图鉴数据。

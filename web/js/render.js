@@ -33,6 +33,27 @@ export function renderPoolStats() {
   }).join('；');
   $('poolNotice').innerHTML =
     `<b>收集时间</b>：${esc(collected)}` + (adds ? `　｜　<b>追加</b>：${adds}` : '');
+  const tl = m.timeline || [];
+  $('poolTimeline').innerHTML = tl.length
+    ? `<h4>收集时间轴</h4>` + tl.map((e) =>
+        `<div class="tl-item"><div class="tl-date">${esc(e.date)}</div>` +
+        `<div class="tl-body"><div class="tl-title">${esc(e.title || '')}</div>` +
+        (e.items || []).map((x) => `<div class="tl-line">${esc(x)}</div>`).join('') +
+        `</div></div>`).join('')
+    : '';
+}
+
+function ownedMeta(name) {
+  const e = (S.roster.owned_heroes.find((x) => x.name === name) ||
+    S.roster.owned_skills.find((x) => x.name === name) || {});
+  return e;
+}
+
+function heroMetaLine(name) {
+  const e = ownedMeta(name);
+  const src = e.source ? esc(e.source) : '未知';
+  const date = e.acquired_at ? `获得日期 ${esc(e.acquired_at)}` : '获得日期待补录';
+  return `<div class="hero-src">来源：${src} · ${date}</div>`;
 }
 
 export function renderHeroes() {
@@ -53,10 +74,11 @@ export function renderHeroes() {
       <div class="hero-top">
         <div class="hero-avatar ${CAMP_CLASS[camp] || 'camp-qun'}" title="阵营：${esc(camp)}">${esc(camp)}</div>
         <div>
-          <div class="hero-name">${esc(h.name)} <span class="tag cost">${h.unit_cost}御</span><span class="tag cost self-tag" title="${lordSelf(h.name) ? '当前专长' : '自带战法'}">${esc(effectiveSelf(h.name).name)}</span></div>
+          <div class="hero-name">${esc(h.name)} <span class="tag cost">${h.unit_cost}御</span><span class="tag cost self-tag" title="${lordSelf(h.name) ? '当前专长' : '自带战法'}">${esc(effectiveSelf(h.name).name)}</span><span class="tag owned">已拥有</span></div>
           <div class="hero-sub">${esc((h.archetype || []).join(' · '))}</div>
         </div>
       </div>
+      ${heroMetaLine(h.name)}
       <div class="apt-row">${Object.keys(APT_KEY).map((k) =>
         `<div class="apt ${RANK_CLASS[aptMap[k]]}">${k}<small>${aptMap[k]}</small></div>`).join('')}</div>
       <button class="hero-add" data-add="${esc(h.name)}">加入配队 →</button>

@@ -49,12 +49,15 @@ export function heroModal(name) {
   const stats = Object.entries(lp ? lp.attributes : h.stats).map(([k, v]) =>
     `<div class="kv"><span>${esc(k)}</span><b>${typeof v === 'object' ? v.value + '(+' + v.grow + ')' : v}</b></div>`).join('');
   const es = effectiveSelf(h.name);
+  const oe = owned ? S.roster.owned_heroes.find((x) => x.name === name) : null;
   modal(`${esc(h.name)} ${h.country} · ${h.unit_cost}御`, `
     <div class="kv-grid">
       <div class="kv"><span>阵营 / 御值</span><b>${esc(h.country)} · ${h.unit_cost} 御</b></div>
       <div class="kv"><span>品质 / 定位</span><b>${h.quality}星 · ${esc(h.archetype)}</b></div>
       <div class="kv"><span>射程 / 移动</span><b>${h.atk_range} / ${h.move_range}</b></div>
       <div class="kv"><span>账号卡池</span><b>${owned ? '已拥有' : '未拥有'}</b></div>
+      ${oe ? `<div class="kv"><span>获得日期</span><b>${esc(oe.acquired_at || '待补录')}</b></div>` +
+        `<div class="kv"><span>来源</span><b>${esc(oe.source || '未知')}</b></div>` : ''}
     </div>
     <div class="apt-row" style="margin-bottom:14px">${apt}</div>
     <div class="info-text" style="margin-bottom:12px"><h4>${lp ? '当前专长（基础自带：天命之人）' : '自带战法'}：${esc(es.name)}</h4>${

@@ -35,6 +35,31 @@
           "锋矢阵"
         ]
       }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "笔记创建",
+        "items": [
+          "Obsidian 笔记「2026-12-28-拥有的武将和战法」建立，记录当时拥有的武将和战法"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "title": "笔记更新",
+        "items": [
+          "笔记更新为 22 将 / 53 战法（S 21 / A 32）"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "title": "追加",
+        "items": [
+          "用户明示新增黄月英（蜀·4御·机巧之心）",
+          "用户明示新增锋矢阵（S·阵法）",
+          "卡池更新为 23 将 / 54 战法（S 22 / A 32）"
+        ]
+      }
     ]
   },
   "owned_heroes": [
@@ -47,379 +72,533 @@
       "base_specialty": "天命之人",
       "note_as_written": "主公",
       "lord_specialty": "攻守自如（当前；3 御档，可换全部 10 个专长）",
-      "mentor": "赵云（名将·赵云传授）"
+      "mentor": "赵云（名将·赵云传授）",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "夏侯惇",
       "cost": 6,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "烈气御侮"
+      "self_skill": "烈气御侮",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "典韦",
       "cost": 6,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "古之恶来"
+      "self_skill": "古之恶来",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "荀彧",
       "cost": 6,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "驱虎吞狼"
+      "self_skill": "驱虎吞狼",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "曹仁",
       "cost": 6,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "坚若磐石"
+      "self_skill": "坚若磐石",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "乐进",
       "cost": 5,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "先登之志"
+      "self_skill": "先登之志",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "曹纯",
       "cost": 5,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "虎豹督军"
+      "self_skill": "虎豹督军",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "郭嘉",
       "cost": 5,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "十胜十败"
+      "self_skill": "十胜十败",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "甄氏",
       "cost": 3,
       "camp": "魏",
       "quality": "S",
-      "self_skill": "玉肌花貌"
+      "self_skill": "玉肌花貌",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "赵云",
       "cost": 6,
       "camp": "蜀",
       "quality": "S",
-      "self_skill": "云龙七现"
+      "self_skill": "云龙七现",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "马云騄",
       "cost": 6,
       "camp": "蜀",
       "quality": "S",
-      "self_skill": "云蒸龙变"
+      "self_skill": "云蒸龙变",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "陈到",
       "cost": 5,
       "camp": "蜀",
       "quality": "S",
-      "self_skill": "忠勇昭著"
+      "self_skill": "忠勇昭著",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "法正",
       "cost": 5,
       "camp": "蜀",
       "quality": "S",
-      "self_skill": "出奇制胜"
+      "self_skill": "出奇制胜",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "周瑜",
       "cost": 7,
       "camp": "吴",
       "quality": "S",
-      "self_skill": "焚焰照云"
+      "self_skill": "焚焰照云",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "孙策",
       "cost": 6,
       "camp": "吴",
       "quality": "S",
-      "self_skill": "霸王破军"
+      "self_skill": "霸王破军",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "黄盖",
       "cost": 6,
       "camp": "吴",
       "quality": "S",
-      "self_skill": "苦肉计"
+      "self_skill": "苦肉计",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "孙坚",
       "cost": 5,
       "camp": "吴",
       "quality": "S",
-      "self_skill": "江东猛虎"
+      "self_skill": "江东猛虎",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "张纮",
       "cost": 5,
       "camp": "吴",
       "quality": "S",
-      "self_skill": "谏帅诫主"
+      "self_skill": "谏帅诫主",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "大乔",
       "cost": 5,
       "camp": "吴",
       "quality": "S",
-      "self_skill": "阵曲交鸣"
+      "self_skill": "阵曲交鸣",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "公孙瓒",
       "cost": 5,
       "camp": "群",
       "quality": "S",
-      "self_skill": "白马驰射"
+      "self_skill": "白马驰射",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "马腾",
       "cost": 5,
       "camp": "群",
       "quality": "S",
-      "self_skill": "铁骑踏蹈"
+      "self_skill": "铁骑踏蹈",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "蔡琰",
       "cost": 3,
       "camp": "群",
       "quality": "S",
-      "self_skill": "胡笳哀歌"
+      "self_skill": "胡笳哀歌",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "黄月英",
       "cost": 4,
       "camp": "蜀",
       "quality": "S",
-      "self_skill": "机巧之心"
+      "self_skill": "机巧之心",
+      "acquired_at": "2027-01-01",
+      "source": "用户 2027-01-01 明示追加"
     }
   ],
   "owned_skills": [
     {
       "name": "诱敌之策",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "风掣雷行",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "兵不厌诈",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "兵行诡道",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "毒流四海",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "正兵无隙",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "驱侵敌后",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "追击之书",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "威震三军",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "无坚不摧",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "洞若观火",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "虚实彼己",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "风声鹤唳",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "神机妙算",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "以逸待劳",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "后发制人",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "流言四起",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "兵以诈立",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "擂鼓助威",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "推波助澜",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "出其不虞",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "心领神会",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "强袭",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "怒骂恫吓",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "声东击西",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "挫其心志",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "乘敌不虞",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "以力破巧",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "虚张声势",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "因势而谋",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "击其惰归",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "烈火计",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "屈人之兵",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "力慑三军",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "扰乱军心",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "扶危救困",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "鸩攻",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "激流",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "成竹在胸",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "刚勇",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "太平符兵",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "哀兵必胜",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "规谏",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "义愤",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "擒贼擒王",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "驰援",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "百战之师",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "以牙还牙",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "左右进剑",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "严法典刑",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "穷追不舍",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "安抚军心",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "游击",
-      "grade": "A"
+      "grade": "A",
+      "acquired_at": null,
+      "source": "Obsidian 笔记「2026-12-28-拥有的武将和战法」"
     },
     {
       "name": "锋矢阵",
-      "grade": "S"
+      "grade": "S",
+      "acquired_at": "2027-01-01",
+      "source": "用户 2027-01-01 明示追加"
     }
   ],
   "lord_profile": {
