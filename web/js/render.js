@@ -195,9 +195,12 @@ function buildCodexRows() {
     case 'heroes':
       return S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
-    case 'skills':
-      return S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, img: x.img || '', quality: x.quality, tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, metaLine: `${x.type} · ${x.pr}% · 射${x.attack_range} · ${x.aims}`, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
+    case 'skills': {
+      const list = S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q));
+      const order = (x) => (x.self === '主公' ? 0 : 1);
+      list.sort((a, b) => order(a) - order(b));
+      return list.map((x) => ({ name: x.name, img: x.img || '', quality: x.quality, special: x.self === '主公', tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, metaLine: `${x.type} · ${x.pr}% · 射${x.attack_range} · ${x.aims}`, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
+    }
     case 'arms':
       return S.game.arms.filter((x) => !q || (x.name + x.type + (x.trait1_desc || '') + (x.trait2_desc || '')).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
@@ -241,7 +244,7 @@ export function renderCodex() {
     <div class="codex-card is-skill" data-codex-idx="${r._i}">
       <div class="codex-card-portrait">
         ${r.img ? `<img src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">` : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
-        <span class="codex-card-grade"><span class="tag ${gradeCls[r.quality] || 'a'}">${esc(r.quality)} ${esc(GRADE_CN[r.quality] || '')}</span></span>
+        <span class="codex-card-grade"><span class="tag ${gradeCls[r.quality] || 'a'}">${esc(r.quality)} ${esc(GRADE_CN[r.quality] || '')}</span>${r.special ? '<span class="tag special">专长</span>' : ''}</span>
         ${r.owned ? '<span class="codex-card-owned">已拥有</span>' : ''}
       </div>
       <div class="codex-card-body">
