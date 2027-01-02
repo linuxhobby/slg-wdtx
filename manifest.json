@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 585,
-  "total_bytes": 13841212,
+  "file_count": 587,
+  "total_bytes": 13918060,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -344,8 +344,8 @@
     },
     {
       "path": "tools/build_web_data.py",
-      "size": 5044,
-      "sha256": "4e0e9fe715fe7f009032ff58b1a6a7a893e377a7b2408b3c702b850aedb0a85c"
+      "size": 13677,
+      "sha256": "ecaafb5c4bbc473c8a324e63e10b3ac9624073660cec5f1857c5300c2bb6c18f"
     },
     {
       "path": "tools/calc.py",
@@ -379,8 +379,8 @@
     },
     {
       "path": "tools/stamp_web.py",
-      "size": 1141,
-      "sha256": "adf06a3de6bb6f4d6f3f1e5ca16e44a5ff4401d76db40330f9ae40edd0d5b308"
+      "size": 1238,
+      "sha256": "6da00c1f88c69d27c1ba281929ecb0f52986481ae3d04763dc186423199446dd"
     },
     {
       "path": "tools/stitch_rounds.py",
@@ -394,8 +394,8 @@
     },
     {
       "path": "web/app.html",
-      "size": 6846,
-      "sha256": "6625f93c01c4cd1909b5871e08fbc8c2a07d45f65fd57de3aeb2bdb3f2ced088"
+      "size": 6853,
+      "sha256": "3e06b00616748fe1711904109fbe302a98c5e31fda16f890a10669f2badbe17f"
     },
     {
       "path": "web/app.js",
@@ -411,6 +411,11 @@
       "path": "web/data/roster.json",
       "size": 16557,
       "sha256": "a875351322c1e4d8ceeb75253cfe2a39cd195feeccfa09e08925cf5e18dcd74a"
+    },
+    {
+      "path": "web/data/teams.json",
+      "size": 83250,
+      "sha256": "e333f68af797b952e8d9f05b8caa329d7b4c5d21291d634392cc69480635a517"
     },
     {
       "path": "web/img/caocao.jpg",
@@ -2914,8 +2919,8 @@
     },
     {
       "path": "web/index.html",
-      "size": 5107,
-      "sha256": "b49e86064e1b978614c8c69ba187419a50d82d4056759787eaacd95b8b53b796"
+      "size": 5120,
+      "sha256": "12157fe30698fea6d1b98a73a6f902aae99a19f323d59fd4135ce5cc2fb22832"
     },
     {
       "path": "web/js/actions.js",
@@ -2948,19 +2953,24 @@
       "sha256": "dc689e771cf79a03cfea8a44539a72feb676968a9d397bc5630e54814539e8eb"
     },
     {
+      "path": "web/js/teams.js",
+      "size": 7888,
+      "sha256": "9a54e2efe0f4d2eacd0d26feeb0724cb738d661c666ccdb447206f0fbf7fd299"
+    },
+    {
       "path": "web/js/validator.js",
       "size": 3637,
       "sha256": "c77cd18cb1ecedfb0d8f91f7983d9c18a3880f398ba6e6842ab460bb4973f3b6"
     },
     {
       "path": "web/styles.css",
-      "size": 37427,
-      "sha256": "e514ade8ade21d5a914e40273eb8a3c8a31e8b5ad73bacac7bafd531f4a6224e"
+      "size": 39456,
+      "sha256": "990928cfbc7c44f79ea9a81814a487bf6d41732c21c664d91b7c7370e4567c0c"
     },
     {
       "path": "web/teams.html",
-      "size": 41749,
-      "sha256": "6bd29269a3c2833a0be488978fef3d8ee658e67c35544f649525f3a3bea59e02"
+      "size": 16680,
+      "sha256": "071fc0f98dab2000c91cae67c7b8bcd6852d93027cf6cf8c5a2f0e3678574f7d"
     }
   ],
   "mentor_analysis": "data/account/current_plans/answer_master_mentor.md",

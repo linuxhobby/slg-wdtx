@@ -14,6 +14,7 @@ def main():
         s = page.read_text(encoding="utf-8")
         s = re.sub(r'(href="\./styles\.css)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
         s = re.sub(r'(src="\./app\.js)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
+        s = re.sub(r'(src="\./js/[^"?]+\.js)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
         page.write_text(s, encoding="utf-8")
 
     js_files = [WEB / "app.js"] + sorted((WEB / "js").glob("*.js"))
@@ -22,7 +23,7 @@ def main():
         s = re.sub(
             r'(from ["\']\./(?:js/)?[\w.-]+\.js)(?:\?[^"\']*)?(["\'])',
             lambda m: f"{m.group(1)}?v={ver}{m.group(2)}", s)
-        for name in ("game.json", "roster.json"):
+        for name in ("game.json", "roster.json", "teams.json"):
             s = re.sub(rf"(\./data/{re.escape(name)})(?:\?[\w.-]*)?", rf"\1?v={ver}", s)
         js.write_text(s, encoding="utf-8")
     print(f"stamped web assets with v={ver}")
