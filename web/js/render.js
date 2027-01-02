@@ -208,9 +208,12 @@ function buildCodexRows() {
     case 'bonds':
       return S.game.bonds.filter((x) => !q || (x.name + x.info + x.members.join('')).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, icons: x.member_icons || [], members: x.members, tags: [x.members.length + '人'], desc: x.info, fn: () => modal(esc(x.name), `<div class="info-text"><h4>成员</h4>${esc(x.members.join('、'))}</div><div class="info-text" style="margin-top:10px"><h4>效果原文</h4>${esc(x.info)}</div>`) }));
-    case 'equip':
-      return S.game.equip.filter((x) => !q || (x.name + x.type + x.effect).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, type: x.type, tags: [x.type], effect: x.effect, maxValue: x.max_value, desc: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
+    case 'equip': {
+      const list = S.game.equip.filter((x) => !q || (x.name + x.type + x.effect).toLowerCase().includes(q));
+      const tOrder = { 武器: 0, 甲胄: 1, 宝物: 2 };
+      list.sort((a, b) => (tOrder[a.type] ?? 9) - (tOrder[b.type] ?? 9));
+      return list.map((x) => ({ name: x.name, type: x.type, tags: [x.type], effect: x.effect, maxValue: x.max_value, desc: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
+    }
     case 'lords':
       return S.game.lords.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
         .map((x) => {
