@@ -55,7 +55,7 @@ export function heroModal(name) {
   const oe = owned ? S.roster.owned_heroes.find((x) => x.name === name) : null;
   modal(`${esc(h.name)} ${h.country} · ${h.unit_cost}御`, `
     <div class="modal-media">
-      ${h.icon ? `<img class="modal-portrait square" src="${esc(h.icon)}" alt="${esc(h.name)}">` : ''}
+      ${(h.avatar || h.icon) ? `<img class="modal-portrait${h.avatar ? '' : ' square'}" src="${esc(h.avatar || h.icon)}" alt="${esc(h.name)}">` : ''}
       <div class="kv-grid">
       <div class="kv"><span>阵营 / 御值</span><b>${esc(h.country)} · ${h.unit_cost} 御</b></div>
       <div class="kv"><span>品质 / 定位</span><b>${h.quality}星 · ${esc(h.archetype)}</b></div>

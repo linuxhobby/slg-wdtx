@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 439,
-  "total_bytes": 3946897,
+  "file_count": 549,
+  "total_bytes": 5731829,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -344,8 +344,8 @@
     },
     {
       "path": "tools/build_web_data.py",
-      "size": 4490,
-      "sha256": "3f1adec57713fbf4df8ef971d4677e2080319b03f13b75c115b8c4682bb97f22"
+      "size": 4557,
+      "sha256": "7434897e0118bd1f18ef2ad55bd538d104da4c6e122c57bcca5ddc96e5e347cd"
     },
     {
       "path": "tools/calc.py",
@@ -404,8 +404,8 @@
     },
     {
       "path": "web/data/game.json",
-      "size": 218865,
-      "sha256": "0a15f2389cbf0358358f5924593411a41fc09601efe9eed30c8fe7c1e95237a0"
+      "size": 223665,
+      "sha256": "54ad66936f8d531ed8d70742c6a8dd3b1233c4ac1e10790061fb181cf4be18c9"
     },
     {
       "path": "web/data/roster.json",
@@ -966,6 +966,556 @@
       "path": "web/img/codex/hero_1112.jpg",
       "size": 4394,
       "sha256": "2b9538db49e39bafa42c5298032f5dba16ca0d3885f32d9eca4e3ebe9a610c42"
+    },
+    {
+      "path": "web/img/codex/hero_av_1001.jpg",
+      "size": 11995,
+      "sha256": "597173147310c2a32832c3590c3ff322edd67ca76cf35f4080c93324bdbf7dd4"
+    },
+    {
+      "path": "web/img/codex/hero_av_1002.jpg",
+      "size": 16036,
+      "sha256": "cd971dbd1d100687b9aee1ef55438e0ef515cb545817815ca4eebd0473308eab"
+    },
+    {
+      "path": "web/img/codex/hero_av_1003.jpg",
+      "size": 14743,
+      "sha256": "b8d83f4d8eac29201f324dd6c97acdc90a9316438b212af03a5fe9ebd794300b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1004.jpg",
+      "size": 17343,
+      "sha256": "e7d7887514786b5f4d09c0487967d03dde67d7fe7cff57c212abfa6635d604ca"
+    },
+    {
+      "path": "web/img/codex/hero_av_1005.jpg",
+      "size": 16713,
+      "sha256": "6004a8d36b42be65085935ebf03bfcb5aec5c7f57f1af3752fcd7c36f58d1e1b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1006.jpg",
+      "size": 16500,
+      "sha256": "2b15a0106414c88ccd155391d8c6d82ec80bd6818b9c84db6c85f60dcdc659d0"
+    },
+    {
+      "path": "web/img/codex/hero_av_1007.jpg",
+      "size": 16422,
+      "sha256": "afa0d7759ec04d23fc086deaa06b5bfd120269a90716883725e09a97050ba7eb"
+    },
+    {
+      "path": "web/img/codex/hero_av_1008.jpg",
+      "size": 16627,
+      "sha256": "fccdac1696f480f1d998d2538de1be258362dd75576ea7cd286d478510c1d78d"
+    },
+    {
+      "path": "web/img/codex/hero_av_1009.jpg",
+      "size": 17433,
+      "sha256": "9d6c1bc55b043ca2b7002de25a1bce7b04c7b0348c62ab274fc35a95408e8fe8"
+    },
+    {
+      "path": "web/img/codex/hero_av_1010.jpg",
+      "size": 18014,
+      "sha256": "4666a2d9bd2c1d8fc5ed45dbfe2946e08fee9da002c0fceb0a06fb2c4d07ed19"
+    },
+    {
+      "path": "web/img/codex/hero_av_1011.jpg",
+      "size": 17268,
+      "sha256": "2b7372aa281a524318f532255d42ca167909a81ac91d352abcab2ce947fd7abb"
+    },
+    {
+      "path": "web/img/codex/hero_av_1012.jpg",
+      "size": 14143,
+      "sha256": "0bee63daa9151b229863e555084915bf2bb9f21e3a0d5e422c637ed5550f1dd7"
+    },
+    {
+      "path": "web/img/codex/hero_av_1013.jpg",
+      "size": 18517,
+      "sha256": "b6412b6abdd4dfd602ffcf46b79a0804a9cbe2a2d149b010d0ef5d0be88ac0be"
+    },
+    {
+      "path": "web/img/codex/hero_av_1014.jpg",
+      "size": 18255,
+      "sha256": "3fcfeb2ae88acf49ef7a1279a943ede4102a1099ffd11784d3f1af73fa4136b3"
+    },
+    {
+      "path": "web/img/codex/hero_av_1016.jpg",
+      "size": 17354,
+      "sha256": "23acd6633347c41447bfbfd41de214030513fa0f46caf1b4b598530e3c519f38"
+    },
+    {
+      "path": "web/img/codex/hero_av_1017.jpg",
+      "size": 18049,
+      "sha256": "48e6327716cc2ab85c249047304e32045108a47d2179b7b906fb27d484cf141a"
+    },
+    {
+      "path": "web/img/codex/hero_av_1018.jpg",
+      "size": 16515,
+      "sha256": "938c6bad97c3faf548ffd01ba5eb8e98d1f4c068d2f1c2a8b57d6b0368f9b648"
+    },
+    {
+      "path": "web/img/codex/hero_av_1019.jpg",
+      "size": 14842,
+      "sha256": "d083b3ac4c38ab0a1a78d43d738410e99f710df1bdfa99f6203cc3d6eb16b72e"
+    },
+    {
+      "path": "web/img/codex/hero_av_1020.jpg",
+      "size": 15410,
+      "sha256": "d0fcd469825f856f28f1742a31a52d9f3733f6757b63113e261daaa8333d19fe"
+    },
+    {
+      "path": "web/img/codex/hero_av_1021.jpg",
+      "size": 16366,
+      "sha256": "23993e322b91f95f189272a43edc79509856b7f1a3f41adeef2f6f011110862a"
+    },
+    {
+      "path": "web/img/codex/hero_av_1022.jpg",
+      "size": 18150,
+      "sha256": "696fbe32b7e6ef18a6bcfd9b218657b5734d9729583f947b4271aa91cb32a384"
+    },
+    {
+      "path": "web/img/codex/hero_av_1023.jpg",
+      "size": 19791,
+      "sha256": "a04fa408a45c2e01396a57f0d222c77f9614ebf3ac39858c06b78d5d903ade5b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1024.jpg",
+      "size": 17220,
+      "sha256": "c79bd71f380c370b900546798c6865ec21d9b8c60adb9a3d330a87c46c68c5e1"
+    },
+    {
+      "path": "web/img/codex/hero_av_1025.jpg",
+      "size": 17066,
+      "sha256": "598261efe3477f6303fddf55aa74c49959965a7b3c0f126cbc3606c8dfa47a2c"
+    },
+    {
+      "path": "web/img/codex/hero_av_1026.jpg",
+      "size": 17920,
+      "sha256": "9b2e62a65f2da42005148b7ed4cc5abaf9bd2a7778c4be3130e3af70247af68c"
+    },
+    {
+      "path": "web/img/codex/hero_av_1027.jpg",
+      "size": 18203,
+      "sha256": "a705522cf4dd3d115b8e54cd9cb820513dcc762a994217e28bcb30f0e41b356a"
+    },
+    {
+      "path": "web/img/codex/hero_av_1028.jpg",
+      "size": 18043,
+      "sha256": "b5cb012e11355860cac4da0aae3ff24bcb0110da7fbea87b95e35a5d04d0daa8"
+    },
+    {
+      "path": "web/img/codex/hero_av_1029.jpg",
+      "size": 17161,
+      "sha256": "8b83ac7fa9f8334c0f6c456c717e929437a8576dc3c901a8b5dc3394d4a2eb5b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1031.jpg",
+      "size": 16940,
+      "sha256": "2c93bf8afe8a2f9067e59aa567704d5642f7fb6040b56ca2809244dc342c5586"
+    },
+    {
+      "path": "web/img/codex/hero_av_1032.jpg",
+      "size": 16443,
+      "sha256": "0c7409bb69110c843b633ab7f89f7f5a67b74df153fb4de2e00c9d66a28e6d1b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1033.jpg",
+      "size": 17976,
+      "sha256": "1eb810a98bec1ec67b4868f0ed5b2a5359b0d6f01c1a86279b6fe7728e7a19c7"
+    },
+    {
+      "path": "web/img/codex/hero_av_1034.jpg",
+      "size": 17675,
+      "sha256": "af0ef3f9536db579f88db754328fde84dc601b6bc80d475ef73182c95bf1a961"
+    },
+    {
+      "path": "web/img/codex/hero_av_1035.jpg",
+      "size": 15221,
+      "sha256": "66574ce7d3ffac7ba0240e10c6597d86d85f0e10a16269f554dd40f389e3e346"
+    },
+    {
+      "path": "web/img/codex/hero_av_1036.jpg",
+      "size": 15413,
+      "sha256": "5f66f578bb64eaf2c063f66e949478edda19d8d4186d7ca1ac326349c086db9f"
+    },
+    {
+      "path": "web/img/codex/hero_av_1037.jpg",
+      "size": 14753,
+      "sha256": "6828e49c5450e85a3780283c7b599826b46a1cc31e12ed17492dd5abfd962649"
+    },
+    {
+      "path": "web/img/codex/hero_av_1038.jpg",
+      "size": 14344,
+      "sha256": "e709fe44f6df7613dd81922838396c0ffed271d6badae6a084983e3960e24e76"
+    },
+    {
+      "path": "web/img/codex/hero_av_1039.jpg",
+      "size": 16405,
+      "sha256": "73d543d0ff2d97a8df7fe4d01a0664cc28997b0253b21e43f7c3636e51179208"
+    },
+    {
+      "path": "web/img/codex/hero_av_1040.jpg",
+      "size": 14042,
+      "sha256": "0773781427282e5b49532e0cbb211198be7bad736d9fc6d6fcaf633922687451"
+    },
+    {
+      "path": "web/img/codex/hero_av_1041.jpg",
+      "size": 17734,
+      "sha256": "66fdd57cb0d7f341f45c7e154a61dcaac8c3f5ecdf2ff9de6fbe607da63a7c59"
+    },
+    {
+      "path": "web/img/codex/hero_av_1042.jpg",
+      "size": 17735,
+      "sha256": "faabe830a566ba9abdc12d9697a57067c45fbaef49d1ff731b9d04ecc7d86c10"
+    },
+    {
+      "path": "web/img/codex/hero_av_1043.jpg",
+      "size": 16237,
+      "sha256": "66ee2bef04651d551bac6642ad3a57f8e3bae8699d41911094734d76fc7ac254"
+    },
+    {
+      "path": "web/img/codex/hero_av_1044.jpg",
+      "size": 17220,
+      "sha256": "e3717dc1fa3e4e6dc74fed673561d5b9fb7fd06ad55c12eaf9b33e8ea4c2b6a6"
+    },
+    {
+      "path": "web/img/codex/hero_av_1045.jpg",
+      "size": 16933,
+      "sha256": "74b4f2ece2e9274cfa1f83293d06ff772937aededfc307f857ade2fb6efc6800"
+    },
+    {
+      "path": "web/img/codex/hero_av_1046.jpg",
+      "size": 16351,
+      "sha256": "05c5069d72d7bf78bf1fd5c17d47d63b9b5506caa86c447a66df0f5d73345bd5"
+    },
+    {
+      "path": "web/img/codex/hero_av_1047.jpg",
+      "size": 17839,
+      "sha256": "a7c238b1a7728200ef5809d6e5e5576dc156c3fb9fa461fc290eca02200db75f"
+    },
+    {
+      "path": "web/img/codex/hero_av_1048.jpg",
+      "size": 16350,
+      "sha256": "241fa12daeae92673f803b1904bbb1fd9afc33d6f8521178539cafc09a3d3c1b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1049.jpg",
+      "size": 16995,
+      "sha256": "f421e46ae7b638d0a532e93fd860fec5a3c53fac96503192ef800ffdd478f51b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1050.jpg",
+      "size": 17944,
+      "sha256": "ea91c3210d92efc770327db8a39052ddd9630c96e63308a27c219f2cb0548f5b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1051.jpg",
+      "size": 14034,
+      "sha256": "8984ac6616483ffbe7421cae52971db08f6896164ca1c3fa4b481be220a0055b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1052.jpg",
+      "size": 15089,
+      "sha256": "7f65b1b8fcbd20bd44ce4408f17a63dc9af5dbda5d7b8b83280f8b9c40305eb3"
+    },
+    {
+      "path": "web/img/codex/hero_av_1053.jpg",
+      "size": 15913,
+      "sha256": "6d9d55aceaa028fa8631b25e8250f0bfe0037cd175093ed6c3ecd16f59ca9632"
+    },
+    {
+      "path": "web/img/codex/hero_av_1054.jpg",
+      "size": 14739,
+      "sha256": "6f64550c1264e4b6c817a401a4aef0705af39df4e55a2329af0f1499637a0562"
+    },
+    {
+      "path": "web/img/codex/hero_av_1055.jpg",
+      "size": 18539,
+      "sha256": "a2aae701f232283406f766725754ae2bb1854f95eb5465a2a7ec55f42ee03805"
+    },
+    {
+      "path": "web/img/codex/hero_av_1056.jpg",
+      "size": 18503,
+      "sha256": "e739cb7df2456c053c5a041bf00cfffcf7026d4789fb3003df13a1267d73297b"
+    },
+    {
+      "path": "web/img/codex/hero_av_1057.jpg",
+      "size": 14845,
+      "sha256": "b2fe723c2ea9ad5e97a7419a6f15de8883187d54998db5e903befad2eaf82948"
+    },
+    {
+      "path": "web/img/codex/hero_av_1058.jpg",
+      "size": 17225,
+      "sha256": "7eac47fed4be767dbc47965a05d47720864cce246742a03e6b24203aea4d6fb0"
+    },
+    {
+      "path": "web/img/codex/hero_av_1059.jpg",
+      "size": 13940,
+      "sha256": "c795baeaa0f53f915ada288ebecc356846005eec277baa21a4c2f7502aa4648f"
+    },
+    {
+      "path": "web/img/codex/hero_av_1060.jpg",
+      "size": 14865,
+      "sha256": "f016ce266be554a2d17be4669b08fb25422d6f237e17cacf7655d001b83c4474"
+    },
+    {
+      "path": "web/img/codex/hero_av_1061.jpg",
+      "size": 15947,
+      "sha256": "bc3a1a68e8168f33e93dbc21df488a59403eef7e25863d83a71240d365fe3b3c"
+    },
+    {
+      "path": "web/img/codex/hero_av_1062.jpg",
+      "size": 18769,
+      "sha256": "883cb5e3567fd505a22e3772ab843a876facae96507b9c4238eae332586408c0"
+    },
+    {
+      "path": "web/img/codex/hero_av_1063.jpg",
+      "size": 19673,
+      "sha256": "16498468a52828b469058b9887c01340b3892fa15c568191789e7d5067099065"
+    },
+    {
+      "path": "web/img/codex/hero_av_1064.jpg",
+      "size": 15879,
+      "sha256": "7af663826eb70ad928cacc1a5a4ad34f724bce45c9a745db1e9e774b40d9e7b1"
+    },
+    {
+      "path": "web/img/codex/hero_av_1065.jpg",
+      "size": 16844,
+      "sha256": "9628beebc7c02d76adc0e6491339903aa3f84b75b46d7bff4202a7174b4efcfc"
+    },
+    {
+      "path": "web/img/codex/hero_av_1066.jpg",
+      "size": 14857,
+      "sha256": "6b51642a07d4f6b5ba37119b46e7bc88d2196d5f3c16782e1313276a94421333"
+    },
+    {
+      "path": "web/img/codex/hero_av_1067.jpg",
+      "size": 14301,
+      "sha256": "7120eaf78cf775a0d36a219089a58175dfbe02d6478e8490ddfd019d12f5f180"
+    },
+    {
+      "path": "web/img/codex/hero_av_1068.jpg",
+      "size": 14724,
+      "sha256": "9394a80aaf0585fdb957f215027a578e93432a3530b07841bc913f29e227f0c7"
+    },
+    {
+      "path": "web/img/codex/hero_av_1069.jpg",
+      "size": 16319,
+      "sha256": "0e53ff2e4352fc4626c7df27d4a440fde13d77822e2e48cfde2aa1fd15ad1fb2"
+    },
+    {
+      "path": "web/img/codex/hero_av_1070.jpg",
+      "size": 16946,
+      "sha256": "bb262332876a61def3944c631bda5e37e6fb24dbebab8e3e03ae2eb362672c53"
+    },
+    {
+      "path": "web/img/codex/hero_av_1071.jpg",
+      "size": 18053,
+      "sha256": "f4c7a027e8d506e4984ab24647d9ec4222b4b730977e008afd79db285e442f81"
+    },
+    {
+      "path": "web/img/codex/hero_av_1072.jpg",
+      "size": 12575,
+      "sha256": "4ea50c7f7b6ffc14fc4a9512b8ef02708d261242f1d8318f2be4e83ec030618c"
+    },
+    {
+      "path": "web/img/codex/hero_av_1073.jpg",
+      "size": 17559,
+      "sha256": "5fad666d808b94f4e1d31b43612c870d3110d3ff14e3cc568cdfbeb08de81c92"
+    },
+    {
+      "path": "web/img/codex/hero_av_1074.jpg",
+      "size": 16733,
+      "sha256": "a7e3111505e9e05bcfc835c5b8c5449c3b3cbdae9f410622952d2d1ea3b7fd89"
+    },
+    {
+      "path": "web/img/codex/hero_av_1075.jpg",
+      "size": 16366,
+      "sha256": "acd0d5a4c8eb5ae8376f6e731412c4a153119142689c4df37f4f21d247f758b4"
+    },
+    {
+      "path": "web/img/codex/hero_av_1076.jpg",
+      "size": 16044,
+      "sha256": "ce36aa0047c2b9538d265c6dcd9e55165a62ff689ce7e34e288116b8ebe9c462"
+    },
+    {
+      "path": "web/img/codex/hero_av_1077.jpg",
+      "size": 15532,
+      "sha256": "2c911822ab01cf2ac3cbda42960f0f84a49a53d65aece05f852d37833f8abb79"
+    },
+    {
+      "path": "web/img/codex/hero_av_1078.jpg",
+      "size": 17562,
+      "sha256": "a298e718a4dcb3eefa0bb34850601d747a57ff46e13d6335485c3f47f6f02c60"
+    },
+    {
+      "path": "web/img/codex/hero_av_1079.jpg",
+      "size": 16598,
+      "sha256": "3b967f8fad305ff9fc47e591f175844cf6f038a5b165339bfecd1dac743a4dfc"
+    },
+    {
+      "path": "web/img/codex/hero_av_1080.jpg",
+      "size": 15744,
+      "sha256": "2fccd0b5f3c3c010419db17ab1e1aff4a05e34b4bed6e8f5e8ee44e1341b93fc"
+    },
+    {
+      "path": "web/img/codex/hero_av_1081.jpg",
+      "size": 14198,
+      "sha256": "7fe82a776def584fb17a2b4133ef2e5f63ef8df5e557ffdc046b1b32b8dd7f3e"
+    },
+    {
+      "path": "web/img/codex/hero_av_1082.jpg",
+      "size": 16864,
+      "sha256": "9e9638044b2f1e7b28bb4ad33de17e562b37beb365a27696f72d9e5091610ea5"
+    },
+    {
+      "path": "web/img/codex/hero_av_1083.jpg",
+      "size": 16611,
+      "sha256": "306d06c3d0a7129debb9bd598f1b2d1b53529a3f337168a72fe13af8b41412a4"
+    },
+    {
+      "path": "web/img/codex/hero_av_1084.jpg",
+      "size": 15526,
+      "sha256": "1d0b2682ae43492fbda9515bb950b62dab94aaeae63b7fd056e09b282b6b2967"
+    },
+    {
+      "path": "web/img/codex/hero_av_1085.jpg",
+      "size": 15106,
+      "sha256": "662ecd6e6c011f204468d326bac6cca8490c8808eba72819c0456a875a37e685"
+    },
+    {
+      "path": "web/img/codex/hero_av_1086.jpg",
+      "size": 15596,
+      "sha256": "c7936dee635e14e975a7acd1f7e26325ea3d27e68b1eeb609afb230e8632212f"
+    },
+    {
+      "path": "web/img/codex/hero_av_1087.jpg",
+      "size": 12714,
+      "sha256": "8bd0e441d62ce6866aab026bced48e22e2a515581b24c71b56219c3ee4646cd5"
+    },
+    {
+      "path": "web/img/codex/hero_av_1088.jpg",
+      "size": 16038,
+      "sha256": "01261b6fac4ca83d7c573708d4de68ab4218cf410bc83b7f47196c90f253bbac"
+    },
+    {
+      "path": "web/img/codex/hero_av_1089.jpg",
+      "size": 15163,
+      "sha256": "edfbca9b07a87d50fcd60f9924f0a4991a5fb47497ae59db595a19413cde6656"
+    },
+    {
+      "path": "web/img/codex/hero_av_1090.jpg",
+      "size": 15732,
+      "sha256": "fdc600f035834d0c05b95cd3f985c46e3cc8fdd5e967dbb4c4d8c125749f1b27"
+    },
+    {
+      "path": "web/img/codex/hero_av_1091.jpg",
+      "size": 15390,
+      "sha256": "4997f6adf37c76e8c65f5c8d4abfef428780d0d98dfbddc1d79a83a4f2931186"
+    },
+    {
+      "path": "web/img/codex/hero_av_1092.jpg",
+      "size": 14165,
+      "sha256": "d2fc208ff76f010bf0f714ec7cee34c922b174ba2f813e9ab9a34d24d6792156"
+    },
+    {
+      "path": "web/img/codex/hero_av_1093.jpg",
+      "size": 15602,
+      "sha256": "940ae8dd05ea528b4e8dd012f9bc34ffeb92116716067969c68f0e58a6d704e0"
+    },
+    {
+      "path": "web/img/codex/hero_av_1094.jpg",
+      "size": 13756,
+      "sha256": "cb2c413a4980d137baf4b8724900b977e195755d723d56df034e7787d2580841"
+    },
+    {
+      "path": "web/img/codex/hero_av_1095.jpg",
+      "size": 14224,
+      "sha256": "7069e7440ef8b3a275317eddd84ff0bf065e5ceebc2334806242f25d0d958c19"
+    },
+    {
+      "path": "web/img/codex/hero_av_1096.jpg",
+      "size": 14447,
+      "sha256": "5758efa299f586e7a2a8ac3f48caac17290df3a83a22c2772a88824f217536b5"
+    },
+    {
+      "path": "web/img/codex/hero_av_1097.jpg",
+      "size": 16302,
+      "sha256": "f1fbcdbbb5aa86bf7af25027cc7dba9df439f7ecf69f7810ab06a589c40692b7"
+    },
+    {
+      "path": "web/img/codex/hero_av_1098.jpg",
+      "size": 13875,
+      "sha256": "e92b591e79f9c13be3fe7121ae4a6e8dfd81457b6fc966f336a3fb30c272fdb7"
+    },
+    {
+      "path": "web/img/codex/hero_av_1099.jpg",
+      "size": 17158,
+      "sha256": "0aec762fa49eba81c24e4114cd27b1f7699a39d02be3e2839a38c783952f5157"
+    },
+    {
+      "path": "web/img/codex/hero_av_1100.jpg",
+      "size": 15676,
+      "sha256": "a1a0e098af74028bdf381f9305b5e3ebca293ff5d72e70e0ad3f1895acd9415d"
+    },
+    {
+      "path": "web/img/codex/hero_av_1101.jpg",
+      "size": 17412,
+      "sha256": "55d574f65c1c2c5d893d6fffa8113f2b322778391b751d57f83c51e75e835dd0"
+    },
+    {
+      "path": "web/img/codex/hero_av_1102.jpg",
+      "size": 15514,
+      "sha256": "90e1002fc919727c9dcf033acf6b733d82cd03163a87751b09503e911aafba1f"
+    },
+    {
+      "path": "web/img/codex/hero_av_1103.jpg",
+      "size": 15678,
+      "sha256": "5aa67c49b2be918976e105f7b1048df33974a6dc5df54e26ebb76172d7a2087a"
+    },
+    {
+      "path": "web/img/codex/hero_av_1104.jpg",
+      "size": 14192,
+      "sha256": "ab713c60426a721a84b0475e42562537f5fa268dfe0e12c48c98b97c1df9a770"
+    },
+    {
+      "path": "web/img/codex/hero_av_1105.jpg",
+      "size": 18085,
+      "sha256": "87f88b0b4576aa94b7fb5ef74448caca2bd97fe451ef5a0be18877f98de7657c"
+    },
+    {
+      "path": "web/img/codex/hero_av_1106.jpg",
+      "size": 13513,
+      "sha256": "fcb44e090299b3e9dffadd1026b71d8fb0b2365ec55333fe92d663e58ce26826"
+    },
+    {
+      "path": "web/img/codex/hero_av_1107.jpg",
+      "size": 15040,
+      "sha256": "736f9f42bc5b8adc6e358becdec22d12b6e2fb9b649af8fcd67f851f650f1971"
+    },
+    {
+      "path": "web/img/codex/hero_av_1108.jpg",
+      "size": 15516,
+      "sha256": "06a2dc667867be158e187bedf7882d10b11fc2a8bbc0980f7770b08dcbe2e697"
+    },
+    {
+      "path": "web/img/codex/hero_av_1109.jpg",
+      "size": 14158,
+      "sha256": "71711979acedf6e153b28fb11d9bbdfd0f6569a77586323ebce3605ecac2da30"
+    },
+    {
+      "path": "web/img/codex/hero_av_1110.jpg",
+      "size": 14500,
+      "sha256": "63805fa04fbd6bd96d8ac05154b81a6544138be092e5c279af990e9e707043e6"
+    },
+    {
+      "path": "web/img/codex/hero_av_1111.jpg",
+      "size": 16577,
+      "sha256": "522e36f818a6ead8b235da57dea98dc5e4cd690ac9ef70f56bb7519b380e80cf"
+    },
+    {
+      "path": "web/img/codex/hero_av_1112.jpg",
+      "size": 15412,
+      "sha256": "cf1ca053f3d24846da37c51cae860e22b303b1bff52e90fcffc4a301645f84b9"
     },
     {
       "path": "web/img/codex/skill_1001.jpg",
@@ -2204,13 +2754,13 @@
     },
     {
       "path": "web/js/modals.js",
-      "size": 4627,
-      "sha256": "183e343c84181d45e6f46a83e7374afe103184cf693c17ff4425ebab3c6a11e7"
+      "size": 4674,
+      "sha256": "0c720975f136e9478c63e02b0b94ed4f168c6e20376e1e002538f3a25b42e659"
     },
     {
       "path": "web/js/render.js",
-      "size": 16215,
-      "sha256": "11f8506b12c3f567b52bbac14e58e9c26becbcb9d8559614b66b0afad0ad3415"
+      "size": 17221,
+      "sha256": "c14eda31750a79a52fab7dabd8ad591d43715e796b88488b5392c2be8e9b8f64"
     },
     {
       "path": "web/js/state.js",
@@ -2224,8 +2774,8 @@
     },
     {
       "path": "web/styles.css",
-      "size": 29782,
-      "sha256": "2e2bade5cd6d319251e80a09db2f58541d3d883e62d853ea0ff768ac22d748a2"
+      "size": 31688,
+      "sha256": "e9a6317f26dfc34eddbea754095fddd80a9b0f1da1468b173d5f3e9057e113d4"
     },
     {
       "path": "web/teams.html",

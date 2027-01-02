@@ -51,6 +51,7 @@ def slim_hero(h):
     return {
         "id": h["id"], "name": h["name"], "country": h["country"],
         "icon": local_img(f"./img/codex/hero_{h['id']}.jpg"),
+        "avatar": local_img(f"./img/codex/hero_av_{h['id']}.jpg"),
         "unit_cost": h["unit_cost"], "quality": h["quality"], "archetype": h["archetype"],
         "atk_range": h["atk_range"], "move_range": h["move_range"],
         "apt": {k: APT[h[v]] for k, v in APT_KEY.items()},

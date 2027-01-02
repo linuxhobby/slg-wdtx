@@ -194,7 +194,7 @@ function buildCodexRows() {
   switch (S.codexCat) {
     case 'heroes':
       return S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, img: x.icon || '', tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     case 'skills':
       return S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, img: x.img || '', tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
@@ -220,7 +220,24 @@ export function renderCodex() {
     `<button class="pill${S.codexCat === k ? ' active' : ''}" data-codex="${k}">${label} (${S.game.meta.counts[k]})</button>`).join('');
   const rows = buildCodexRows();
   rows.forEach((r, i) => { r._i = i; });
-  $('codexList').innerHTML = rows.length ? rows.map((r) => `
+  const listEl = $('codexList');
+  if (S.codexCat === 'heroes') {
+    listEl.className = 'codex-list codex-grid';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-card" data-codex-idx="${r._i}">
+      <div class="codex-card-portrait">
+        ${r.avatar ? `<img src="${esc(r.avatar)}" alt="${esc(r.name)}" loading="lazy">` : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
+        <span class="codex-card-cost">${esc(r.cost)} 御</span>
+        ${r.owned ? '<span class="codex-card-owned">已拥有</span>' : ''}
+      </div>
+      <div class="codex-card-body">
+        <div class="codex-card-head"><b>${esc(r.name)}</b><span class="tag">${esc(r.camp)}</span></div>
+        <span class="codex-card-skill" title="${esc(r.desc)}">${esc(r.desc)}</span>
+      </div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  } else {
+    listEl.className = 'codex-list';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
     <div class="codex-row" data-codex-idx="${r._i}">
       <div class="codex-left">
         ${r.img ? `<img class="codex-thumb" src="${esc(r.img)}" alt="" loading="lazy">` : ('img' in r ? `<span class="codex-thumb placeholder">${esc(r.name.slice(0, 1))}</span>` : '')}
@@ -232,7 +249,8 @@ export function renderCodex() {
       </div>
       <div class="codex-desc" title="${esc(r.desc)}">${esc(r.desc)}</div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
-  $('codexList')._rows = rows;
+  }
+  listEl._rows = rows;
 }
 
 export function renderRules() {
