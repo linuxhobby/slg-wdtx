@@ -161,6 +161,8 @@ input[type="search"] { min-width: 230px; }
 .share-stack.home-team-grid { grid-template-columns: minmax(0, 1fr); }
 .share-stack.home-team-grid .share-body { grid-template-columns: minmax(0, 3fr) minmax(230px, 1fr); }
 .share-stack.home-team-grid .share-portrait { height: clamp(220px, 20vw, 280px); }
+.share-stack.home-team-grid .share-team-name { font-size: 22px; }
+.share-stack.home-team-grid .share-team-name span { font-size: 18px; padding: 1px 10px 2px; }
 @media (max-width: 1080px) { .share-stack.home-team-grid .share-body { grid-template-columns: 1fr; } }
 .team-link-card {
   display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 8px;
@@ -199,9 +201,13 @@ input[type="search"] { min-width: 230px; }
   color: #2a160d; background: linear-gradient(180deg, #d7ab5e, #a87425);
   box-shadow: inset 0 0 0 1px rgba(255, 247, 222, .5), 0 2px 6px rgba(0, 0, 0, .25);
 }
-.share-team-name { font-size: 20px; color: #ffe9bd; line-height: 1.3; }
-.share-team-name span { font-size: 14px; font-weight: 400; color: #d1b07c; margin-left: 6px; }
-.share-team-kicker { font-size: 12.5px; color: #d8b98e; margin-top: 2px; }
+.share-team-name { font-size: 22px; color: #ffe9bd; line-height: 1.35; }
+.share-team-name span {
+  display: inline-block; margin-left: 10px; padding: 1px 10px 2px; vertical-align: 2px;
+  font-size: 18px; font-weight: 700; letter-spacing: .04em; color: #ffe0a0;
+  background: rgba(0, 0, 0, .26); border: 1px solid rgba(226, 184, 106, .55); border-radius: 6px;
+}
+.share-team-kicker { font-size: 13px; color: #e3c79f; margin-top: 3px; }
 .share-score {
   flex: none; font-size: 13px; font-weight: 700; color: #ffe7b6; white-space: nowrap;
   background: rgba(0, 0, 0, .28); border: 1px solid #a47c40; border-radius: 999px; padding: 5px 12px;
@@ -704,8 +710,8 @@ input[type="search"] { min-width: 230px; }
   .share-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .share-header { padding: 11px 14px; gap: 8px; }
   .share-badge { padding: 4px 9px; font-size: 13px; }
-  .share-team-name { font-size: 18px; }
-  .share-team-name span { font-size: 13px; }
+  .share-team-name { font-size: 20px; }
+  .share-team-name span { font-size: 17px; padding: 1px 9px 2px; margin-left: 8px; }
   .share-score { font-size: 12px; padding: 4px 9px; }
   .share-body { grid-template-columns: 1fr; }
   .share-board { max-width: none; width: 100%; }
