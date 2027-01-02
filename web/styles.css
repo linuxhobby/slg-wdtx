@@ -549,6 +549,15 @@ input[type="search"] { min-width: 230px; }
 }
 
 .rules-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 18px; }
+.rules-fold {
+  margin-top: 20px; padding: 14px 18px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.rules-fold summary {
+  cursor: pointer; font-size: 15px; font-weight: 650; color: var(--crimson-deep); padding: 2px 0;
+}
+.rules-fold summary:hover { color: var(--crimson); }
+.rules-fold .rules-grid { margin-top: 14px; }
 .rule-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
 .rule-card h3 { color: var(--crimson); margin-bottom: 12px; }
 .rule-card ul { margin: 0; padding-left: 20px; color: var(--text-dim); font-size: 14px; }

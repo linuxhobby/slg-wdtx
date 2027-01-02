@@ -10,7 +10,7 @@
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
   "file_count": 585,
-  "total_bytes": 13834015,
+  "total_bytes": 13832519,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -394,13 +394,13 @@
     },
     {
       "path": "web/app.html",
-      "size": 6818,
-      "sha256": "93e0618b7e6f7b009edaaae01e38ba3745199c7bdd55ef296a0c31d1a67d8a38"
+      "size": 6681,
+      "sha256": "ca83614ceb4c30e1a85bad6c911c6fa950cd20ebf310d5cc2b43d38784524559"
     },
     {
       "path": "web/app.js",
-      "size": 5042,
-      "sha256": "48b4e6c127675d4a656b4b8b187d6406bee1184cc649947203b5ca73250f0371"
+      "size": 5033,
+      "sha256": "b2201fa61604dc3026f4ccb720ad573757ef0738e78a416627e86519e5aed9c3"
     },
     {
       "path": "web/data/game.json",
@@ -2914,8 +2914,8 @@
     },
     {
       "path": "web/index.html",
-      "size": 5434,
-      "sha256": "b1eb33415bf0ad4359bdc8af5f846f980c21af25d614cca25c45c076ed962e96"
+      "size": 5110,
+      "sha256": "bbc832c9c389090477ca1201028252e344d0273fbbc2802f0212d1aeec09a86a"
     },
     {
       "path": "web/js/actions.js",
@@ -2939,8 +2939,8 @@
     },
     {
       "path": "web/js/render.js",
-      "size": 22813,
-      "sha256": "2d2320224b8074d031f22c6b8a97c80f9c21d899f7bf34e7749fa33d728b224d"
+      "size": 21507,
+      "sha256": "65a89d479611f912107cf38559100ed4acab491aff39b87e8cd8789de91860a4"
     },
     {
       "path": "web/js/state.js",
@@ -2954,13 +2954,13 @@
     },
     {
       "path": "web/styles.css",
-      "size": 34689,
-      "sha256": "1b3b1453d67852e124ef883c6b271734e8f0f30469353e3aa0f0a55d8a677c62"
+      "size": 35057,
+      "sha256": "07c5dc3232665424f6c5880cbfaf2acd7d5c5053fc64ea75b742225035732029"
     },
     {
       "path": "web/teams.html",
-      "size": 41831,
-      "sha256": "c2f4658d53ae866ac5d48d9cd897f31e20cbcceb9c3c7cd2a295873d8a7ce1db"
+      "size": 41743,
+      "sha256": "4c658cb236834130814c1316326e2cf71cd8769799fbfc71f6ee772c4c5cc494"
     }
   ],
   "mentor_analysis": "data/account/current_plans/answer_master_mentor.md",

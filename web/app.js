@@ -108,7 +108,7 @@ async function init() {
       renderCodex();
     }
     const wantTab = params.get('tab');
-    const tab = ['pool', 'builder', 'codex', 'rules'].includes(wantTab) ? wantTab : 'pool';
+    const tab = ['pool', 'builder', 'codex'].includes(wantTab) ? wantTab : 'pool';
     switchTab(tab);
     syncNav(tab);
   } catch (err) {

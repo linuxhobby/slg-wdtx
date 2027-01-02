@@ -12,7 +12,7 @@ export function switchTab(tab) {
     b.classList.toggle('active', on);
     b.setAttribute('aria-selected', String(on));
   });
-  ['pool', 'builder', 'codex', 'rules'].forEach((t) => { $('tab-' + t).hidden = t !== tab; });
+  ['pool', 'builder', 'codex'].forEach((t) => { $('tab-' + t).hidden = t !== tab; });
 }
 
 export function renderPoolStats() {
@@ -335,12 +335,6 @@ export function renderCodex() {
 
 export function renderRules() {
   $('rulesGrid').innerHTML = `
-    <div class="rule-card"><h3>数据口径（铁律）</h3><ul>
-      <li>武将、战法、缘分、兵种、装备特技名称与数值全部来自本包 <code>data/raw/*.json</code>，禁止凭记忆补写。</li>
-      <li>官方 <code>a→b</code> 不得只写上限，不得编造 1–10 级分档。</li>
-      <li>四档可信度：<code>确定 / 高概率 / 待验证 / 不可验证</code>。</li>
-      <li>不给模拟胜率；未指定对手时不称「唯一最强」。</li>
-    </ul></div>
     <div class="rule-card"><h3>兵种与站位（社区经验口径）</h3><ul>
       <li>兵种加成 <b>5% / 10% / 20%</b>、同阵营齐心最多 <b>+10%</b>、站位距离矩阵均为社区经验口径，<b>官方未公布公式</b>。</li>
       <li>档位由<b>兵种卡阶位</b>决定；适性（优/良/凡/无）只是准入条件。</li>
@@ -350,13 +344,6 @@ export function renderRules() {
       <li>3 人编队、1 名主将、御值上限 <b>18</b>；同队与跨队可学战法 <b>1/1 唯一</b>。</li>
       <li>自带战法固定不可作为可学战法分配。</li>
       <li>兵书条件：<code>追击之书</code> 需三人皆骑兵；<code>兵势之书</code> 需三人兵种类型互不相同。</li>
-      <li>输出前必须双校验：<code>python tools/query.py check plan.json</code> → errors 0；<code>python tools/verify_output.py 输出.md</code> → ERROR 0。</li>
-    </ul></div>
-    <div class="rule-card"><h3>本地刷新与部署</h3><ul>
-      <li>数据更新后运行 <code>python tools/build_web_data.py</code> 重建 <code>web/data/*.json</code>。</li>
-      <li>完整性自检：<code>python smoke_test.py</code>。</li>
-      <li>本页为纯静态站点，可直接部署到 GitHub Pages（仓库 <code>Settings → Pages</code> 选 <code>/web</code> 或启用内置 Actions 工作流）。</li>
-      <li><b>隐私提示</b>：若仓库公开，当前账号卡池与差异记录将随网页公开；介意请使用私有仓库或仅部署官方图鉴数据。</li>
     </ul></div>
   `;
 }

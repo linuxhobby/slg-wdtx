@@ -22,7 +22,6 @@
       <a class="tab-link" href="./app.html?tab=codex" data-nav="codex">全量图鉴</a>
       <a class="tab-link" href="./app.html?tab=builder" data-nav="builder">配将台</a>
       <a class="tab-link" href="./app.html?tab=pool" data-nav="pool">我的卡池</a>
-      <a class="tab-link" href="./app.html?tab=rules" data-nav="rules">规则速查</a>
     </nav>
     <div class="pool-badge" id="poolBadge">加载中…</div>
   </header>
@@ -111,6 +110,10 @@
           <div id="builderDetail" class="muted">选择武将与战法后，这里展示官方元数据与原文。</div>
         </div>
       </div>
+      <details class="rules-fold">
+        <summary>配队规则速查（兵种与站位 · 配队硬约束）</summary>
+        <div class="rules-grid" id="rulesGrid"></div>
+      </details>
     </section>
 
     <!-- 全量图鉴 -->
@@ -129,12 +132,6 @@
       <div class="codex-list" id="codexList"></div>
     </section>
 
-    <!-- 规则速查 -->
-    <section id="tab-rules" class="panel" hidden>
-      <p class="eyebrow">口径与边界 · 数据只来自本包</p>
-      <h2>规则速查</h2>
-      <div class="rules-grid" id="rulesGrid"></div>
-    </section>
   </main>
 
   <footer class="site-footer">
