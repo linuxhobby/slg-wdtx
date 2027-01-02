@@ -506,27 +506,22 @@ input[type="search"] { min-width: 230px; }
 .equip-cover {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
   width: 100%; height: 100%; padding: 36px 12px 12px; text-align: center; box-sizing: border-box;
-  background: radial-gradient(circle at 50% 42%, #7a5236 0%, #3a2519 62%, #24160f 100%);
+  /* 色相按武器→甲胄→宝物在 10°（绛红）到 40°（金棕）之间连续过渡，避免三色跳变 */
+  background: radial-gradient(circle at 50% 42%,
+    hsl(var(--eq-h, 25), 46%, 35%) 0%,
+    hsl(var(--eq-h, 25), 44%, 21%) 62%,
+    hsl(var(--eq-h, 25), 42%, 11%) 100%);
 }
-/* 装备特技三类不同底色：宝物·金棕 / 武器·绛红 / 甲胄·钢蓝 */
-.codex-card.is-equip.equip-weapon .equip-cover {
-  background: radial-gradient(circle at 50% 42%, #8e3b2c 0%, #431c15 62%, #220d09 100%);
+.codex-card.is-equip .equip-type {
+  color: hsl(var(--eq-h, 25), 58%, 26%);
+  background: hsl(var(--eq-h, 25), 62%, 90%);
+  border-color: hsl(var(--eq-h, 25), 40%, 68%);
 }
-.codex-card.is-equip.equip-armor .equip-cover {
-  background: radial-gradient(circle at 50% 42%, #4d6982 0%, #253342 62%, #111a23 100%);
-}
-.codex-card.is-equip.equip-weapon .equip-name { color: #ffe2c8; }
-.codex-card.is-equip.equip-weapon .equip-max { color: #ffcfa6; }
-.codex-card.is-equip.equip-armor .equip-name { color: #eaf2fb; text-shadow: 0 2px 10px rgba(0, 0, 0, .5); }
-.codex-card.is-equip.equip-armor .equip-max { color: #cfe3f7; }
-.codex-card.is-equip.equip-treasure .equip-type { color: #7d5210; background: #f9e9c4; border-color: #dcc08a; }
-.codex-card.is-equip.equip-weapon .equip-type { color: #7c1f18; background: #f9dfd8; border-color: #d9aba1; }
-.codex-card.is-equip.equip-armor .equip-type { color: #234a6b; background: #e0eefb; border-color: #a8c5de; }
 .equip-name {
-  font-size: 36px; font-weight: 700; letter-spacing: 4px; line-height: 1.1; color: #f5dfb2;
+  font-size: 36px; font-weight: 700; letter-spacing: 4px; line-height: 1.1; color: #f7e5c6;
   text-shadow: 0 2px 10px rgba(0, 0, 0, .45);
 }
-.equip-max { font-size: 15px; font-weight: 600; color: #ffd9a0; line-height: 1.4; }
+.equip-max { font-size: 15px; font-weight: 600; color: hsl(var(--eq-h, 25), 72%, 82%); line-height: 1.4; }
 .equip-max em {
   font-style: normal; font-size: 12.5px; font-weight: 500; color: #eadcc4;
   background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .24);
