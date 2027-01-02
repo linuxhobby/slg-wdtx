@@ -1,5 +1,5 @@
 /* 页面渲染 */
-import { $, APT_KEY, CAMP_CLASS, CODEX_CATS, GRADE_CN, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag } from './constants.js';
+import { $, APT_KEY, CAMP_CLASS, CODEX_CATS, GRADE_CN, POSITIONS, RANK_CLASS, esc, fmtMeta, gradeTag, posLabel } from './constants.js';
 import { S } from './state.js';
 import { campOf, effectiveSelf, heroApt, isOwnedHero, isOwnedSkill, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
 import { checkPlan } from './validator.js';
@@ -180,7 +180,7 @@ export function renderBuilder() {
           }).join('')}</select></label>
           <div class="bld-row2">
             <label><span>身份</span><select class="bld-select" data-role="${i}"><option value="主"${slot.role === '主' ? ' selected' : ''}>主将</option><option value="副"${slot.role === '副' ? ' selected' : ''}>副将</option></select></label>
-            <label><span>站位</span><select class="bld-select" data-pos="${i}">${POSITIONS.map((p) => `<option value="${p}"${p === slot.pos ? ' selected' : ''}>${p}</option>`).join('')}</select></label>
+            <label><span>站位</span><select class="bld-select" data-pos="${i}">${POSITIONS.map((p) => `<option value="${p}"${p === slot.pos ? ' selected' : ''}>${posLabel(p)}</option>`).join('')}</select></label>
           </div>
           <label><span>兵种卡</span><select class="bld-select" data-arm="${i}"><option value="">— 未选择 —</option>${arms.map((a) => {
             const rank = apt ? apt[a.type[0]] : '';
@@ -204,9 +204,9 @@ export function renderBuilder() {
     const idx = S.slots.findIndex((s) => s.pos === p && s.hero);
     if (idx >= 0) {
       const sl = S.slots[idx];
-      return `<div class="hex occupied"><div class="hex-in"><b>${esc(sl.hero)}</b><small>${sl.role === '主' ? '主' : '副'} · ${esc(p)}</small></div></div>`;
+      return `<div class="hex occupied"><div class="hex-in"><b>${esc(sl.hero)}</b><small>${sl.role === '主' ? '主' : '副'} · ${esc(posLabel(p))}</small></div></div>`;
     }
-    return `<div class="hex empty"><div class="hex-in">${esc(p)}</div></div>`;
+    return `<div class="hex empty"><div class="hex-in">${esc(posLabel(p))}</div></div>`;
   }).join('');
 
   const bondInfo = check.info.filter((x) => x.startsWith('缘分成立') || x.includes('齐心'));

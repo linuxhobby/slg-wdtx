@@ -3,6 +3,7 @@ export const APT_KEY = { '枪': 'spearman', '骑': 'cavalry', '盾': 'shield', '
 export const RANK_CLASS = { '优': 'r3', '良': 'r2', '凡': 'r1', '无': 'r0' };
 export const RANK_VALUE = { '无': 0, '凡': 1, '良': 2, '优': 3 };
 export const POSITIONS = ['行1前', '行1后', '行2前', '行2后', '行3前', '行3后'];
+export const posLabel = (p) => String(p || '').replace(/^行(\d)([前后])$/, '$2$1');
 export const CAMPS = ['全部', '主', '魏', '蜀', '吴', '群'];
 export const CAMP_CLASS = { '魏': 'camp-wei', '蜀': 'camp-shu', '吴': 'camp-wu', '群': 'camp-qun', '主': 'camp-zhu' };
 export const CODEX_CATS = [

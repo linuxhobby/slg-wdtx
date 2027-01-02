@@ -1,5 +1,5 @@
 /* 配队合规校验：与 tools/query.py check 同口径 */
-import { RANK_VALUE } from './constants.js';
+import { RANK_VALUE, posLabel } from './constants.js';
 import { S } from './state.js';
 import { effectiveSelf, heroApt, isOwnedHero, isOwnedSkill } from './data.js';
 
@@ -49,7 +49,7 @@ export function checkPlan() {
     const names = sl.concat(es ? [es.name] : []);
     const maxr = Math.max(0, ...names.map((n) => S.SK.get(n) ? S.SK.get(n).attack_range : 0));
     const cover = (S.game.posTable[m.pos] || []).filter((d) => d <= maxr).length;
-    info.push(`${h.name} ${m.pos} 最大战法射程 ${maxr}，覆盖敌位 ${cover}/6`);
+    info.push(`${h.name} ${posLabel(m.pos)} 最大战法射程 ${maxr}，覆盖敌位 ${cover}/6`);
   });
 
   allBooks.forEach((name) => {

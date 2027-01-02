@@ -1,5 +1,6 @@
 /* 配队操作：加入武将、导出 plan.json、复制摘要 */
 import { S } from './state.js';
+import { posLabel } from './constants.js';
 import { effectiveSelf, heroApt, lordSelf, ownedHeroNames, ownedSkillNames } from './data.js';
 import { checkPlan } from './validator.js';
 import { toast } from './modals.js';
@@ -57,7 +58,7 @@ export function copySummary() {
     const h = m.hero ? S.H.get(m.hero) : null;
     if (!h) return;
     const es = effectiveSelf(h.name);
-    lines.push(`${i + 1}号位 ${m.role}｜${h.name}（${h.country} ${h.unit_cost}御）${m.pos} ${m.arm || '未选兵种'}｜${lordSelf(h.name) ? '当前专长' : '自带'} ${es ? es.name : '—'}｜可学 ${m.skills.filter(Boolean).join('、') || '—'}`);
+    lines.push(`${i + 1}号位 ${m.role}｜${h.name}（${h.country} ${h.unit_cost}御）${posLabel(m.pos)} ${m.arm || '未选兵种'}｜${lordSelf(h.name) ? '当前专长' : '自带'} ${es ? es.name : '—'}｜可学 ${m.skills.filter(Boolean).join('、') || '—'}`);
   });
   r.errors.forEach((e) => lines.push('✕ ' + e));
   r.info.forEach((x) => lines.push('· ' + x));

@@ -1,4 +1,5 @@
 /* 主流推荐队伍：渲染 43 套官方配将并按御值 / 题材 / 适合场景筛选 */
+import { posLabel } from './constants.js';
 const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g,
   (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -40,7 +41,7 @@ function renderMember(m) {
       </div>
     </div>
     <div class="share-arm-row"><span class="share-arm-name arm-${esc(m.armQuality)}">${esc(m.arm)}</span><span class="share-arm-stat">射${esc(m.armRange)} 移${esc(m.armMove)}</span></div>
-    <div class="share-role-row"><span class="share-role${m.role === '主' ? '' : ' sub'}">${esc(m.role || '副')}</span>${esc(m.pos || '—')}</div>
+    <div class="share-role-row"><span class="share-role${m.role === '主' ? '' : ' sub'}">${esc(m.role || '副')}</span>${esc(posLabel(m.pos) || '—')}</div>
     <div class="share-skills">${skills}</div>
     <div class="share-point-row"><span class="share-point-label">推荐加点数</span><span class="share-point-val">${esc(m.points || '—')}</span></div>
   </div>`;
@@ -51,8 +52,8 @@ export function renderTeam(t, cap) {
   const posMap = new Map(members.map((m) => [m.pos, m]));
   const hexes = BOARD.map((pos) => {
     const m = posMap.get(pos);
-    if (!m) return `<div class="hex empty"><div class="hex-in">${pos}</div></div>`;
-    return `<div class="hex occupied"><div class="hex-in"><b>${esc(m.hero)}</b><small>${esc(m.role)} · ${pos}</small></div></div>`;
+    if (!m) return `<div class="hex empty"><div class="hex-in">${esc(posLabel(pos))}</div></div>`;
+    return `<div class="hex occupied"><div class="hex-in"><b>${esc(m.hero)}</b><small>${esc(m.role)} · ${esc(posLabel(pos))}</small></div></div>`;
   }).join('');
   const tags = [...(t.tags || [])];
   if (cap && t.cost > cap) tags.push('超我上限');
