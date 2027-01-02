@@ -275,7 +275,7 @@ function buildCodexRows() {
   switch (S.codexCat) {
     case 'heroes':
       return S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.art || x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     case 'skills': {
       const list = S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q));
       const lordOrder = new Map(S.game.lords.map((l, i) => [l.name, i]));
