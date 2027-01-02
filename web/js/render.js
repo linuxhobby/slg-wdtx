@@ -118,7 +118,12 @@ export function renderSkills() {
 
 export function renderBuilder() {
   const ownedH = ownedHeroNames();
-  const allSkills = ownedSkillNames();
+  const ownedS = ownedSkillNames();
+  const ownedHSet = new Set(ownedH);
+  const ownedSSet = new Set(ownedS);
+  const heroNames = ownedH.concat(S.game.heroes.map((x) => x.name).filter((n) => !ownedHSet.has(n)));
+  const learnable = S.game.skills.filter((x) => !x.self).map((x) => x.name);
+  const skillNames = ownedS.concat(learnable.filter((n) => !ownedSSet.has(n)));
   const check = checkPlan();
   const panel = $('builderPanel');
   const picked = S.slots.filter((m) => m.hero).map((m) => m.hero);
@@ -134,10 +139,11 @@ export function renderBuilder() {
     const arms = S.game.arms.filter((a) => !apt || RANK_CLASS[apt[a.type[0]]] !== 'r0');
     const usedElsewhere = new Set();
     S.slots.forEach((sl, j) => { if (j !== i) sl.skills.forEach((x) => { if (x) usedElsewhere.add(x); }); });
-    const skillOpts = (val) => `<option value="">— 未选择 —</option>` + allSkills.map((sn) => {
+    const skillOpts = (val) => `<option value="">— 未选择 —</option>` + skillNames.map((sn) => {
       const sk = S.SK.get(sn);
       const taken = usedElsewhere.has(sn) && sn !== val;
-      return `<option value="${esc(sn)}"${sn === val ? ' selected' : ''}${taken ? ' disabled' : ''}>${esc(sn)} ${esc(sk ? fmtMeta(sk) : '')}${taken ? '（他位已选）' : ''}</option>`;
+      const own = ownedSSet.has(sn) ? '（已拥有）' : '';
+      return `<option value="${esc(sn)}"${sn === val ? ' selected' : ''}${taken ? ' disabled' : ''}>${esc(sn)} ${esc(sk ? fmtMeta(sk) : '')}${own}${taken ? '（他位已选）' : ''}</option>`;
     }).join('');
     const camp = h ? campOf(h) : '';
     const av = h ? (h.avatar || h.icon || '') : '';
@@ -160,9 +166,10 @@ export function renderBuilder() {
           ${h ? `<div class="share-namebar"><span class="share-camp ${CAMP_CLASS[camp] || 'camp-qun'}">${esc(camp)}</span><b>${esc(h.name)}</b><span class="share-level">${esc(h.unit_cost)} 御</span></div>` : ''}
         </div>
         <div class="bld-fields">
-          <label><span>武将</span><select class="bld-select" data-hero="${i}"><option value="">— 未选择 —</option>${ownedH.map((n) => {
+          <label><span>武将</span><select class="bld-select" data-hero="${i}"><option value="">— 未选择 —</option>${heroNames.map((n) => {
             const x = S.H.get(n);
-            return `<option value="${esc(n)}"${n === slot.hero ? ' selected' : ''}>${esc(n)} · ${x.unit_cost}御 · ${esc(x.country)}</option>`;
+            const own = ownedHSet.has(n) ? '（已拥有）' : '';
+            return `<option value="${esc(n)}"${n === slot.hero ? ' selected' : ''}>${esc(n)} · ${x.unit_cost}御 · ${esc(x.country)}${own}</option>`;
           }).join('')}</select></label>
           <div class="bld-row2">
             <label><span>身份</span><select class="bld-select" data-role="${i}"><option value="主"${slot.role === '主' ? ' selected' : ''}>主将</option><option value="副"${slot.role === '副' ? ' selected' : ''}>副将</option></select></label>
