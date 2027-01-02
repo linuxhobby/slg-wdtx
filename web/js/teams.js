@@ -63,9 +63,11 @@ export function renderTeam(t, cap) {
   const kicker = `#${String(t.no).padStart(2, '0')} · ${esc(t.sourceLabel)} · ${esc(t.themeLabel)} · ${main ? `${esc(main.hero)}（主）` : ''}${others.length ? ` / ${others.map(esc).join(' / ')}` : ''}`;
   const desc = t.desc
     ? `<p><b>说明</b>：${esc(t.desc).replace(/\r?\n/g, '<br>')}</p>` : '';
+  const guide = t.guide ? `<p><b>导读</b>：${esc(t.guide)}</p>` : '';
+  const tweak = t.tweak ? `<p><b>微调</b>：${esc(t.tweak)}</p>` : '';
   const arms = members.map((m) => `${esc(m.arm)}（${esc(m.armType)}·${esc(m.armQuality)}阶）`).join(' / ');
   const search = [
-    t.title, t.sub, t.themeLabel, t.sourceLabel, t.desc, ...(t.tags || []),
+    t.title, t.sub, t.themeLabel, t.sourceLabel, t.desc, t.guide, t.tweak, ...(t.tags || []),
     ...members.flatMap((m) => [m.hero, m.arm, ...(m.skills || []).map((s) => s.name)]),
   ].join(' ').toLowerCase();
   return `<article class="share-panel" id="team-${esc(t.no)}" data-cost="${costBand(t.cost)}" data-theme="${esc(t.theme)}" data-fit="${esc(t.fit)}" data-search="${esc(search)}">
@@ -86,6 +88,8 @@ export function renderTeam(t, cap) {
         <div class="board-head"><span>阵型</span><small>6 格部署 · ${esc(t.cost)} 御</small></div>
         <div class="hex-grid">${hexes}</div>
         <div class="board-notes">
+          ${guide}
+          ${tweak}
           ${desc}
           <p><b>兵种</b>：${arms}</p>
         </div>
