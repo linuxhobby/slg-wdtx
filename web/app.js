@@ -1,4 +1,4 @@
-/* 王道天下 · 配将台 —— 入口模块（纯静态，无外部依赖） */
+/* 三国志.王道天下.配将台 —— 入口模块（纯静态，无外部依赖） */
 import { $, CAMPS } from './js/constants.js';
 import { S, makeSlots } from './js/state.js';
 import { loadData } from './js/data.js';
