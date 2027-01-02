@@ -10,11 +10,11 @@ WEB = ROOT / "web"
 
 def main():
     ver = sys.argv[1] if len(sys.argv) > 1 else "dev"
-    idx = WEB / "index.html"
-    s = idx.read_text(encoding="utf-8")
-    s = re.sub(r'(href="\./styles\.css)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
-    s = re.sub(r'(src="\./app\.js)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
-    idx.write_text(s, encoding="utf-8")
+    for page in sorted(WEB.glob("*.html")):
+        s = page.read_text(encoding="utf-8")
+        s = re.sub(r'(href="\./styles\.css)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
+        s = re.sub(r'(src="\./app\.js)(?:\?[^"]*)?(")', rf"\1?v={ver}\2", s)
+        page.write_text(s, encoding="utf-8")
 
     js_files = [WEB / "app.js"] + sorted((WEB / "js").glob("*.js"))
     for js in js_files:
