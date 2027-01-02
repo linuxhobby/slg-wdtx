@@ -163,6 +163,23 @@ input[type="search"] { min-width: 230px; }
 .share-stack.home-team-grid .share-portrait { height: clamp(220px, 20vw, 280px); }
 .share-stack.home-team-grid .share-team-name { font-size: 22px; }
 .share-stack.home-team-grid .share-team-name span { font-size: 18px; padding: 1px 10px 2px; }
+.share-stack.home-team-grid .share-board {
+  grid-template-columns: minmax(0, 236px) minmax(0, 1fr);
+  grid-template-areas: "head head" "grid notes";
+  column-gap: 18px;
+}
+.share-stack.home-team-grid .board-notes {
+  border-top: none; border-left: 1px dashed rgba(190, 152, 92, .3);
+  padding: 4px 2px 2px 16px; justify-content: center;
+}
+@media (max-width: 720px) {
+  .share-stack.home-team-grid .share-board {
+    grid-template-columns: 1fr; grid-template-areas: "head" "grid" "notes"; column-gap: 0;
+  }
+  .share-stack.home-team-grid .board-notes {
+    border-left: none; border-top: 1px dashed rgba(190, 152, 92, .3); padding: 10px 2px 2px;
+  }
+}
 @media (max-width: 1080px) { .share-stack.home-team-grid .share-body { grid-template-columns: 1fr; } }
 .team-link-card {
   display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 8px;
