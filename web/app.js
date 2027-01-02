@@ -9,6 +9,17 @@ import {
 } from './js/render.js';
 import { addHeroToSlot, copySummary, exportPlan } from './js/actions.js';
 
+const NAV_CATS = ['heroes', 'skills', 'arms', 'bonds', 'equip', 'lords'];
+
+function syncNav(tab, cat) {
+  const key = tab === 'codex' ? (cat === 'skills' ? 'skills' : 'heroes') : tab;
+  document.querySelectorAll('.topbar .tab-link[data-nav]').forEach((a) => {
+    const on = a.dataset.nav === key;
+    a.classList.toggle('active', on);
+    if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+}
+
 function bind() {
   document.querySelectorAll('.tab-btn').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.tab)));
   document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', closeModal));
@@ -36,6 +47,8 @@ function bind() {
   $('codexTabs').addEventListener('click', (e) => {
     const b = e.target.closest('[data-codex]'); if (!b) return;
     S.codexCat = b.dataset.codex; renderCodex();
+    syncNav('codex', S.codexCat);
+    try { history.replaceState(null, '', '?tab=codex&cat=' + encodeURIComponent(S.codexCat)); } catch (_) { /* 静态预览忽略 */ }
   });
   $('codexList').addEventListener('click', (e) => {
     const row = e.target.closest('[data-codex-idx]'); if (!row) return;
@@ -88,7 +101,16 @@ async function init() {
     renderBuilder();
     renderCodex();
     renderRules();
-    switchTab('pool');
+    const params = new URLSearchParams(location.search);
+    const wantCat = params.get('cat');
+    if (wantCat && NAV_CATS.includes(wantCat)) {
+      S.codexCat = wantCat;
+      renderCodex();
+    }
+    const wantTab = params.get('tab');
+    const tab = ['pool', 'builder', 'codex', 'rules'].includes(wantTab) ? wantTab : 'pool';
+    switchTab(tab);
+    syncNav(tab, S.codexCat);
   } catch (err) {
     $('loading').textContent = '数据加载失败：' + err.message + '（请通过 HTTP 服务或 GitHub Pages 打开，不要直接双击 file://）';
   }

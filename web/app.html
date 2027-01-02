@@ -16,13 +16,14 @@
         <p>S1 官方全量数据 × 个人账号底座</p>
       </div>
     </div>
-    <nav class="tabs" role="tablist" aria-label="主导航">
-      <a class="tab-link" href="./index.html">首页</a>
-      <a class="tab-link" href="./index.html#recommendedTeams">推荐配队</a>
-      <button class="tab-btn active" data-tab="pool" role="tab" aria-selected="true">账号卡池</button>
-      <button class="tab-btn" data-tab="builder" role="tab" aria-selected="false">配队工作台</button>
-      <button class="tab-btn" data-tab="codex" role="tab" aria-selected="false">全量图鉴</button>
-      <button class="tab-btn" data-tab="rules" role="tab" aria-selected="false">规则速查</button>
+    <nav class="tabs" aria-label="主导航">
+      <a class="tab-link" href="./index.html" data-nav="home">首页</a>
+      <a class="tab-link" href="./teams.html" data-nav="teams">推荐配队</a>
+      <a class="tab-link" href="./app.html?tab=codex&cat=heroes" data-nav="heroes">武将图鉴</a>
+      <a class="tab-link" href="./app.html?tab=codex&cat=skills" data-nav="skills">战法图鉴</a>
+      <a class="tab-link" href="./app.html?tab=builder" data-nav="builder">配将台</a>
+      <a class="tab-link" href="./app.html?tab=pool" data-nav="pool">我的卡池</a>
+      <a class="tab-link" href="./app.html?tab=rules" data-nav="rules">规则速查</a>
     </nav>
     <div class="pool-badge" id="poolBadge">加载中…</div>
   </header>
@@ -30,7 +31,7 @@
   <main id="app" class="container">
     <div id="loading" class="loading">正在读取本地数据…</div>
 
-    <!-- 账号卡池 -->
+    <!-- 我的卡池 -->
     <section id="tab-pool" class="panel" hidden>
       <div class="hero-banner">
         <div>
@@ -49,7 +50,7 @@
           <h3>推荐配队</h3>
           <p class="team-section-sub">我在用的队伍与全卡池其他推荐已移至独立页面</p>
         </div>
-        <a class="team-link-card" href="./index.html">
+        <a class="team-link-card" href="./teams.html">
           <span class="team-link-title">推荐配队 · 我在用的队伍与其他推荐</span>
           <span class="team-link-desc">我在用的两队（赵云队 / 周瑜队）+ 全卡池官方推荐四队 · 阵容卡、加点与站位 →</span>
         </a>
