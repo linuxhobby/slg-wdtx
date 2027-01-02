@@ -152,7 +152,7 @@ export function renderBuilder() {
       return `<option value="${esc(sn)}"${sn === val ? ' selected' : ''}${taken ? ' disabled' : ''}>${esc(sn)} ${esc(sk ? fmtMeta(sk) : '')}${own}${taken ? '（他位已选）' : ''}</option>`;
     }).join('');
     const camp = h ? campOf(h) : '';
-    const av = h ? (h.avatar || h.icon || '') : '';
+    const av = h ? (h.icon || h.avatar || '') : '';
     const skTags = [];
     if (es) {
       skTags.push(`<span class="share-skill ${esc((es.quality || 'a').toLowerCase())}" title="${esc((lordSelf(h.name) ? '当前专长' : '自带战法') + ' · ' + fmtMeta(es))}"><b>${esc(es.quality || '—')}</b> ${esc(es.name)}</span>`);
