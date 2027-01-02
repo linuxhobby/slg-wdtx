@@ -34,9 +34,14 @@ def load(prefix):
     raise FileNotFoundError(prefix)
 
 
+def local_img(rel):
+    return rel if (ROOT / "web" / rel[2:]).is_file() else ""
+
+
 def slim_skill(s):
     return {
         "id": s["id"], "name": s["name"], "type": s["type"], "quality": s["quality"],
+        "img": local_img(f"./img/codex/skill_{s['id']}.jpg"),
         "pr": s["pr"], "attack_range": s["attack_range"], "aims": s["aims"],
         "effect": s["effect"], "able": s["able"], "info": s["info"], "self": s.get("self"),
     }
@@ -45,6 +50,7 @@ def slim_skill(s):
 def slim_hero(h):
     return {
         "id": h["id"], "name": h["name"], "country": h["country"],
+        "icon": local_img(f"./img/codex/hero_{h['id']}.jpg"),
         "unit_cost": h["unit_cost"], "quality": h["quality"], "archetype": h["archetype"],
         "atk_range": h["atk_range"], "move_range": h["move_range"],
         "apt": {k: APT[h[v]] for k, v in APT_KEY.items()},

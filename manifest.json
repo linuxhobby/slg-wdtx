@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 103,
-  "total_bytes": 1939001,
+  "file_count": 439,
+  "total_bytes": 3946241,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -344,8 +344,8 @@
     },
     {
       "path": "tools/build_web_data.py",
-      "size": 4283,
-      "sha256": "001d055516ed4125eacc437a170ca0153f0c0be0001b25f83a745708112d1e33"
+      "size": 4490,
+      "sha256": "3f1adec57713fbf4df8ef971d4677e2080319b03f13b75c115b8c4682bb97f22"
     },
     {
       "path": "tools/calc.py",
@@ -404,8 +404,8 @@
     },
     {
       "path": "web/data/game.json",
-      "size": 202572,
-      "sha256": "2e5641cbbac67e992ef22256254e1189ea8099c19819b840118c654ec557c575"
+      "size": 218865,
+      "sha256": "0a15f2389cbf0358358f5924593411a41fc09601efe9eed30c8fe7c1e95237a0"
     },
     {
       "path": "web/data/roster.json",
@@ -416,6 +416,1686 @@
       "path": "web/img/caocao.jpg",
       "size": 25907,
       "sha256": "9c4c6ba68b81e95c0b0b4a29d784e2dadccb413768e1471527b4b0c936e2e830"
+    },
+    {
+      "path": "web/img/codex/hero_1001.jpg",
+      "size": 4067,
+      "sha256": "8ac7608ee4493d6179a9d4fa732ef91cbfd37049c324a4016eb9ea69ae514611"
+    },
+    {
+      "path": "web/img/codex/hero_1002.jpg",
+      "size": 5197,
+      "sha256": "8e2a7ab872697f33ed457b7d98e40c05bef2451750de3c160892fa60dccc0440"
+    },
+    {
+      "path": "web/img/codex/hero_1003.jpg",
+      "size": 4373,
+      "sha256": "ab071501d06ed67daaa40bff16bfda81190ec626aaa5930e4214d96f7ecc1a51"
+    },
+    {
+      "path": "web/img/codex/hero_1004.jpg",
+      "size": 4723,
+      "sha256": "447395fd5e4dcca727f14f28e5886787eb10626399e3786ad6eec588de43da63"
+    },
+    {
+      "path": "web/img/codex/hero_1005.jpg",
+      "size": 4420,
+      "sha256": "f1f737f985a73e232099bee5de92fa83a1bdd6295d15775f9e0fe98f4f91bd11"
+    },
+    {
+      "path": "web/img/codex/hero_1006.jpg",
+      "size": 4797,
+      "sha256": "431c8c7c4d0d85cad78b12b2a56aca1a5cf77f7bbd2991f980986c423a2354dc"
+    },
+    {
+      "path": "web/img/codex/hero_1007.jpg",
+      "size": 5119,
+      "sha256": "87e86e63308754bbfaa724c46a6b6c9adf9451f3a63f7470c5f0286c02243667"
+    },
+    {
+      "path": "web/img/codex/hero_1008.jpg",
+      "size": 4887,
+      "sha256": "fc827bb1f4c39789cbff9f7b180246cffac6f48d4ba5b550d192a044fae76d32"
+    },
+    {
+      "path": "web/img/codex/hero_1009.jpg",
+      "size": 5292,
+      "sha256": "5b562d688d9df1f78dddc04e6c63d02ab6a5112cc5a9f30991d01315d634cbc9"
+    },
+    {
+      "path": "web/img/codex/hero_1010.jpg",
+      "size": 5531,
+      "sha256": "3f5a7cfa654b40b8049d7b61319864b1093bd8b1a317b4c7014fb0f133cae9cc"
+    },
+    {
+      "path": "web/img/codex/hero_1011.jpg",
+      "size": 4734,
+      "sha256": "0ffab85e2d6f548c10f3ffdea1eafa2fc6a0ff7d1275013075e0c5a77d567da7"
+    },
+    {
+      "path": "web/img/codex/hero_1012.jpg",
+      "size": 4232,
+      "sha256": "b07186e09939330ad097a62e10e20141f050c43b83872b5de0ce8c87bc57219a"
+    },
+    {
+      "path": "web/img/codex/hero_1013.jpg",
+      "size": 5853,
+      "sha256": "06a2ada557c10aca43d2901f64ac970ff3b3a4335f01e8734b8198a06ef9eec6"
+    },
+    {
+      "path": "web/img/codex/hero_1014.jpg",
+      "size": 5468,
+      "sha256": "3c7aa017f200959e85cc10bf7937c5dba8a54a744cae89cd1e676f05b53913be"
+    },
+    {
+      "path": "web/img/codex/hero_1016.jpg",
+      "size": 5134,
+      "sha256": "260be88706ebd1bf26c8498e27d7252d6f327085509972cc73df70e2d45005c0"
+    },
+    {
+      "path": "web/img/codex/hero_1017.jpg",
+      "size": 5221,
+      "sha256": "8e9e7d310b69d34d28441da1a0f5d921c032447af1be5f1aacb2dd69b3843f69"
+    },
+    {
+      "path": "web/img/codex/hero_1018.jpg",
+      "size": 5223,
+      "sha256": "0f056f04a423390acd6b8ac5d4d07239ec7bfcc2fde275e24da3177c669c071e"
+    },
+    {
+      "path": "web/img/codex/hero_1019.jpg",
+      "size": 4427,
+      "sha256": "b2a97d9133cd99c9b892ee0c6e483c7ed6169129f0ea1c7225c764f420f232bb"
+    },
+    {
+      "path": "web/img/codex/hero_1020.jpg",
+      "size": 4538,
+      "sha256": "4132ccfb45761217eeed29e584b1ad2c47097f93c5d04e1e1f7655aa561d7b73"
+    },
+    {
+      "path": "web/img/codex/hero_1021.jpg",
+      "size": 4627,
+      "sha256": "c4c06f856152f5978e417126503490baffee8e10fe1d005ea92f6696191cc166"
+    },
+    {
+      "path": "web/img/codex/hero_1022.jpg",
+      "size": 5330,
+      "sha256": "54e1e3dad5f8751d2285bb0d19e74a457525dd5eca6959e5429ddb0ee4338d61"
+    },
+    {
+      "path": "web/img/codex/hero_1023.jpg",
+      "size": 5440,
+      "sha256": "3f3e9223d2ffef1cdbea7fdd1957f0f7522d10bdc4aefdfb097fe636a5d4054a"
+    },
+    {
+      "path": "web/img/codex/hero_1024.jpg",
+      "size": 5360,
+      "sha256": "fbd855eb7bf26541a77a9cc2fed09801ef1123b0532807a3e7f2d95fc8bbb64c"
+    },
+    {
+      "path": "web/img/codex/hero_1025.jpg",
+      "size": 5289,
+      "sha256": "5319677911096aaa0e7260f349a18e39f982fd7c568f54388873136c5ba28e62"
+    },
+    {
+      "path": "web/img/codex/hero_1026.jpg",
+      "size": 5152,
+      "sha256": "9ab3cd36c416081cc204393b071ceaafc89e583858a265fa981fab4369501a7d"
+    },
+    {
+      "path": "web/img/codex/hero_1027.jpg",
+      "size": 5344,
+      "sha256": "fc80f3b3ee1d458cf6c3d724a6c68ff5d8603c929489cf28c527928ac45985f7"
+    },
+    {
+      "path": "web/img/codex/hero_1028.jpg",
+      "size": 5527,
+      "sha256": "4837a45b0cad54974d9fb2f95f18f554dc9f56518406f4c679ab2f62f1006572"
+    },
+    {
+      "path": "web/img/codex/hero_1029.jpg",
+      "size": 5184,
+      "sha256": "3017a2f49d69fd4bdc8c9996dc9071fbfd1a37a383341cca49f023df3a38f14a"
+    },
+    {
+      "path": "web/img/codex/hero_1031.jpg",
+      "size": 5151,
+      "sha256": "2dd7392e8cba74f86bc069d1a70d4bef7a148fa44159ade4bbaf76bc1181da64"
+    },
+    {
+      "path": "web/img/codex/hero_1032.jpg",
+      "size": 5185,
+      "sha256": "cafa2b711cf18a6b8f2c7bbb60fca67491f3b7deae76c363b5cb2ce3d97c14d6"
+    },
+    {
+      "path": "web/img/codex/hero_1033.jpg",
+      "size": 5448,
+      "sha256": "2d62d8a23ab1a072c34689c2714c7c126658c23ea8c4278c8d8a6bd6d3099439"
+    },
+    {
+      "path": "web/img/codex/hero_1034.jpg",
+      "size": 5346,
+      "sha256": "5681227eae39b537e772a7635d721ce993e5c4492d769b904059711845ad4054"
+    },
+    {
+      "path": "web/img/codex/hero_1035.jpg",
+      "size": 4392,
+      "sha256": "e9a14cde7fc3e58068c5099ea7dd20ecfb48933460a02faf0a713cda28f50f96"
+    },
+    {
+      "path": "web/img/codex/hero_1036.jpg",
+      "size": 4305,
+      "sha256": "1a615eca744279463136a5739c0453f17ed9d01e3ed402d8a432e2f2697bcb60"
+    },
+    {
+      "path": "web/img/codex/hero_1037.jpg",
+      "size": 4734,
+      "sha256": "c875feb93d47650493276d7bfe83b5b5114bc497fcb9e26ba58374eab55189f0"
+    },
+    {
+      "path": "web/img/codex/hero_1038.jpg",
+      "size": 4445,
+      "sha256": "27d0132b39fe65e869520d4440358f904f2ad809db7be96dd89e4bec425c712a"
+    },
+    {
+      "path": "web/img/codex/hero_1039.jpg",
+      "size": 4721,
+      "sha256": "443238860cfa25db80bcf62c8f6abf30a91bbbcc08d9a54f8027d6662ab6c6fe"
+    },
+    {
+      "path": "web/img/codex/hero_1040.jpg",
+      "size": 4276,
+      "sha256": "1c6eb3854d1ce89f22c351c8987993a6df124ba2e544edb507d4271b521418f5"
+    },
+    {
+      "path": "web/img/codex/hero_1041.jpg",
+      "size": 4873,
+      "sha256": "122cec760943ef052d9720d3846c04786f7e8710f036fec024112484bee0f9f3"
+    },
+    {
+      "path": "web/img/codex/hero_1042.jpg",
+      "size": 4914,
+      "sha256": "be9cca8289a0033dc76a334d60a3366242891eb91a6e29c57f4f216d30933039"
+    },
+    {
+      "path": "web/img/codex/hero_1043.jpg",
+      "size": 4435,
+      "sha256": "608cd1de5d421a8de625eea7581b2c35465dffc6b3c435ff1e146c6525b75207"
+    },
+    {
+      "path": "web/img/codex/hero_1044.jpg",
+      "size": 5216,
+      "sha256": "9fb1decb413bb951677da4b1fdf83bdd1f6625708199e9fdda6c3eb6f8d99941"
+    },
+    {
+      "path": "web/img/codex/hero_1045.jpg",
+      "size": 5524,
+      "sha256": "d87d50851a6b69a0e87a0c7ff5b2a5fee3212c64938cebfb18d79e5d7f65b92f"
+    },
+    {
+      "path": "web/img/codex/hero_1046.jpg",
+      "size": 4377,
+      "sha256": "7586d48e2980413b63d919e513425dc70f585202268d70998b077c83422a1376"
+    },
+    {
+      "path": "web/img/codex/hero_1047.jpg",
+      "size": 5384,
+      "sha256": "b3774da693a1e88bb5b084e1f084180efa849c9dd7a83332c6532d6ac88d3020"
+    },
+    {
+      "path": "web/img/codex/hero_1048.jpg",
+      "size": 4967,
+      "sha256": "9212730d5c500e2fed3c2a67e23e2df879a5babab59ba8d519dfd46f2d56a11a"
+    },
+    {
+      "path": "web/img/codex/hero_1049.jpg",
+      "size": 5363,
+      "sha256": "ed843aa046ba15bec13b8a8a8e39096d1b5d16616ac9c4b06f8168ed874d6ec7"
+    },
+    {
+      "path": "web/img/codex/hero_1050.jpg",
+      "size": 4891,
+      "sha256": "5edab379059d570e0e6484b47d5028acf14c090c742b531b70750b6521605962"
+    },
+    {
+      "path": "web/img/codex/hero_1051.jpg",
+      "size": 4374,
+      "sha256": "fb8d2273178d4825da0e63c1ccbecb96213ed9d1682eddf85a39bebb4f381791"
+    },
+    {
+      "path": "web/img/codex/hero_1052.jpg",
+      "size": 4221,
+      "sha256": "cd67de6ebff623c2d30bf8b4509c6402b8299ea8f578530b9815a6431a49c5ea"
+    },
+    {
+      "path": "web/img/codex/hero_1053.jpg",
+      "size": 4314,
+      "sha256": "03e5d29aa022cab8770c48cfcfd7ed9ced9562a412d60a72c6ccd9bd87da5780"
+    },
+    {
+      "path": "web/img/codex/hero_1054.jpg",
+      "size": 4222,
+      "sha256": "13fe436ed55b03b814fa9a5365a42c6f9be249030cd786b7f26fc88908045f95"
+    },
+    {
+      "path": "web/img/codex/hero_1055.jpg",
+      "size": 5676,
+      "sha256": "e1c83cd93a116e3d62f1f76a1b2c2589e39adb8373c2e9beabc686cc5eb5f52a"
+    },
+    {
+      "path": "web/img/codex/hero_1056.jpg",
+      "size": 5646,
+      "sha256": "50e719ad7135168de77163be7643807f991e9ec994dd79f98c16ac9ee3cc0965"
+    },
+    {
+      "path": "web/img/codex/hero_1057.jpg",
+      "size": 4591,
+      "sha256": "c2c59e8c1c128c7d4f088cd5a37c80984c5ac6713bde1b8ed89c5aa3549899e2"
+    },
+    {
+      "path": "web/img/codex/hero_1058.jpg",
+      "size": 5544,
+      "sha256": "fc9720d7a47793067322600c607cfe37bed59816a4e5f20e2ed04d420511cdd5"
+    },
+    {
+      "path": "web/img/codex/hero_1059.jpg",
+      "size": 4585,
+      "sha256": "2c94ca46e9a3c5f20b4ef3bb2b2fa9f3d20f0acfb9919a11179aff5adb4c4cdc"
+    },
+    {
+      "path": "web/img/codex/hero_1060.jpg",
+      "size": 4224,
+      "sha256": "1cfc07f34ee9c451630e6c344f75777c439b1cee043d858a9b7e4656062beb14"
+    },
+    {
+      "path": "web/img/codex/hero_1061.jpg",
+      "size": 4716,
+      "sha256": "ab4b049c56fd1b3a9c4f839c5da077532942f554499aee98869582c3c2723b83"
+    },
+    {
+      "path": "web/img/codex/hero_1062.jpg",
+      "size": 5248,
+      "sha256": "1843eed2b150f72c6e1e81904bf0caff563b42044988ccd88aa0ce19a9bbc0cb"
+    },
+    {
+      "path": "web/img/codex/hero_1063.jpg",
+      "size": 5643,
+      "sha256": "94d28f2786f5b71cfb30d93ab37a379bdaeacc821aee3bbcb4624d1b1b3deea5"
+    },
+    {
+      "path": "web/img/codex/hero_1064.jpg",
+      "size": 4819,
+      "sha256": "e2eb7dfacbcee261376eebd665e380b0c2a47fc120516a7e0ec2d8e5bfaa4506"
+    },
+    {
+      "path": "web/img/codex/hero_1065.jpg",
+      "size": 5078,
+      "sha256": "6b0e1fce1bf4062d6565c4062e3817bd5f7124d256b47e81cb52a7aade9e1359"
+    },
+    {
+      "path": "web/img/codex/hero_1066.jpg",
+      "size": 4908,
+      "sha256": "edf19ceabeaa1d33ffddcd966d6049dfa3f8e15ab16c05ab81e72172ae8caf18"
+    },
+    {
+      "path": "web/img/codex/hero_1067.jpg",
+      "size": 4525,
+      "sha256": "6e6abc690acc98b884ed7ef0f84d514d82f5027687ef4c5298b1810015761500"
+    },
+    {
+      "path": "web/img/codex/hero_1068.jpg",
+      "size": 4201,
+      "sha256": "98f50a74547472f6075ed5542b6c34420141695b79ba93ca2884452883e84d65"
+    },
+    {
+      "path": "web/img/codex/hero_1069.jpg",
+      "size": 5294,
+      "sha256": "b2a38b7c69606066ced09769e0e060a6f195b42e907e03a45ff4a7d4b3696051"
+    },
+    {
+      "path": "web/img/codex/hero_1070.jpg",
+      "size": 4764,
+      "sha256": "4f8b71e1c323f59e21788ecffd4820b6d79a2ff9b22d10485475ae52290e204b"
+    },
+    {
+      "path": "web/img/codex/hero_1071.jpg",
+      "size": 5620,
+      "sha256": "23ffc9659dd7d6459a1a37228a9e6fb4ea457b0cf858b6ab49a2e08983d28550"
+    },
+    {
+      "path": "web/img/codex/hero_1072.jpg",
+      "size": 3854,
+      "sha256": "e27a341c714feaeeab03fdcb818e5f39ada5018d8830d9837a78b66b9d96809a"
+    },
+    {
+      "path": "web/img/codex/hero_1073.jpg",
+      "size": 5273,
+      "sha256": "385b31ecef9dd5aaf7dbc13921041d73aadc906a22d85f718b99a51457e0da31"
+    },
+    {
+      "path": "web/img/codex/hero_1074.jpg",
+      "size": 5041,
+      "sha256": "f8a381b1c2411895aab50340a4ab3a73839ad67193085fd836800fcc5ecf51bb"
+    },
+    {
+      "path": "web/img/codex/hero_1075.jpg",
+      "size": 4981,
+      "sha256": "3b295472c3c59235b85d661956ced27029223c14c739e718e5a54acb6f8bf2c4"
+    },
+    {
+      "path": "web/img/codex/hero_1076.jpg",
+      "size": 4918,
+      "sha256": "9eca8b8114f01fd8c86bbc490db034d4f8dd193343dc6b19e890b264063367fb"
+    },
+    {
+      "path": "web/img/codex/hero_1077.jpg",
+      "size": 4556,
+      "sha256": "026971147fa5549e88c11e8584f167d050b86c82e32a2a11dec869b312c044df"
+    },
+    {
+      "path": "web/img/codex/hero_1078.jpg",
+      "size": 4572,
+      "sha256": "4aad94a17a3a6454612c22538f061273c1188357bfe2b4ee937b0ae105275a9f"
+    },
+    {
+      "path": "web/img/codex/hero_1079.jpg",
+      "size": 4993,
+      "sha256": "0c4755edb70457d5401b0db74f913eb0271644e86072c0e9fbd6f4fc94588b21"
+    },
+    {
+      "path": "web/img/codex/hero_1080.jpg",
+      "size": 4116,
+      "sha256": "04530db7f5cc55896c7e359f819eaa32bd954e6fafb9e8bbe65e2bb1d78600de"
+    },
+    {
+      "path": "web/img/codex/hero_1081.jpg",
+      "size": 4623,
+      "sha256": "564542629cb24ae9f2b4993b322279bafb4451bce54373dde05cf0479c238ed8"
+    },
+    {
+      "path": "web/img/codex/hero_1082.jpg",
+      "size": 4869,
+      "sha256": "841933568ec5c0697ab6c5d98f693c4f351209b77394d29a4c28a97789857878"
+    },
+    {
+      "path": "web/img/codex/hero_1083.jpg",
+      "size": 5085,
+      "sha256": "e0c51aa67229c60ad98c426f37678fae39828a693b4ae49a1bd383f6f9f90b0e"
+    },
+    {
+      "path": "web/img/codex/hero_1084.jpg",
+      "size": 4903,
+      "sha256": "9e494c9d51348ad05b1039886c1efc1740725961468dfa1a8403d2db2052c1a0"
+    },
+    {
+      "path": "web/img/codex/hero_1085.jpg",
+      "size": 4780,
+      "sha256": "7214b3c81bd50a98bfe8efa754e44d1758f48c9211b180ea4766d249293df37e"
+    },
+    {
+      "path": "web/img/codex/hero_1086.jpg",
+      "size": 5549,
+      "sha256": "aab277a5a0727ee409cb19cb133b3f2428baa85df7b9d880b021c17ff04890d4"
+    },
+    {
+      "path": "web/img/codex/hero_1087.jpg",
+      "size": 3956,
+      "sha256": "847110cac13d8af40120ab499fb7ea1a48f36f6fe7c05f210c6f68fddf4201f6"
+    },
+    {
+      "path": "web/img/codex/hero_1088.jpg",
+      "size": 5205,
+      "sha256": "c7ec79a9db2bf8369defab2cba5c833766a05189825eabb977d11e9f31bc655e"
+    },
+    {
+      "path": "web/img/codex/hero_1089.jpg",
+      "size": 4555,
+      "sha256": "295bc95bd324c58c8ed8ff9533f30cad1ab4077735b56755600f0067366515de"
+    },
+    {
+      "path": "web/img/codex/hero_1090.jpg",
+      "size": 5397,
+      "sha256": "dffd6ae8e05ab4c4ee03d3f76e5fd9add6b036019a3902b061589dfbb08140ce"
+    },
+    {
+      "path": "web/img/codex/hero_1091.jpg",
+      "size": 4403,
+      "sha256": "d3baeb49f24de21bdaf6094b989c2fa80c3a96e7755286f96715b3ec94efe088"
+    },
+    {
+      "path": "web/img/codex/hero_1092.jpg",
+      "size": 4315,
+      "sha256": "0a2c97a8c4ddd631400ece09dc38f9d9e2f5aa6c8885534b4d230cf346822857"
+    },
+    {
+      "path": "web/img/codex/hero_1093.jpg",
+      "size": 4559,
+      "sha256": "1900158b26c504b7a7d42189eae13157e6241813c5418c21e9092c6fe66c6ceb"
+    },
+    {
+      "path": "web/img/codex/hero_1094.jpg",
+      "size": 4296,
+      "sha256": "781e9fc9a82d138344494914afad947cdd0568b3e375a6d869df3a8a7a83da95"
+    },
+    {
+      "path": "web/img/codex/hero_1095.jpg",
+      "size": 4692,
+      "sha256": "5533ceef529ccc5e13fa3849fee84a027470e616686ca4cb17d5d0f50fcb8677"
+    },
+    {
+      "path": "web/img/codex/hero_1096.jpg",
+      "size": 4393,
+      "sha256": "6834de291c9e3adc948c41a00d6f5e63401aa7a18e7b390d0cbda0473472fea1"
+    },
+    {
+      "path": "web/img/codex/hero_1097.jpg",
+      "size": 4759,
+      "sha256": "ecc6c425a13fc316d455f71d18b52d3ca3f332504b081f9ca006321ac92c787f"
+    },
+    {
+      "path": "web/img/codex/hero_1098.jpg",
+      "size": 4121,
+      "sha256": "56259b07f696a853ff28dbe863028306b82501a09a37c46001d537db708208a1"
+    },
+    {
+      "path": "web/img/codex/hero_1099.jpg",
+      "size": 5174,
+      "sha256": "0f7110e5e18eba9e2ffc1fe9a394ff54728186b562fe93ad095df6b12b12eaae"
+    },
+    {
+      "path": "web/img/codex/hero_1100.jpg",
+      "size": 4935,
+      "sha256": "438da77b06ab6434873edecd6a035e0d68c4abbc2305f67102e67055f64c8d6d"
+    },
+    {
+      "path": "web/img/codex/hero_1101.jpg",
+      "size": 5297,
+      "sha256": "941b8b226631590bfb234b3d376b88a6614ea4d6cb48af981df900bbc697761d"
+    },
+    {
+      "path": "web/img/codex/hero_1102.jpg",
+      "size": 4715,
+      "sha256": "366dfb98f4a51bd17d4a05dcfd711780ccb3d299912992f3cae36d7dd12b26a9"
+    },
+    {
+      "path": "web/img/codex/hero_1103.jpg",
+      "size": 4595,
+      "sha256": "df8833d06059d048a2102e32eeec0b3e883fc9be4405d789491d74b599b23012"
+    },
+    {
+      "path": "web/img/codex/hero_1104.jpg",
+      "size": 4290,
+      "sha256": "7f046a226be64f02cc411957caf5674509e9ca21304a5030c2486dd9a7ed9898"
+    },
+    {
+      "path": "web/img/codex/hero_1105.jpg",
+      "size": 5556,
+      "sha256": "d7868d1c0efc6e6aa2ce20ef9c8c8d06f8f8629eddde6aa042fa82e386a196cd"
+    },
+    {
+      "path": "web/img/codex/hero_1106.jpg",
+      "size": 4195,
+      "sha256": "b5921858e88ac20d4d0c13ad5a0b444ece4a7b5c54b7216b081708eaa712800d"
+    },
+    {
+      "path": "web/img/codex/hero_1107.jpg",
+      "size": 4986,
+      "sha256": "771411c276c859caa7009e5986ddc0e4c0e041f7bdd8e7ad919ee7da9cad9044"
+    },
+    {
+      "path": "web/img/codex/hero_1108.jpg",
+      "size": 4551,
+      "sha256": "39d21e82a3215e5bc97d50eb0e8fd9553735ec3e6250ddcde0aba6364e4cf5d5"
+    },
+    {
+      "path": "web/img/codex/hero_1109.jpg",
+      "size": 4644,
+      "sha256": "09a53c6ce7cab2d7e9dae9464221633bd33e6ac7a53afe81bbaa199507d56147"
+    },
+    {
+      "path": "web/img/codex/hero_1110.jpg",
+      "size": 4238,
+      "sha256": "3b254a416221f5c1c3d3c8d1986ce55c5c1df188b61132a561b57ed51ffabb6a"
+    },
+    {
+      "path": "web/img/codex/hero_1111.jpg",
+      "size": 5333,
+      "sha256": "5dc8a57ad3b307fb886756ed7e28514b2c278fbe549855a4df8418b4946de2a1"
+    },
+    {
+      "path": "web/img/codex/hero_1112.jpg",
+      "size": 4394,
+      "sha256": "2b9538db49e39bafa42c5298032f5dba16ca0d3885f32d9eca4e3ebe9a610c42"
+    },
+    {
+      "path": "web/img/codex/skill_1001.jpg",
+      "size": 6412,
+      "sha256": "3d7151f0c2c140784e4b60118547b68b37578d98c7b4c5083a86d00b36264e3a"
+    },
+    {
+      "path": "web/img/codex/skill_1002.jpg",
+      "size": 6623,
+      "sha256": "6ede6817a469ffdd50b0f20166a67f4a8315397c24e6fa3b406600a5e45f245c"
+    },
+    {
+      "path": "web/img/codex/skill_1003.jpg",
+      "size": 6201,
+      "sha256": "8fd00149b56c3281a397c7fde2739cd50fbf87ff2fd43f383728fdf68cd3f300"
+    },
+    {
+      "path": "web/img/codex/skill_1004.jpg",
+      "size": 7121,
+      "sha256": "095bd83e1336a1c96b3f914733e093c3f1eb98a7adb38366618486235adce7d1"
+    },
+    {
+      "path": "web/img/codex/skill_1005.jpg",
+      "size": 6261,
+      "sha256": "1af1362dc3f4acb09ee2e4ea82bca27fc872004389a63fc2ea2e26db4abdda88"
+    },
+    {
+      "path": "web/img/codex/skill_1006.jpg",
+      "size": 6176,
+      "sha256": "805b6d17dbfd0f72097824e908a6a227288aaf558a4970b446d69a6d7dab5cc3"
+    },
+    {
+      "path": "web/img/codex/skill_1007.jpg",
+      "size": 7152,
+      "sha256": "d1f60d57870b218cb4fa7a40baf798918d85e4727a8f70f37255b8bb5608fc4e"
+    },
+    {
+      "path": "web/img/codex/skill_1008.jpg",
+      "size": 6208,
+      "sha256": "4a69cb1f35a3654aa54092b7cf422fc22521e0f0187e0fab0f96e2402192d4af"
+    },
+    {
+      "path": "web/img/codex/skill_1009.jpg",
+      "size": 5730,
+      "sha256": "44d3c2a8cb45610cab97861f83f9967129f0add66acb51e98e1f397790be95a1"
+    },
+    {
+      "path": "web/img/codex/skill_1010.jpg",
+      "size": 7224,
+      "sha256": "89e5f69898738203de370983aefaef4212058e5dec9f671b9ba9a3b8dd0305ef"
+    },
+    {
+      "path": "web/img/codex/skill_1011.jpg",
+      "size": 6308,
+      "sha256": "7a9a7cf2c446b1d012f362edae1c520e841db24c800bafa6c77a8e9d7c1bf9d6"
+    },
+    {
+      "path": "web/img/codex/skill_1012.jpg",
+      "size": 6892,
+      "sha256": "02779f5df16baaa3fdd8d5dfc2523fb1fe3abb5f6618379db529f479c47abcb4"
+    },
+    {
+      "path": "web/img/codex/skill_1014.jpg",
+      "size": 6094,
+      "sha256": "50b2fb7e5f09a3a4c7304f565e8a5204be18d23a84eada02f984133091c3ca2e"
+    },
+    {
+      "path": "web/img/codex/skill_1015.jpg",
+      "size": 6306,
+      "sha256": "00f96e0895d78b398ef79830f2821d061ec0def408e239244183f46307a1eabf"
+    },
+    {
+      "path": "web/img/codex/skill_1016.jpg",
+      "size": 6699,
+      "sha256": "c27f52b62ca97767517d7ba66d9260e9e0161f0c4bcf6f7b5a7758e32393775c"
+    },
+    {
+      "path": "web/img/codex/skill_1017.jpg",
+      "size": 6980,
+      "sha256": "88f12ec1f444b3e8b7ba88bb1747ccced6b6482df5921d7c36a39674ff6eaf16"
+    },
+    {
+      "path": "web/img/codex/skill_1018.jpg",
+      "size": 6446,
+      "sha256": "0ad4f256cd7044d3a2b64a28f7088bd92339f16a1546916fdabd3e7e1f226f92"
+    },
+    {
+      "path": "web/img/codex/skill_1020.jpg",
+      "size": 5548,
+      "sha256": "435c77c6f466eaebf7a8af1dcb736ade117a1ce6cfd8b9be746ed1b9a35950cd"
+    },
+    {
+      "path": "web/img/codex/skill_1021.jpg",
+      "size": 6232,
+      "sha256": "fa139b8fbde0240485e5391a5f6100b8631c4c0f5b64d372661f657f0996d792"
+    },
+    {
+      "path": "web/img/codex/skill_1022.jpg",
+      "size": 6456,
+      "sha256": "1b9ca59473eb381ef36343c70674d0cb18d5e36d6366aaf6ebc44a65f6f8fe09"
+    },
+    {
+      "path": "web/img/codex/skill_1023.jpg",
+      "size": 5591,
+      "sha256": "d471c59c591811b5a0153ed8def337620898408cbd8622c82b2130eeb4d52301"
+    },
+    {
+      "path": "web/img/codex/skill_1024.jpg",
+      "size": 7089,
+      "sha256": "b5e533bb64909f162ef6c8ccbb62fb3cc297c2a2dc2a704e91511ce595b6ea0e"
+    },
+    {
+      "path": "web/img/codex/skill_1025.jpg",
+      "size": 6395,
+      "sha256": "d70789d68001a237d506181901bc935b4f7159e1eb5e52a8657324c911784ea1"
+    },
+    {
+      "path": "web/img/codex/skill_1026.jpg",
+      "size": 5465,
+      "sha256": "7c568b886e1f2a830b6841e17d7dabc91b3e0b1494f9753bed7636cf477e508c"
+    },
+    {
+      "path": "web/img/codex/skill_1027.jpg",
+      "size": 6531,
+      "sha256": "831773681c0f5cd672506e8fe4780c828e7f318951e245027983de9a03b7d2e9"
+    },
+    {
+      "path": "web/img/codex/skill_1028.jpg",
+      "size": 6203,
+      "sha256": "a8b863ab2d40e7fa8c18aadc85986458dcb13d9d8e80a5c207f7d5704577098a"
+    },
+    {
+      "path": "web/img/codex/skill_1029.jpg",
+      "size": 7010,
+      "sha256": "281a98ff67fd410ebac4fd20d082c120d2f3ce2c1168981f221b40a0775f1cf2"
+    },
+    {
+      "path": "web/img/codex/skill_1030.jpg",
+      "size": 7047,
+      "sha256": "a312fb8ef476e5ee2ad66d4f29eea85357d087a2e1f259aaf478654bec7356bb"
+    },
+    {
+      "path": "web/img/codex/skill_1031.jpg",
+      "size": 6012,
+      "sha256": "1c217cf80cb90e75d67a57752ac7cbc708b758851c701a7abcf1367d2f477117"
+    },
+    {
+      "path": "web/img/codex/skill_1032.jpg",
+      "size": 5471,
+      "sha256": "d57889b75059519855f8a3bbb4a5774af9c53c28fc18af447ec55c1ed1a59284"
+    },
+    {
+      "path": "web/img/codex/skill_1033.jpg",
+      "size": 5766,
+      "sha256": "fd1e8edc212291265d371ec5feda92a85b8392938bbd1f6442841fca9b7ecf6b"
+    },
+    {
+      "path": "web/img/codex/skill_1034.jpg",
+      "size": 6327,
+      "sha256": "51d3de1cb7c9b11487035d680baccc731bce68ea81de926e88244220266fc98a"
+    },
+    {
+      "path": "web/img/codex/skill_1035.jpg",
+      "size": 6538,
+      "sha256": "48f50bfe5af91a318615271baa912ccb07501bafbadd4747566c2ecc80a02795"
+    },
+    {
+      "path": "web/img/codex/skill_1036.jpg",
+      "size": 6316,
+      "sha256": "38a1d31dc39e2611cee17105b4919d3c3e36bfceb4d6900c07d13149786fca18"
+    },
+    {
+      "path": "web/img/codex/skill_1037.jpg",
+      "size": 6045,
+      "sha256": "3f8de499071d90f32140b3ed6431c42684be9d6f6a4854e05163c15a1257fa94"
+    },
+    {
+      "path": "web/img/codex/skill_1038.jpg",
+      "size": 7272,
+      "sha256": "c25802fc34496c4a9eb9cb13da089a7d90c612f45c53912c224c2f651fd5c352"
+    },
+    {
+      "path": "web/img/codex/skill_1039.jpg",
+      "size": 6728,
+      "sha256": "c8725a0fb03cb9411fa67a63cb8ef48774875bfafbe9c1d11b6e28da6a59d79d"
+    },
+    {
+      "path": "web/img/codex/skill_1040.jpg",
+      "size": 6660,
+      "sha256": "43f175665bb3f9cc34018ab2bf59f3b1fc28f03a99c968526c4c55a571261a8a"
+    },
+    {
+      "path": "web/img/codex/skill_1041.jpg",
+      "size": 6287,
+      "sha256": "0162426f9be2b374acbc91df18f4f741479487768f511af7cc2b190af5012674"
+    },
+    {
+      "path": "web/img/codex/skill_1042.jpg",
+      "size": 6867,
+      "sha256": "7a87798d8ac21f221926c689b3b9c6d5f86f877ab8cdab2b35871baf967fe077"
+    },
+    {
+      "path": "web/img/codex/skill_1043.jpg",
+      "size": 6614,
+      "sha256": "e6e812df8eff572720752b4a9045266700b5c0c50a21cf60b9f4d2054406d2b0"
+    },
+    {
+      "path": "web/img/codex/skill_1044.jpg",
+      "size": 6479,
+      "sha256": "b99e9c332c70265736030ee05f2cd6a86f1f041b39b9f1ed6f62cb32e1faef63"
+    },
+    {
+      "path": "web/img/codex/skill_1045.jpg",
+      "size": 6518,
+      "sha256": "1e0697c223ae0ca3cde6c3c5974d7ee25a8bf61d1db3545a6e1307265afa4c71"
+    },
+    {
+      "path": "web/img/codex/skill_1046.jpg",
+      "size": 6291,
+      "sha256": "ba968652fe1ff34af57f840c7b50763fe191581c7dfaf6489918d086de238046"
+    },
+    {
+      "path": "web/img/codex/skill_1047.jpg",
+      "size": 5996,
+      "sha256": "525aa03c18c01ce9dd37979821352dbf258fdd0cc4a51638c1b0c8a44b117ab2"
+    },
+    {
+      "path": "web/img/codex/skill_1048.jpg",
+      "size": 5491,
+      "sha256": "ff8203c9c2399ab4f946376f816a259043d2225335ecf2ea4c78f0adbf4f2314"
+    },
+    {
+      "path": "web/img/codex/skill_1049.jpg",
+      "size": 6451,
+      "sha256": "d5a57a904ec4360168a428c1264aa67eedb2ef59091f6fb4fa39c0a1982535f9"
+    },
+    {
+      "path": "web/img/codex/skill_1050.jpg",
+      "size": 5841,
+      "sha256": "e107e904ccaea0780b147cbddffa1830e7608437bd43cafcd7e75c88ed7c0950"
+    },
+    {
+      "path": "web/img/codex/skill_1051.jpg",
+      "size": 6457,
+      "sha256": "b790107bafe029233eee02cd4cd802679032186f935716071021dd7592e120dc"
+    },
+    {
+      "path": "web/img/codex/skill_1052.jpg",
+      "size": 7182,
+      "sha256": "3865c4d4e166b251ba6df745233d3526c523477629b4674108253876999a4243"
+    },
+    {
+      "path": "web/img/codex/skill_1053.jpg",
+      "size": 6631,
+      "sha256": "66c34ca30fd7dc13a3e2e9b34e1ddd1e9deaa6736284ab70d2074306bb92a669"
+    },
+    {
+      "path": "web/img/codex/skill_1054.jpg",
+      "size": 7052,
+      "sha256": "3c5e8c3b06b5d7338b7bf9320bd6a40e2aa4fa041b15a2217ba5af38abc548c4"
+    },
+    {
+      "path": "web/img/codex/skill_1055.jpg",
+      "size": 6920,
+      "sha256": "556125f25769e5c8d08a21258a23df69a474f3aa2c71630c2a6294a7afce32db"
+    },
+    {
+      "path": "web/img/codex/skill_1056.jpg",
+      "size": 6819,
+      "sha256": "5d75ffe1b3a28725c3c80e84d90b84c5bd6e93bfbdd32f28e90a5d08a93f918a"
+    },
+    {
+      "path": "web/img/codex/skill_1057.jpg",
+      "size": 5855,
+      "sha256": "24ef3572e80b40a0085784fd150836bed558449267b1ed5a6dd21ba7d9f0da02"
+    },
+    {
+      "path": "web/img/codex/skill_1058.jpg",
+      "size": 6880,
+      "sha256": "9651ed1272bb4cce0db11936d7bf5a681829f0fef99f0331a17dc0d3e56f23d4"
+    },
+    {
+      "path": "web/img/codex/skill_1059.jpg",
+      "size": 6690,
+      "sha256": "8e9374f49c6ece0653d821f1d30ffc683cc87048db6fcdd09cda0500fff558e4"
+    },
+    {
+      "path": "web/img/codex/skill_1060.jpg",
+      "size": 8430,
+      "sha256": "9200e855af0b23f9acc52368bb37e1a07b341feee06303b8b48ee7ef09a9df08"
+    },
+    {
+      "path": "web/img/codex/skill_1061.jpg",
+      "size": 6867,
+      "sha256": "4c4750af4c9ebbe18e95fb6e035eba91fe4d86f2d5baf70648a9974d60b834f9"
+    },
+    {
+      "path": "web/img/codex/skill_1062.jpg",
+      "size": 6037,
+      "sha256": "82e66d1da24cc87746604e08c0889d3a8927985d5f1c7411f804ece3712500b6"
+    },
+    {
+      "path": "web/img/codex/skill_1063.jpg",
+      "size": 6351,
+      "sha256": "8b94aff077df0e4c2f57d5547af684bef027ce0456622b8239a92acbb65bf913"
+    },
+    {
+      "path": "web/img/codex/skill_1064.jpg",
+      "size": 7444,
+      "sha256": "c675c1c05e368f0c21c37986bb40697d72f4dc0615ca2074575317ac5cb69772"
+    },
+    {
+      "path": "web/img/codex/skill_1065.jpg",
+      "size": 7360,
+      "sha256": "ff487494c91b54d210e00aa49ee1ae9de4e44a074e5eb26d860b2b8bd1e6ae2d"
+    },
+    {
+      "path": "web/img/codex/skill_1066.jpg",
+      "size": 6381,
+      "sha256": "b5362cc6141e4aea453f36eeab6abed3c6f8e65545e75effa1a3b8a738386bd2"
+    },
+    {
+      "path": "web/img/codex/skill_1067.jpg",
+      "size": 6274,
+      "sha256": "e95a6d6496cb1769461859a2122cd6a21bb3563dd51973dc1867bd28b94a9e97"
+    },
+    {
+      "path": "web/img/codex/skill_1068.jpg",
+      "size": 6196,
+      "sha256": "46591aa8e44918dba093fab7eb26968e56f9a8f118a09442d716022180681189"
+    },
+    {
+      "path": "web/img/codex/skill_1069.jpg",
+      "size": 6508,
+      "sha256": "e6e2462515b1bfa975527a99d54c3db194594186c4284979c5f28e1a61f3b047"
+    },
+    {
+      "path": "web/img/codex/skill_1071.jpg",
+      "size": 6078,
+      "sha256": "17536a977f8d92463a6907ab046a063aec5cd5e50166329289cb3907a7b15c6f"
+    },
+    {
+      "path": "web/img/codex/skill_1072.jpg",
+      "size": 6977,
+      "sha256": "f36b064b4137ea2e1e6d8976af87ea26268472b12069998a15a55df9456b1781"
+    },
+    {
+      "path": "web/img/codex/skill_1073.jpg",
+      "size": 5515,
+      "sha256": "5bc16cee3199dae8785d7fe7943b5f90426c7bbb52fcb154ce656bfe1a4c8e0e"
+    },
+    {
+      "path": "web/img/codex/skill_1074.jpg",
+      "size": 8201,
+      "sha256": "0896d9d199e23a0eb2363df411541bc62da8555ed88e1aa7572730ea8ea2d3f3"
+    },
+    {
+      "path": "web/img/codex/skill_1075.jpg",
+      "size": 5900,
+      "sha256": "fa422e2b567008cc03b57a433eba70438baa1d56c596d6b28eaefab307313659"
+    },
+    {
+      "path": "web/img/codex/skill_1076.jpg",
+      "size": 7721,
+      "sha256": "f6e7d05433f7b70194667be949415e34f8be216e675f5a36d31819edb58afe4d"
+    },
+    {
+      "path": "web/img/codex/skill_1077.jpg",
+      "size": 6582,
+      "sha256": "2d84c935e2c93d01472abef47749a7794b486af5dbeefde0d525642efc15f9ed"
+    },
+    {
+      "path": "web/img/codex/skill_1078.jpg",
+      "size": 6088,
+      "sha256": "b7f4034c793f28d7c93b20bba9bcfb6043ceaca3316c813a75cc166a1281cda6"
+    },
+    {
+      "path": "web/img/codex/skill_1079.jpg",
+      "size": 5125,
+      "sha256": "70d65c7bb4035746483595340e16d1a1e125a599bfee7ac266151319a9722f88"
+    },
+    {
+      "path": "web/img/codex/skill_1080.jpg",
+      "size": 5901,
+      "sha256": "5ed1613e3d36cebc5a568e9cea54f7d54b34a743d9f00d4f3d7c044be4281329"
+    },
+    {
+      "path": "web/img/codex/skill_1081.jpg",
+      "size": 6478,
+      "sha256": "95bcf50929301bb5ecfde76537607d71e5a7569dbda1be67d4acf0427c016ccc"
+    },
+    {
+      "path": "web/img/codex/skill_1082.jpg",
+      "size": 7012,
+      "sha256": "c18852e86a3530ac5792d979e3eed0a11fef326054b4fc005daf9a2634fe57fc"
+    },
+    {
+      "path": "web/img/codex/skill_1083.jpg",
+      "size": 5777,
+      "sha256": "71b90014d94e2edaa0723ed4406180bd5b24238dd6755ae189d66aa99eef2f93"
+    },
+    {
+      "path": "web/img/codex/skill_1084.jpg",
+      "size": 7030,
+      "sha256": "839081aad6db1dfa42b038d6017fc14802b354f49c9e08e08ed1ee1befed9985"
+    },
+    {
+      "path": "web/img/codex/skill_1085.jpg",
+      "size": 5363,
+      "sha256": "56e2083f176e399b61455bd4e6c810c7e9f539f458755bc4e7b2718cfbf8c559"
+    },
+    {
+      "path": "web/img/codex/skill_1086.jpg",
+      "size": 7047,
+      "sha256": "b1e6edb20b832f459f74f22556edf13f37e9200faf6a5b5b12a700ba74fc98e3"
+    },
+    {
+      "path": "web/img/codex/skill_1087.jpg",
+      "size": 6740,
+      "sha256": "06358430ca2517f6eefcf259d61c63b2e349f1cae55f9155a54ca2a147fb0461"
+    },
+    {
+      "path": "web/img/codex/skill_1088.jpg",
+      "size": 6557,
+      "sha256": "3616ad888f3e82490b2f5c9c07daa0009eaa913d8ec7a63256913e3207365d29"
+    },
+    {
+      "path": "web/img/codex/skill_1089.jpg",
+      "size": 6875,
+      "sha256": "a55ea1ae5daf61032c164770c48aa622c22625d18864267998a2a18a165ff0f9"
+    },
+    {
+      "path": "web/img/codex/skill_1090.jpg",
+      "size": 7324,
+      "sha256": "54dab8b116d469bae3cdd5d669d5a3c847f1ccb6a3dcc2942b266045b0c47c35"
+    },
+    {
+      "path": "web/img/codex/skill_1091.jpg",
+      "size": 7303,
+      "sha256": "856567922c4593e74efce7900b8f98ef5df62d18c53f724d13363b29f54321fe"
+    },
+    {
+      "path": "web/img/codex/skill_1092.jpg",
+      "size": 6706,
+      "sha256": "7a287ec148e6d86f1566f16cff53bb8da39c31cfe9f3b9a96e5564e7b838a621"
+    },
+    {
+      "path": "web/img/codex/skill_1093.jpg",
+      "size": 5878,
+      "sha256": "6f1f6392ae434d8996e2857bb1b51bdc7df979706d0e34bac427f38da0366c13"
+    },
+    {
+      "path": "web/img/codex/skill_1094.jpg",
+      "size": 7400,
+      "sha256": "2f0288d72a4119e0803fc5d4b1fde3499f32c917de591c84f59c87f13be1b449"
+    },
+    {
+      "path": "web/img/codex/skill_1095.jpg",
+      "size": 5775,
+      "sha256": "45e70a72f45c54d97bd82192f783f8fdcbfd74d45d13f19cc50a8779a361b066"
+    },
+    {
+      "path": "web/img/codex/skill_1096.jpg",
+      "size": 7008,
+      "sha256": "16872515eeacca13de76d96dc0c23b6d8bb41238e8595a91086758bfee9921a9"
+    },
+    {
+      "path": "web/img/codex/skill_1097.jpg",
+      "size": 5672,
+      "sha256": "b88cc5b94bbfbd2839311a0069625936b19a6ed0a1e92c63401bd74e55d83e49"
+    },
+    {
+      "path": "web/img/codex/skill_1098.jpg",
+      "size": 6805,
+      "sha256": "40d1d742997df5bdc3940f6c222bde730fe9396de8700c51e550a21683a77f2e"
+    },
+    {
+      "path": "web/img/codex/skill_1099.jpg",
+      "size": 5261,
+      "sha256": "f8188160a986b2696c44b65d2d17a6ca151d889c1f6277083c87a3a6350b5a7a"
+    },
+    {
+      "path": "web/img/codex/skill_1100.jpg",
+      "size": 5689,
+      "sha256": "e6588252973d527d0f16bff1d54fe1e5e6c166631c62597ab96109eac2b89cd6"
+    },
+    {
+      "path": "web/img/codex/skill_1101.jpg",
+      "size": 6467,
+      "sha256": "3fc51d2b9343412861c659edad633e21666a112a600068b756ff08f13d4f1a73"
+    },
+    {
+      "path": "web/img/codex/skill_1102.jpg",
+      "size": 6020,
+      "sha256": "8e2cfc19ee2b659535146eb76b666fdc2b6cecaad1ebc60c1c62c0f981a163a6"
+    },
+    {
+      "path": "web/img/codex/skill_1103.jpg",
+      "size": 6652,
+      "sha256": "86cfb3443701511aa476a1fda571dc024677b9a39566c4af13930d571de04352"
+    },
+    {
+      "path": "web/img/codex/skill_1104.jpg",
+      "size": 7297,
+      "sha256": "c55897049c17d61046d64121cfb8b5be0a25d94830a9ea8f05b4f0db36ecb3fe"
+    },
+    {
+      "path": "web/img/codex/skill_1105.jpg",
+      "size": 7292,
+      "sha256": "796b2060ef79dacb2ead6b29a38274a2036691cce183cb073e09c71974c73845"
+    },
+    {
+      "path": "web/img/codex/skill_1106.jpg",
+      "size": 7194,
+      "sha256": "0385b40e6f4718e08a9b6562f28d9d0070ba9353d3094dc2084f2b3c5bf9a12f"
+    },
+    {
+      "path": "web/img/codex/skill_1107.jpg",
+      "size": 6366,
+      "sha256": "d7d65b5bc9c339391756cdece7c4dd6f25721dcd83d8624fe9b88ce4bef1f11d"
+    },
+    {
+      "path": "web/img/codex/skill_1108.jpg",
+      "size": 6909,
+      "sha256": "70719d151173395825e6e0b7698395b2c3c1c7b8e041c52b821977e63500baf2"
+    },
+    {
+      "path": "web/img/codex/skill_1109.jpg",
+      "size": 7050,
+      "sha256": "d2913a2a3f4126a1f081e7a123dc23829442fe4f6b4e5c7cb160a7532d567e79"
+    },
+    {
+      "path": "web/img/codex/skill_1110.jpg",
+      "size": 6151,
+      "sha256": "15f474eacc0660bb61f797c1da024e6abe96a7aaa875c9cd9d2e3992f266c618"
+    },
+    {
+      "path": "web/img/codex/skill_1111.jpg",
+      "size": 6536,
+      "sha256": "b6a8e9a0be0d014e4b1b1a7a7c0ceddf0b5f6dc32d38ef81594553bc51c3ca10"
+    },
+    {
+      "path": "web/img/codex/skill_1112.jpg",
+      "size": 7449,
+      "sha256": "44e716e0ca287758dcdc4d5b79fe0c953a98248b43da9ea4df352e08dcd7ed59"
+    },
+    {
+      "path": "web/img/codex/skill_1113.jpg",
+      "size": 6460,
+      "sha256": "d5560fd8bacd5c3de79bbecd4b58ffccdf2be34e4281d47417b3ed7097d30077"
+    },
+    {
+      "path": "web/img/codex/skill_1114.jpg",
+      "size": 6165,
+      "sha256": "bc184a37e045346f54101eb6322f512dad3edc4e045b54fbacb2a14df4479ddb"
+    },
+    {
+      "path": "web/img/codex/skill_1115.jpg",
+      "size": 5716,
+      "sha256": "6609adabc2fa16e2cfeaccf5894294da82eb46bd16aa1bbe1ab6e2a6aaa25169"
+    },
+    {
+      "path": "web/img/codex/skill_1116.jpg",
+      "size": 7508,
+      "sha256": "adbb2fec6b22706cb4c51142f11f308c1d27627e93fa7d58f04a78a238ac8643"
+    },
+    {
+      "path": "web/img/codex/skill_1117.jpg",
+      "size": 6652,
+      "sha256": "1aca21206b97c541a04010a8eae562dc7238eebf14d257d9e3d41af4c241fedb"
+    },
+    {
+      "path": "web/img/codex/skill_1118.jpg",
+      "size": 6954,
+      "sha256": "d5188d59006876220674da36e5075b57b29b6fcea05dd60e0122a7144f30354a"
+    },
+    {
+      "path": "web/img/codex/skill_1119.jpg",
+      "size": 6257,
+      "sha256": "bb5a3689aabe9c9fe2fec06ada6d43c3c71febe99eb5f60aacf4d660a5ea6ab5"
+    },
+    {
+      "path": "web/img/codex/skill_1120.jpg",
+      "size": 6219,
+      "sha256": "31de41b3e25da466d0b3ac2c1509b5a7989bc78895904b77f93213275babea90"
+    },
+    {
+      "path": "web/img/codex/skill_1121.jpg",
+      "size": 7048,
+      "sha256": "6ab602753603ef1b26c64951e4284408eb9acfdfed7bd12fd3e1c11f6af271e8"
+    },
+    {
+      "path": "web/img/codex/skill_1122.jpg",
+      "size": 6010,
+      "sha256": "e9c462a542e6b6094e57cfb20924a3b063232dc4c33e75f7907c7466b2452730"
+    },
+    {
+      "path": "web/img/codex/skill_1123.jpg",
+      "size": 6351,
+      "sha256": "ba248cacff6e7da603f0a36860508a9d30d0b1269a09f944f1b43eee9af3605c"
+    },
+    {
+      "path": "web/img/codex/skill_1124.jpg",
+      "size": 5505,
+      "sha256": "c6f9936673b10243332f3f604c44163fa0a8130c2d1017c74ba4f7e7d47f7d7b"
+    },
+    {
+      "path": "web/img/codex/skill_1125.jpg",
+      "size": 6043,
+      "sha256": "2558213a8b40378009887cc9c13ced5bb2c28a45a6b5b2b5f8d6e3abed0f9ee4"
+    },
+    {
+      "path": "web/img/codex/skill_1126.jpg",
+      "size": 6070,
+      "sha256": "17e14c1eeda8007e9642f1fc19a9e9e8d0d32de913da469e87d0422364010472"
+    },
+    {
+      "path": "web/img/codex/skill_1127.jpg",
+      "size": 7300,
+      "sha256": "a8ceaeb6971f0b487237cb4747fbbc470b60d7c863cb586f35f115102738bd72"
+    },
+    {
+      "path": "web/img/codex/skill_1128.jpg",
+      "size": 7445,
+      "sha256": "1b0e596e394789c7f38783353a6eb7942b2a95df141b226898f9c090224d93c1"
+    },
+    {
+      "path": "web/img/codex/skill_1129.jpg",
+      "size": 6651,
+      "sha256": "ac935e4b89da4d8397e93e32be35a2f3729b50db04f4972059c40c9864fc7987"
+    },
+    {
+      "path": "web/img/codex/skill_1130.jpg",
+      "size": 7053,
+      "sha256": "3eb45c93ac70ea2a7829db162b805d4babe449d63dd8a7e2babb74e20164afd4"
+    },
+    {
+      "path": "web/img/codex/skill_1131.jpg",
+      "size": 7412,
+      "sha256": "ea38bb00ffbf3b4470af141ed723181850d69d58a0ea8da8786995b97f6d3c78"
+    },
+    {
+      "path": "web/img/codex/skill_1132.jpg",
+      "size": 6416,
+      "sha256": "e832f136dc8080646d1fd064787217dfbc848e4df66c9c6247d2c6903a760b36"
+    },
+    {
+      "path": "web/img/codex/skill_1133.jpg",
+      "size": 5885,
+      "sha256": "3b6c5fd792b6666df71b48a6a5c567359ff073c42760da92410b498734cb8140"
+    },
+    {
+      "path": "web/img/codex/skill_1134.jpg",
+      "size": 7167,
+      "sha256": "54b28a607344caf2ddf84e37044b43ea2dd2da1122666b295b890bf7e6daf486"
+    },
+    {
+      "path": "web/img/codex/skill_1135.jpg",
+      "size": 6221,
+      "sha256": "a46c08f7c82c4b4cd8520767b434f228153bd6400b3425db39b7528c66c576e6"
+    },
+    {
+      "path": "web/img/codex/skill_1136.jpg",
+      "size": 7644,
+      "sha256": "38ea4940582eb238960595ba2d5b5b03e75115fb5b8ace047d2a3b77b1cb4781"
+    },
+    {
+      "path": "web/img/codex/skill_1137.jpg",
+      "size": 7332,
+      "sha256": "e592ef370dd9f1cd8e1fab9c2f72ea33cb314159b5f6211393fb29b09a36b7be"
+    },
+    {
+      "path": "web/img/codex/skill_1138.jpg",
+      "size": 6309,
+      "sha256": "92fadf18d2a16e0a357bb82f1a888a01c96b0b1c477eeec66c44c7405a11cccf"
+    },
+    {
+      "path": "web/img/codex/skill_1139.jpg",
+      "size": 7865,
+      "sha256": "075ddbb81fd60ff0b8624f870f1ea7178ac88f8b0ff1032d31dbb155f76320b3"
+    },
+    {
+      "path": "web/img/codex/skill_1140.jpg",
+      "size": 7412,
+      "sha256": "623a39228ced85e1742ccdb125f2185e5f349ceb5bf78e32420d1755becdb916"
+    },
+    {
+      "path": "web/img/codex/skill_1141.jpg",
+      "size": 6449,
+      "sha256": "27a77d108f539e792d877da5faa8d8f8114172e416927e54144fe0584d370ac7"
+    },
+    {
+      "path": "web/img/codex/skill_1142.jpg",
+      "size": 4881,
+      "sha256": "c3c17f600d8fc75600b77f683b60ac326a197b09a18f9f1a42727d685f6a111a"
+    },
+    {
+      "path": "web/img/codex/skill_1143.jpg",
+      "size": 5544,
+      "sha256": "604d733876399a785ddbe3445f8bcd6d82269a7aec0fb3f4d188f86b77566b93"
+    },
+    {
+      "path": "web/img/codex/skill_1144.jpg",
+      "size": 6063,
+      "sha256": "f13f4e790b92d9e19a3a3948af1e87fe344498ef11ed04bffbe24ec5eb389a34"
+    },
+    {
+      "path": "web/img/codex/skill_1145.jpg",
+      "size": 6886,
+      "sha256": "5ad353c9f72549643414dbcdc03fe28f121d4f4b5ed2094f84862238d810990e"
+    },
+    {
+      "path": "web/img/codex/skill_1146.jpg",
+      "size": 6929,
+      "sha256": "6bec5dbe680cb7a374edf4e71c361b47db2ae7100f74bdb944f32908d0abc97d"
+    },
+    {
+      "path": "web/img/codex/skill_1147.jpg",
+      "size": 6708,
+      "sha256": "fbce3c1393b3f7eb50e26619136da6da3236a05b8d5247c24703c0d9c0d62cfe"
+    },
+    {
+      "path": "web/img/codex/skill_1148.jpg",
+      "size": 6592,
+      "sha256": "c6db79c70dcf887f734327e27f347062fd9e9a297ef0e48ec1b25fe97d767781"
+    },
+    {
+      "path": "web/img/codex/skill_1149.jpg",
+      "size": 6273,
+      "sha256": "efcddb84d6336973730afa2763b8e598614d3ce3d28d4eaf667deb5c14f22f0b"
+    },
+    {
+      "path": "web/img/codex/skill_1150.jpg",
+      "size": 6517,
+      "sha256": "ccaae051c454ea3965467a4aef855d6dd2db4e2e58d85b329cec83c855e14df4"
+    },
+    {
+      "path": "web/img/codex/skill_1151.jpg",
+      "size": 7356,
+      "sha256": "011f441a0dcc11df473824befa406ba7f4904561a2c443e6277c39e2a93f77fd"
+    },
+    {
+      "path": "web/img/codex/skill_1152.jpg",
+      "size": 6491,
+      "sha256": "1baa39e7a201d734baa5af0e18e653e3ece578f7373b03040b66bbbfe8c639ab"
+    },
+    {
+      "path": "web/img/codex/skill_1153.jpg",
+      "size": 7224,
+      "sha256": "cd472e95c4d003bd8a661db0d83deb48bd175b80386c845ab44eb7e6211f3e9e"
+    },
+    {
+      "path": "web/img/codex/skill_1154.jpg",
+      "size": 6139,
+      "sha256": "5b9e7353c1c9c2fc06e8f4c37c324b9552b47417f5f349bc839c5077c39e04a1"
+    },
+    {
+      "path": "web/img/codex/skill_1155.jpg",
+      "size": 7340,
+      "sha256": "06b50811827e4424ceb8eb5c17df14fd6d241ef6e75c8fa91f4a7f84c8d51871"
+    },
+    {
+      "path": "web/img/codex/skill_1156.jpg",
+      "size": 7113,
+      "sha256": "17b51ac3b91b89562033c409da6a971f0b2f93fca249f394084db02479be0c49"
+    },
+    {
+      "path": "web/img/codex/skill_1157.jpg",
+      "size": 7288,
+      "sha256": "70f106265a23a337b955af97f6a855b6169f2d1d5bcb73f5e52250b0fd4ec8d8"
+    },
+    {
+      "path": "web/img/codex/skill_1158.jpg",
+      "size": 8093,
+      "sha256": "50d1502abf4c537b20e9973e9cd5d1a7749e9bd6df2283ff78ca19a4dbbea0e7"
+    },
+    {
+      "path": "web/img/codex/skill_1159.jpg",
+      "size": 6333,
+      "sha256": "525cf28dca854d6c3b5165b47c4c96925ea2c340272690766ad6f5c2e3f05b40"
+    },
+    {
+      "path": "web/img/codex/skill_1160.jpg",
+      "size": 6888,
+      "sha256": "860a7628fed3006564f8fb2ec85b8e2090aa6f812bf877fa9f30d7241174f511"
+    },
+    {
+      "path": "web/img/codex/skill_1161.jpg",
+      "size": 5884,
+      "sha256": "2853577095634b2c03ba2484e5402c4d0af557bc0b5a18d1a503a8c7d13ba043"
+    },
+    {
+      "path": "web/img/codex/skill_1162.jpg",
+      "size": 6999,
+      "sha256": "fb2122547c30f82d4532f8be8c62401295a73f18a163e7fbdc16857ed4c69a7f"
+    },
+    {
+      "path": "web/img/codex/skill_1163.jpg",
+      "size": 7128,
+      "sha256": "2887291747313d163058f01a5356ae928017f70e62f18c2b2a777df15e9a674c"
+    },
+    {
+      "path": "web/img/codex/skill_1164.jpg",
+      "size": 6766,
+      "sha256": "ad20bd8ec15bfa45457f58010b9e8c717f6d7bcc378f4178033b765ab8d54b74"
+    },
+    {
+      "path": "web/img/codex/skill_1165.jpg",
+      "size": 7053,
+      "sha256": "4e166b2635fb68620871fb02d6d8fe712b81921c340825547156fd801ab3f5fa"
+    },
+    {
+      "path": "web/img/codex/skill_1166.jpg",
+      "size": 6451,
+      "sha256": "7d51f8ee9a4c75943c2788f88adc654d88fa57ee6dac0402bafc592a917cfb9b"
+    },
+    {
+      "path": "web/img/codex/skill_1167.jpg",
+      "size": 4905,
+      "sha256": "0bb8078f6845caf45e2dda556a7663fcdea01c8dcd9e7d74ca148629bd07702b"
+    },
+    {
+      "path": "web/img/codex/skill_1168.jpg",
+      "size": 5736,
+      "sha256": "6114c5aa0134b3c089f7cf2b8ac0aea3a93fd428f6aa7a23ba75ddf249f6d602"
+    },
+    {
+      "path": "web/img/codex/skill_1169.jpg",
+      "size": 6058,
+      "sha256": "b477de098de2c3c982e1662f6332fa65fe4e03f3a8b962457eb31f86748d9736"
+    },
+    {
+      "path": "web/img/codex/skill_1170.jpg",
+      "size": 6043,
+      "sha256": "62723baf54200046eeb2f80a38efdf69fba8f99b2984586774977f288dc27d7a"
+    },
+    {
+      "path": "web/img/codex/skill_1171.jpg",
+      "size": 6070,
+      "sha256": "6dde1ebbdc34bcdf280eac0833920b21e199f48c08184842d01a63ae9be28425"
+    },
+    {
+      "path": "web/img/codex/skill_1172.jpg",
+      "size": 4859,
+      "sha256": "018dd0b0d40ca381da3ef34ac6e7a70bdd240b3b18517dd9683b31dec271faea"
+    },
+    {
+      "path": "web/img/codex/skill_1173.jpg",
+      "size": 6046,
+      "sha256": "9c382c84995f2e265426c73d27ca82c0f6c75ff24d8632e16d1f1bbfd3b71746"
+    },
+    {
+      "path": "web/img/codex/skill_1174.jpg",
+      "size": 6056,
+      "sha256": "371c317808a1aa3833557c04d2cac62e9989900829bc6a3012f1ff4791f396d7"
+    },
+    {
+      "path": "web/img/codex/skill_1175.jpg",
+      "size": 4337,
+      "sha256": "66f91d28168caff9d4dc017e95f9f155b421bbd6896a54cec7848fff276a801a"
+    },
+    {
+      "path": "web/img/codex/skill_1176.jpg",
+      "size": 6449,
+      "sha256": "0498dff8f8ad7aed98b0b58dcfd53d8650b25d3e5867d3dc31af590274da71bf"
+    },
+    {
+      "path": "web/img/codex/skill_1177.jpg",
+      "size": 6436,
+      "sha256": "31e487231b3de8e08feac84786c40ad3dde2e03086d91ed50a6f692cd4fc07e8"
+    },
+    {
+      "path": "web/img/codex/skill_1178.jpg",
+      "size": 6602,
+      "sha256": "7ce1e275673cc98a6aa57962135235954adbc30b712f6cd1d9cd2c242f752eb4"
+    },
+    {
+      "path": "web/img/codex/skill_1179.jpg",
+      "size": 6281,
+      "sha256": "20baf6ab0ea53d67da7191723bed6d8d878016e55d4d554e34f19cece8f71fef"
+    },
+    {
+      "path": "web/img/codex/skill_1180.jpg",
+      "size": 6501,
+      "sha256": "6d6b211679d3f62960691311395475e8cc3eb8ad527e1cab7e074cffa888b8cf"
+    },
+    {
+      "path": "web/img/codex/skill_1181.jpg",
+      "size": 6656,
+      "sha256": "61b5fe5b3e7200d1338cfb7e54de75bf442c23810d00ddc7c566c5098283acb2"
+    },
+    {
+      "path": "web/img/codex/skill_1182.jpg",
+      "size": 6667,
+      "sha256": "602762ffd2291a0536ea21087ba44cdaffae3b5f215bcab7890c95398617dd6f"
+    },
+    {
+      "path": "web/img/codex/skill_1183.jpg",
+      "size": 6615,
+      "sha256": "f40a0801318f2494746155d5ca0e1cc4a19ed3e3ee061d8c1c6b128e3268be0d"
+    },
+    {
+      "path": "web/img/codex/skill_1184.jpg",
+      "size": 5799,
+      "sha256": "9dc0e1a6cce4fdf56509bf2a8c1dcf5af0d1fd88493721295aef3cc6115d0fa2"
+    },
+    {
+      "path": "web/img/codex/skill_1185.jpg",
+      "size": 6592,
+      "sha256": "7092df5e1531f472d38a1e492480cd9dd8c61d05a7b900daa3b22421a4cb17fa"
+    },
+    {
+      "path": "web/img/codex/skill_1186.jpg",
+      "size": 4667,
+      "sha256": "5bec66c18fcd3c7c479b9ec8dd17ad81dd5f8aba6b42ad3bab9cf748ee926248"
+    },
+    {
+      "path": "web/img/codex/skill_1187.jpg",
+      "size": 6616,
+      "sha256": "c66e57e3c4b297e2f26f4eebbd7212792af7dde43f10447fd5e1ec8fe2b798e5"
+    },
+    {
+      "path": "web/img/codex/skill_1188.jpg",
+      "size": 6066,
+      "sha256": "4af43c96101f7b956f6a136601ba2dd30559c5c640658512174e230a0a5bd73d"
+    },
+    {
+      "path": "web/img/codex/skill_1189.jpg",
+      "size": 6248,
+      "sha256": "f9cefb00604aa8ce9c3e165b5bd8d422ba37bb350a3ce391bdf13b7e62e906df"
+    },
+    {
+      "path": "web/img/codex/skill_1190.jpg",
+      "size": 6499,
+      "sha256": "a06d0c0c0e75ddb72dfed706850272802ecf5923cc1f2193e5dc103015f73bcd"
+    },
+    {
+      "path": "web/img/codex/skill_1191.jpg",
+      "size": 6040,
+      "sha256": "a2d8ae900912f31d46a3a61c6120a9c0b51b558936f1b0597e0815c1d6fadab9"
+    },
+    {
+      "path": "web/img/codex/skill_1192.jpg",
+      "size": 6608,
+      "sha256": "f7d2782a5eec7922edeb6080af2a116ac233bc007d59276a9a12f84e2f2da6a4"
+    },
+    {
+      "path": "web/img/codex/skill_1193.jpg",
+      "size": 6612,
+      "sha256": "56d6c7d29b42254e305b78f01105bea30292c6779cc3f1358ce7d0573352f9ad"
+    },
+    {
+      "path": "web/img/codex/skill_1194.jpg",
+      "size": 4652,
+      "sha256": "43133da079e4dacf476124bbb13487a8925acaa9de51f18e2012b357cf231c82"
+    },
+    {
+      "path": "web/img/codex/skill_1195.jpg",
+      "size": 6597,
+      "sha256": "4bcc1886a5373419314a138eff542537f310f1af105ac33bc91f680458fdbfd6"
+    },
+    {
+      "path": "web/img/codex/skill_1196.jpg",
+      "size": 4620,
+      "sha256": "9f31d86272fc8e941dfa20c9cf6d41ab0f7d82472d58570cb53c415a9f99a3ca"
+    },
+    {
+      "path": "web/img/codex/skill_1197.jpg",
+      "size": 6572,
+      "sha256": "21d5d774ee72002d520a4a73c5a056d796c36c51ca6d34a99e5f5e894191387a"
+    },
+    {
+      "path": "web/img/codex/skill_1198.jpg",
+      "size": 6637,
+      "sha256": "d9bd56cac674778c6b6940a0549cde43dd17134d80df7300624c8e48ae1e9ef7"
+    },
+    {
+      "path": "web/img/codex/skill_1199.jpg",
+      "size": 4871,
+      "sha256": "84ecbb1ae75b3e16d292186f37a118c6d6a31bdb90f962d7c0355c2ed20adece"
+    },
+    {
+      "path": "web/img/codex/skill_1200.jpg",
+      "size": 6589,
+      "sha256": "15ae6e97b30d4ffa97ba6a6076f8104d546f85c9c42e62b5d0a957a5469cf065"
+    },
+    {
+      "path": "web/img/codex/skill_1201.jpg",
+      "size": 5101,
+      "sha256": "9615126960d0daa673124c0c4da171813b0cf93c31224df80d4fd316a00b969c"
+    },
+    {
+      "path": "web/img/codex/skill_1202.jpg",
+      "size": 6701,
+      "sha256": "a9ccf6f4174022bf6ab9cade30e4f1a5f3af41f6c45409eb5141dca9ea44a860"
+    },
+    {
+      "path": "web/img/codex/skill_1203.jpg",
+      "size": 6285,
+      "sha256": "c496ad3e9ac2ddd1093fe83f574fb5f71d6c7784cfa203a4ab1f498be7b6875b"
+    },
+    {
+      "path": "web/img/codex/skill_1204.jpg",
+      "size": 6295,
+      "sha256": "041280bbd122749ef81d478892eef01ebc2fcbc831d74b9c2954903c66336a12"
+    },
+    {
+      "path": "web/img/codex/skill_1205.jpg",
+      "size": 6071,
+      "sha256": "389c09e26baa54b8789e315a858a903ea2780ba3befd74f1242e798cdcaeb9a5"
+    },
+    {
+      "path": "web/img/codex/skill_1206.jpg",
+      "size": 6611,
+      "sha256": "83c261a8ecb42eeda184cee741eb4642fbe0f245eb2bdd9f38918e1194d395f7"
+    },
+    {
+      "path": "web/img/codex/skill_1207.jpg",
+      "size": 6298,
+      "sha256": "3a6286ffecf800ded9834e6af27a86476814df6e49a29e17bbd0edb3a0fe5c94"
+    },
+    {
+      "path": "web/img/codex/skill_1208.jpg",
+      "size": 4893,
+      "sha256": "437e05b5d6ec4c2a930e1090df34a14887339285600b1cac8c293e0013b3112e"
+    },
+    {
+      "path": "web/img/codex/skill_1209.jpg",
+      "size": 5768,
+      "sha256": "c15b3f83c61492de0f3e3f34c486924cd8179ffb276ff16041b470edfaf29898"
+    },
+    {
+      "path": "web/img/codex/skill_1210.jpg",
+      "size": 6035,
+      "sha256": "dcbd3b7d4506c8662d61abd12828e346f84b5d4be506b3fc93d3043e76324d79"
+    },
+    {
+      "path": "web/img/codex/skill_1211.jpg",
+      "size": 4860,
+      "sha256": "442c7e6b876ea6ed7c2d6bdad8c21c813ee5ac43dec5b5271d14d4001768a4eb"
+    },
+    {
+      "path": "web/img/codex/skill_1212.jpg",
+      "size": 6018,
+      "sha256": "21070b59eaff4814dda75c84f84b3153e6baa7022aa7835f8f2f04db21e96ca5"
+    },
+    {
+      "path": "web/img/codex/skill_1213.jpg",
+      "size": 4319,
+      "sha256": "50fead631a1c8601bc99f28891c1162acd61406fb2859ac6a770c08e1f858163"
+    },
+    {
+      "path": "web/img/codex/skill_1214.jpg",
+      "size": 6021,
+      "sha256": "fe986334d73775fb1c47f0f1e322b3fba3420ac32f35bac778d737e3d736e65f"
+    },
+    {
+      "path": "web/img/codex/skill_1215.jpg",
+      "size": 4885,
+      "sha256": "3a7aabf64e65114a3541fba02952d44126e2c4665fe6d08d6d9e43916b655d06"
+    },
+    {
+      "path": "web/img/codex/skill_1216.jpg",
+      "size": 6437,
+      "sha256": "9fa6297b53da9710888a72e802f2e32a5db1bbf17cd6cf8b3dd9470ead16cd7a"
+    },
+    {
+      "path": "web/img/codex/skill_1217.jpg",
+      "size": 6041,
+      "sha256": "573a4c3a9289223665b3501f60144486032a5415346e7df821ff9d4d547acd5e"
+    },
+    {
+      "path": "web/img/codex/skill_1218.jpg",
+      "size": 6053,
+      "sha256": "3bd88b66164ee34c52764523c5177edf88216ee54283fd202221d6da7e1fff36"
+    },
+    {
+      "path": "web/img/codex/skill_1219.jpg",
+      "size": 7106,
+      "sha256": "3eb48940a36f79c21ae01b43bcaf47ae6bd5273d61301d773acfc0fc052f5407"
+    },
+    {
+      "path": "web/img/codex/skill_1220.jpg",
+      "size": 6965,
+      "sha256": "9cdd698e10300cc418152432cb5b727a664bcbc5ac1d436c39118e4ed3ad42a9"
+    },
+    {
+      "path": "web/img/codex/skill_1221.jpg",
+      "size": 5341,
+      "sha256": "1b1a737b059f09429bb8feb36da3bed7a57a0a1253f54a2f5cf68088582c40ff"
+    },
+    {
+      "path": "web/img/codex/skill_1222.jpg",
+      "size": 6969,
+      "sha256": "67fdcab66c0db494b61f481f2005a3069b553062e875990750123a3f8a859b72"
+    },
+    {
+      "path": "web/img/codex/skill_1223.jpg",
+      "size": 7196,
+      "sha256": "144d51f74a054a4e794504ae05dc83c5ac49657fead4b04e13ebaf6caa84dcdd"
+    },
+    {
+      "path": "web/img/codex/skill_1224.jpg",
+      "size": 7510,
+      "sha256": "6bba23932944a75ecf49b8a1d2eacb685eafe7099de1ca9d9f7a095b8f09e7c8"
+    },
+    {
+      "path": "web/img/codex/skill_1225.jpg",
+      "size": 6242,
+      "sha256": "47c943e502c4da3277228b7148b33665dd1495196ebe0265cf7618e190a50c7b"
+    },
+    {
+      "path": "web/img/codex/skill_1226.jpg",
+      "size": 7860,
+      "sha256": "b7a3882060515193daec8c4967759401dbcfde8f9d531b7dd70d3feb94876b5a"
+    },
+    {
+      "path": "web/img/codex/skill_1227.jpg",
+      "size": 6776,
+      "sha256": "d01c6fb7fec3a8c8c60e14d110f4b7beeb835432342fa20ac6f238bb29db52ad"
+    },
+    {
+      "path": "web/img/codex/skill_1228.jpg",
+      "size": 6879,
+      "sha256": "dbc9e3c801bd690af5e599c4e24097b96585b0ba9efb515a095cafa2fd7ec056"
+    },
+    {
+      "path": "web/img/codex/skill_1229.jpg",
+      "size": 6557,
+      "sha256": "48aeeb11e8c89b0ddcc9a0f1bf42b5c439259448c67fae9dca170cf54e2d4888"
     },
     {
       "path": "web/img/daqiao.jpg",
@@ -524,13 +2204,13 @@
     },
     {
       "path": "web/js/modals.js",
-      "size": 4340,
-      "sha256": "b6908e95b98c0205acf5b9f34e5c21c7cbc72ccdfd6243fb57b16753f1c1792b"
+      "size": 4627,
+      "sha256": "183e343c84181d45e6f46a83e7374afe103184cf693c17ff4425ebab3c6a11e7"
     },
     {
       "path": "web/js/render.js",
-      "size": 15893,
-      "sha256": "84cbb777a239dac9f44c0e017568751112e0aed68433e438125a44d2572ca2e6"
+      "size": 16169,
+      "sha256": "3382ffa66f885ce689cb6505b3f1d0f2180221def5b6b8086b8b1a66bdf580ce"
     },
     {
       "path": "web/js/state.js",
@@ -544,8 +2224,8 @@
     },
     {
       "path": "web/styles.css",
-      "size": 28558,
-      "sha256": "e9be7bdbc6fc39a325f30d81f6d5d272356e0e8dcd35f4abbc53a49c2fc4dd37"
+      "size": 29391,
+      "sha256": "e3c84e99ded84f02626b5b647b44ffac136d1b614551abcb96949d72f2f1b3a8"
     },
     {
       "path": "web/teams.html",

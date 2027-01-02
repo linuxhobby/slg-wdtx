@@ -194,10 +194,10 @@ function buildCodexRows() {
   switch (S.codexCat) {
     case 'heroes':
       return S.game.heroes.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.icon || '', tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '自带 ') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     case 'skills':
       return S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.img || '', tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
     case 'arms':
       return S.game.arms.filter((x) => !q || (x.name + x.type + (x.trait1_desc || '') + (x.trait2_desc || '')).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
@@ -222,10 +222,13 @@ export function renderCodex() {
   rows.forEach((r, i) => { r._i = i; });
   $('codexList').innerHTML = rows.length ? rows.map((r) => `
     <div class="codex-row" data-codex-idx="${r._i}">
-      <div class="codex-main">
-        <b>${esc(r.name)}</b>
-        ${(r.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}
-        ${r.owned ? '<span class="tag owned">已拥有</span>' : ''}
+      <div class="codex-left">
+        ${r.img ? `<img class="codex-thumb" src="${esc(r.img)}" alt="" loading="lazy">` : ('img' in r ? `<span class="codex-thumb placeholder">${esc(r.name.slice(0, 1))}</span>` : '')}
+        <div class="codex-main">
+          <b>${esc(r.name)}</b>
+          ${(r.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}
+          ${r.owned ? '<span class="tag owned">已拥有</span>' : ''}
+        </div>
       </div>
       <div class="codex-desc" title="${esc(r.desc)}">${esc(r.desc)}</div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';

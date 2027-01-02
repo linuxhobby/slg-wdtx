@@ -24,7 +24,9 @@ export function skillModal(name) {
   if (!s) return;
   const owned = isOwnedSkill(name);
   modal(`${esc(s.name)} ${gradeTag(s.quality)}`, `
-    <div class="kv-grid">
+    <div class="modal-media">
+      ${s.img ? `<img class="modal-portrait" src="${esc(s.img)}" alt="${esc(s.name)}">` : ''}
+      <div class="kv-grid">
       <div class="kv"><span>类型</span><b>${esc(s.type)}</b></div>
       <div class="kv"><span>品质</span><b>${esc(s.quality)}${owned ? ' · 已拥有' : ''}</b></div>
       <div class="kv"><span>发动率</span><b>${esc(s.pr)}%</b></div>
@@ -33,6 +35,7 @@ export function skillModal(name) {
       <div class="kv"><span>效果标签</span><b>${esc((s.effect || []).join(' / ') || '—')}</b></div>
       <div class="kv"><span>可用兵种</span><b>${esc(s.able || '—')}</b></div>
       ${s.self ? `<div class="kv"><span>自带归属</span><b>${esc(s.self)}</b></div>` : ''}
+      </div>
     </div>
     <div class="info-text"><h4>官方原文（a→b 为满级区间）</h4>${esc(s.info)}</div>
   `);
@@ -51,13 +54,16 @@ export function heroModal(name) {
   const es = effectiveSelf(h.name);
   const oe = owned ? S.roster.owned_heroes.find((x) => x.name === name) : null;
   modal(`${esc(h.name)} ${h.country} · ${h.unit_cost}御`, `
-    <div class="kv-grid">
+    <div class="modal-media">
+      ${h.icon ? `<img class="modal-portrait square" src="${esc(h.icon)}" alt="${esc(h.name)}">` : ''}
+      <div class="kv-grid">
       <div class="kv"><span>阵营 / 御值</span><b>${esc(h.country)} · ${h.unit_cost} 御</b></div>
       <div class="kv"><span>品质 / 定位</span><b>${h.quality}星 · ${esc(h.archetype)}</b></div>
       <div class="kv"><span>射程 / 移动</span><b>${h.atk_range} / ${h.move_range}</b></div>
       <div class="kv"><span>账号卡池</span><b>${owned ? '已拥有' : '未拥有'}</b></div>
       ${oe ? `<div class="kv"><span>获得日期</span><b>${esc(oe.acquired_at || '待补录')}</b></div>` +
         `<div class="kv"><span>来源</span><b>${esc(oe.source || '未知')}</b></div>` : ''}
+      </div>
     </div>
     <div class="apt-row" style="margin-bottom:14px">${apt}</div>
     <div class="info-text" style="margin-bottom:12px"><h4>${lp ? '当前专长（基础自带：天命之人）' : '自带战法'}：${esc(es.name)}</h4>${
