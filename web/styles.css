@@ -149,7 +149,7 @@ input[type="search"] { min-width: 230px; }
 .team-legend { margin: -4px 0 12px; font-size: 13px; color: var(--text-dim); line-height: 1.7; }
 .team-legend .lg-s { color: #b56515; }
 .team-legend .lg-a { color: #7a4aa8; }
-.share-stack { display: flex; flex-direction: column; gap: 18px; }
+.share-stack { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: start; }
 .share-panel {
   position: relative; overflow: hidden; color: #f3e3c4; border-radius: 8px;
   background:
@@ -473,6 +473,20 @@ input[type="search"] { min-width: 230px; }
 }
 .toast[hidden] { display: none; }
 
+@media (min-width: 1220px) {
+  .share-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .share-header { padding: 11px 14px; gap: 8px; }
+  .share-badge { padding: 4px 9px; font-size: 13px; }
+  .share-team-name { font-size: 18px; }
+  .share-team-name span { font-size: 13px; }
+  .share-score { font-size: 12px; padding: 4px 9px; }
+  .share-body { grid-template-columns: 1fr; }
+  .share-board { max-width: 360px; margin: 0 auto; width: 100%; }
+  .share-cards { gap: 10px; }
+  .share-portrait { height: 200px; }
+  .share-skill { font-size: 13px; padding: 6px 7px; }
+  .share-card { padding: 7px; }
+}
 @media (max-width: 1080px) {
   .share-body { grid-template-columns: 1fr; }
   .share-board { max-width: 360px; }
