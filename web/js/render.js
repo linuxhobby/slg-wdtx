@@ -25,7 +25,7 @@ export function renderPoolStats() {
   ];
   $('poolStats').innerHTML = stats.map(([v, k]) =>
     `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('');
-  $('poolBadge').textContent = `${m.owned_hero_count} 将 · ${m.owned_skill_count} 战法 · ${m.cap} 御`;
+  $('poolBadge').textContent = `当前卡池 ${m.owned_hero_count} 将 · ${m.owned_skill_count} 战法 · ${m.cap} 御`;
   const gc0 = m.skill_grade_counts || {};
   $('footerMeta').textContent =
     (m.server ? `服务器：${m.server}　｜　` : '') +
