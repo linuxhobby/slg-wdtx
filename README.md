@@ -1,42 +1,48 @@
-# 《三国志：王道天下》S1 · OpenAI Codex 自包含配将 Skill（v2.1）
+# 《三国志：王道天下》S1 · 通用 AI Agent 自包含配将工具包（v2.1）
 
-把本仓库整体安装到 OpenAI Codex / Codex CLI，即可让 Codex **在完全没有对话历史、不联网、不依赖外部文件**的情况下，按官方全量数据配将、评估队伍、反推战斗公式，并持续吃后续战报进化。
+把本仓库交给任意可读取本地文件并能执行命令的 AI Agent（Codex CLI、Claude Code、Cursor、WorkBuddy、Gemini CLI 等均可），即可让它在**完全没有对话历史、不联网、不依赖外部文件**的情况下，按官方全量数据配将、评估队伍、反推战斗公式，并持续吃后续战报进化。
 
-> **一句话验证**：安装后运行 `python smoke_test.py`，看到 `SMOKE TEST OK` 即代表数据与脚本完整可用；再把 `INSTALL_CODEX.md` 里的测试提示词发给 Codex，即可检验它能否独立配队。
+> **一句话验证**：进入目录运行 `python smoke_test.py`，看到 `SMOKE TEST OK` 即代表数据与脚本完整可用；再把 `INSTALL_AGENT.md` 里的测试提示词发给你的 AI Agent，即可检验它能否独立配队。
 
-## 一、安装方式（OpenAI Codex）
+## 一、安装方式（任意 AI Agent）
 
-**方式 A：从 GitHub 直接克隆到用户级 Skills 目录（推荐）**
+本仓库不依赖特定模型或平台，只要 AI Agent 能读取本地 Markdown 指令并执行 `python` 命令即可使用。
+
+**方式 A：克隆到任意目录（推荐，通用）**
 
 ```bash
-# macOS / Linux
-mkdir -p ~/.codex/skills
-git clone https://github.com/linuxhobby/slg-wdtx.git ~/.codex/skills/sgzwdtx-codex-skill
-cd ~/.codex/skills/sgzwdtx-codex-skill
+git clone https://github.com/linuxhobby/slg-wdtx.git
+cd slg-wdtx
 python smoke_test.py
 ```
+
+新开一个会话，对 AI Agent 说「读取本仓库的 `SKILL.md` 与 `AGENTS.md` 开始工作」即可。Claude Code、Cursor、WorkBuddy 等客户端可直接把本目录作为工作区或规则目录打开。
+
+**方式 B：放入支持 Skill 的客户端目录（示例：Codex CLI）**
+
+```bash
+mkdir -p ~/.codex/skills
+git clone https://github.com/linuxhobby/slg-wdtx.git ~/.codex/skills/sgzwdtx-skill
+cd ~/.codex/skills/sgzwdtx-skill
+python smoke_test.py
+```
+
+Windows PowerShell：
 
 ```powershell
-# Windows PowerShell
 New-Item -ItemType Directory -Force "$HOME\.codex\skills" | Out-Null
-git clone https://github.com/linuxhobby/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-codex-skill"
-cd "$HOME\.codex\skills\sgzwdtx-codex-skill"
+git clone https://github.com/linuxhobby/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-skill"
+cd "$HOME\.codex\skills\sgzwdtx-skill"
 python smoke_test.py
 ```
 
-最终路径应为 `~/.codex/skills/sgzwdtx-codex-skill/SKILL.md`（Windows：`C:\Users\<用户名>\.codex\skills\sgzwdtx-codex-skill\SKILL.md`）。
-
-**方式 B：项目级**
-
-把本仓库克隆到 `<项目>/.codex/skills/sgzwdtx-codex-skill/`。
+其他支持 Skills 的客户端按其规则把目录放到对应 skills 路径即可；不识别 `SKILL.md` 的客户端，直接让 Agent 读取 `SKILL.md` 与 `AGENTS.md` 同样有效。
 
 **方式 C：直接复制文件夹 / ZIP 解压**
 
-复制本目录或解压发布包到上述任一路径即可，不依赖 git。
+复制本目录或解压发布包到任意位置即可，不依赖 git。
 
-安装后新开 Codex 会话会自动识别；若未识别，在对话里说「读取 `SKILL.md` 与 `AGENTS.md` 开始工作」。
-
-## 二、为什么 Codex 不会「不知道武将/战法信息」
+## 二、为什么 AI Agent 不会「不知道武将/战法信息」
 
 本包把**全部游戏内静态数据**打进去，且是官方原始 JSON 全文（非摘要），另有 117 KB 全量可读文本目录：
 
@@ -53,7 +59,7 @@ python smoke_test.py
 | 全量可读目录 | 117 KB | `knowledge/data_catalog.md` | 109 将六维适性自带、227 战法全文、20 缘分、33 兵种、57 特技、27 状态、43 官方阵容 |
 | 快速 CSV | 7 张 | `data/derived/*.csv` | heroes / skills / arms / equip_skills / bonds / lords / official_teams |
 
-同时打包了**用户本人账号底座**（`data/account/`）：**23 将 / 54 战法 / 18 御上限 / 追击之书 1 本 + 阵法锋矢阵 1 本**（2027-01-01 转录自 Obsidian 笔记并追加用户明示新增黄月英、锋矢阵，等级未知）、OCR 校正表、用户偏好与纠错红线，以及 2026-12-29 历史批次的完整归档、现配置与战报诊断、v2 两队与单队主推候选等。因此 Codex 一开口就知道「这个账号有什么、该按哪套规则配、哪些批次不能混用」。
+同时打包了**用户本人账号底座**（`data/account/`）：**23 将 / 54 战法 / 18 御上限 / 追击之书 1 本 + 阵法锋矢阵 1 本**（2027-01-01 转录自 Obsidian 笔记并追加用户明示新增黄月英、锋矢阵，等级未知）、OCR 校正表、用户偏好与纠错红线，以及 2026-12-29 历史批次的完整归档、现配置与战报诊断、v2 两队与单队主推候选等。因此 AI Agent 一开口就知道「这个账号有什么、该按哪套规则配、哪些批次不能混用」。
 
 ## 三、其他内置能力
 
@@ -85,7 +91,7 @@ python tools/verify_output.py data/account/current_plans/answer_best_single_team
 
 预期：`SELFTEST OK`；两个 `check` 均 errors 0 / warnings 0；`verify_output.py` ERROR 0（WARN 为机制词与自定队名的白名单盲区，非错名）。
 
-## 五、使用约定（给 Codex）
+## 五、使用约定（给 AI Agent）
 
 1. 每次新会话先读 `SKILL.md` → `data/account/account_baseline.md` → `AGENTS.md`。
 2. 当前生效卡池为 **23 将 / 54 战法 / 18 御**（2027-01-01 Obsidian 笔记转录并追加黄月英、锋矢阵），不得与历史批次混用；用户发新卡池时以最新明示覆盖底座并提示差异。
@@ -93,7 +99,7 @@ python tools/verify_output.py data/account/current_plans/answer_best_single_team
 4. 不擅自执行继承、下阵、改游戏配置；不把「规则合规」说成「实战最强」；未指定对手时须列出同级替代与验伤需求。
 5. 用户发新战报时按 `templates/battle_intake.md` 建档，并以「净损失 = 敌方累计杀 − 我方累计疗」先校验转录，再追加 `ledger/claims.json`。
 
-完整的安装验收与测试提示词见 `INSTALL_CODEX.md`。
+完整的安装验收与测试提示词见 `INSTALL_AGENT.md`。
 
 ## 六、网页版与 GitHub Pages 部署
 

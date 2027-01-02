@@ -1,26 +1,36 @@
-# OpenAI Codex 安装与验收指南
+# 通用 AI Agent 安装与验收指南
 
-本文件用于把本 Skill 安装到 OpenAI Codex / Codex CLI，并**当场验证 Codex 是否真的读到了官方全量数据、能独立配队、能跑通确定性校验**。
+本文件用于把本工具包交给任意可读取本地文件、可执行 `python` 命令的 AI Agent（Codex CLI、Claude Code、Cursor、WorkBuddy、Gemini CLI 等），并**当场验证 Agent 是否真的读到了官方全量数据、能独立配队、能跑通确定性校验**。
 
 ## 1. 安装
 
-User 级（所有项目可用，推荐）：
+通用方式（所有 Agent 可用，推荐）：
 
 ```bash
-git clone https://github.com/yips8011/slg-wdtx.git ~/.codex/skills/sgzwdtx-codex-skill
-cd ~/.codex/skills/sgzwdtx-codex-skill
+git clone https://github.com/linuxhobby/slg-wdtx.git
+cd slg-wdtx
+python smoke_test.py
+```
+
+新开会话后让 Agent 读取本目录的 `SKILL.md` 与 `AGENTS.md` 即可开始工作；也可以直接把本目录作为工作区打开。
+
+可选：放入支持 Skill 的客户端目录（以 Codex CLI 为例）：
+
+```bash
+mkdir -p ~/.codex/skills
+git clone https://github.com/linuxhobby/slg-wdtx.git ~/.codex/skills/sgzwdtx-skill
+cd ~/.codex/skills/sgzwdtx-skill
 python smoke_test.py
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/yips8011/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-codex-skill"
-cd "$HOME\.codex\skills\sgzwdtx-codex-skill"
+New-Item -ItemType Directory -Force "$HOME\.codex\skills" | Out-Null
+git clone https://github.com/linuxhobby/slg-wdtx.git "$HOME\.codex\skills\sgzwdtx-skill"
+cd "$HOME\.codex\skills\sgzwdtx-skill"
 python smoke_test.py
 ```
-
-项目级：把仓库放在 `<项目>/.codex/skills/sgzwdtx-codex-skill/`。
 
 **依赖**：`query.py`、`verify_output.py`、`calc.py`、`smoke_test.py` 仅依赖 **Python 3.9+ 标准库**，无需 `pip install`。仅 PC 战报自动采集工具（`tools/pc_control.py` 等）额外需要 Pillow / numpy / RapidOCR，不安装也不影响配队。
 
@@ -39,9 +49,9 @@ python smoke_test.py
 
 全部通过输出 `SMOKE TEST OK`，退出码 0。若失败，先看具体 FAIL 行：sha256 不符说明传输损坏，脚本报错说明 Python 环境或路径问题。
 
-## 3. 让 Codex 证明「它真的会配队」
+## 3. 让 AI Agent 证明「它真的会配队」
 
-新开一个**干净会话**（不粘贴本对话历史），依次发下面三条提示词。
+新开一个**干净会话**（不粘贴本对话历史），依次发下面三条提示词（把「你」替换为实际 Agent 称呼也可，关键是要求它读本目录规则）。
 
 ### 测试 A：数据可达性（确认没凭记忆）
 
@@ -86,10 +96,10 @@ python smoke_test.py
 
 | 现象 | 原因 | 处理 |
 |---|---|---|
-| Codex 认不出 Skill | 目录名不是 `sgzwdtx-codex-skill`，或 `SKILL.md` 不在该目录根 | 确认路径 `~/.codex/skills/sgzwdtx-codex-skill/SKILL.md` |
+| Agent 没按本包规则工作 | 新会话未读取规则文件，或客户端未识别 `SKILL.md` | 明确让它读取本目录的 `SKILL.md` 与 `AGENTS.md`；支持 Skills 的客户端确认目录放在对应 skills 路径 |
 | `smoke_test.py` 报 sha256 不符 | 文件传输/解压损坏 | 重新 clone 或重新解压 |
-| `query.py` 报找不到 `data/raw` | 在错误的工作目录执行 | 先 `cd` 到 Skill 根目录再运行 |
-| Codex 说出 17 将 / 47 战法或 15 将 / 44 战法 | 读到了历史批次文档或旧缓存 | 让它以 `data/account/current_roster.json` 与 `account_baseline.md` §2 为准 |
+| `query.py` 报找不到 `data/raw` | 在错误的工作目录执行 | 先 `cd` 到本包根目录再运行 |
+| Agent 说出 17 将 / 47 战法或 15 将 / 44 战法 | 读到了历史批次文档或旧缓存 | 让它以 `data/account/current_roster.json` 与 `account_baseline.md` §2 为准 |
 | PC 采集脚本报缺 Pillow / RapidOCR | 可选依赖未安装 | 配队不需要；如需采集再 `pip install pillow numpy rapidocr-onnxruntime` |
 
 ## 5. 隐私提示

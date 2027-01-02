@@ -1,15 +1,16 @@
 {
-  "name": "sgzwdtx-codex-skill",
+  "name": "sgzwdtx-skill",
   "version": "v2.1-gh",
   "date": "2027-01-01",
   "self_contained": true,
   "entry": "SKILL.md",
   "install_paths": [
-    "~/.codex/skills/sgzwdtx-codex-skill/",
-    "<project>/.codex/skills/sgzwdtx-codex-skill/"
+    "~/.codex/skills/sgzwdtx-skill/",
+    "<project>/.codex/skills/sgzwdtx-skill/",
+    "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
   "file_count": 79,
-  "total_bytes": 1363949,
+  "total_bytes": 1365726,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -48,28 +49,28 @@
     },
     {
       "path": "AGENTS.md",
-      "size": 14501,
-      "sha256": "cbacc12e7485e2592c0fe84bf87fc903138e4aca77660aa76e7ec0d1e698283f"
+      "size": 14601,
+      "sha256": "7d122554d601837e3e652d2ea0b85267223377fb9e2bb6ea99a497b5bb0921f5"
     },
     {
       "path": "CHANGELOG.md",
-      "size": 23740,
-      "sha256": "fb992591f0cfaeb8f310d58f5313b1c8bac6bbaee16bb8407ea255b3963d0003"
+      "size": 24350,
+      "sha256": "89001602809d4de2688b0f30eb2d4143b7807adec12d2f2e289326f16205af4e"
     },
     {
-      "path": "INSTALL_CODEX.md",
-      "size": 5572,
-      "sha256": "21efba417c28668178df68e39f02e795b16c1acf955ab8f523403199f920f451"
+      "path": "INSTALL_AGENT.md",
+      "size": 6164,
+      "sha256": "6657446009fde715975ec4793d06dc042ff0575c76c34d33ce60c6bb40ad9158"
     },
     {
       "path": "README.md",
-      "size": 9699,
-      "sha256": "1f2428e014281da3b759137c1d779824dbbbcd405de243bda391a6a64ec1039f"
+      "size": 10092,
+      "sha256": "5a4020ad7fc8ba58919d91755f414be737abc1434651f2e120fc11ab2699c1ba"
     },
     {
       "path": "SKILL.md",
-      "size": 20545,
-      "sha256": "cb2531a85ce4292f6543c5b4bd7e989fbf884502a190831a2f1f94bc1be09eb4"
+      "size": 20608,
+      "sha256": "f4cfb2ac01aecea3eacacdaf354d216b9c78f37ddbb23b39b1fb0d4f718969cd"
     },
     {
       "path": "assets/output_template.md",
@@ -243,13 +244,13 @@
     },
     {
       "path": "knowledge/battle_kernel_v0.4.md",
-      "size": 15658,
-      "sha256": "b198e31c748e86ebbbad51de67f393ba0cfdfc9701ef89fb06737ece5b1a8e4d"
+      "size": 15661,
+      "sha256": "ac64f7ded130341cc7009b3207ca06f3e2525f25dc66b4326148e14b632559ea"
     },
     {
       "path": "knowledge/battle_kernel_v0.5.md",
-      "size": 31566,
-      "sha256": "4f1373a4364939eaef663bbebfaa37080d9b0bdf096f895c47e413782eda5dad"
+      "size": 31569,
+      "sha256": "ec61517c7d4379b2c17c04c1c82459ccc783b84ae088962f6cd096c88c9d4f0e"
     },
     {
       "path": "knowledge/data_catalog.md",
@@ -313,8 +314,8 @@
     },
     {
       "path": "smoke_test.py",
-      "size": 3726,
-      "sha256": "6292bfc89356eccbddaf1ee71b900e98a83f404b784486b52db1a41a3012d335"
+      "size": 3739,
+      "sha256": "6509273ef31689ef9d860384ae971ae87a12ed66b5829e7ecc5cd92e76cd60eb"
     },
     {
       "path": "templates/battle_intake.md",
@@ -441,6 +442,6 @@
   "best_single_team": "data/account/current_plans/answer_best_single_team.md",
   "battle_review_05": "samples/sample_05_seven_battles_review.md",
   "battle_report_06": "samples/sample_06_diaochan_zuoci_menghuo_vs_zhugong_mayunlu_zhaoyun.md",
-  "codex_install_guide": "INSTALL_CODEX.md",
-  "smoke_test": "smoke_test.py"
+  "smoke_test": "smoke_test.py",
+  "agent_install_guide": "INSTALL_AGENT.md"
 }

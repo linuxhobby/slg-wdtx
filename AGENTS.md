@@ -1,10 +1,10 @@
-# AGENTS.md —— 给 Codex 的工作指令（先读我）
+# AGENTS.md —— 给 AI Agent 的工作指令（先读我）
 
-本目录是一个**自包含**的《三国志：王道天下》S1 配将 + 战报反推学习 Skill。你（Codex）接手后按本文件与 `SKILL.md` 工作，不要依赖对话历史。
+本目录是一个**自包含**的《三国志：王道天下》S1 配将 + 战报反推学习 Skill，任何可读取本地文件并执行命令的 AI Agent 均可使用。你接手后按本文件与 `SKILL.md` 工作，不要依赖对话历史。
 
 ## 0. 开工必读顺序（每次新会话都走一遍，约 2 分钟）
 
-1. `SKILL.md` —— Codex 入口（frontmatter、官方全量数据索引、铁律、账号底座摘要）
+1. `SKILL.md` —— AI Agent 入口（frontmatter、官方全量数据索引、铁律、账号底座摘要）
 2. `data/account/account_baseline.md` + `data/account/current_roster.json` —— **用户本人账号卡池与偏好（配队前必读）**
 3. `AGENTS.md`（本文件）—— 详细工作指令与演化 SOP
 4. `knowledge/battle_kernel_v0.5.md` —— 已反推的战斗公式与机制（四档可信度）
@@ -15,7 +15,7 @@
 ## 1. 目录地图
 
 ```
-SKILL.md                         ★ Codex Skill 入口（frontmatter + 全量数据索引 + 账号底座摘要）
+SKILL.md                         ★ AI Agent Skill 入口（frontmatter + 全量数据索引 + 账号底座摘要）
 AGENTS.md                        本文件（工作指令）
 README.md                        给人看的说明与安装方式
 CHANGELOG.md                     版本与学习记录（只追加）
@@ -29,7 +29,7 @@ knowledge/battle_engine_spec.md  战斗引擎规格书（REA 逆向、时序、�
 knowledge/quantitative_model.md  100 分五维量化配将模型
 knowledge/meta_rank.md           终测大数据梯度榜（外部参考，非硬目标）
 knowledge/battle_kernel_v0.5.md  ★ 本包核心：从实战反推的属性/伤害/状态/胜负内核（当前版本，v0.4 保留为历史）
-INSTALL_CODEX.md                 ★ OpenAI Codex / Codex CLI 安装、自检与配队验收指南
+INSTALL_AGENT.md                 ★ 通用 AI Agent（Codex CLI / Claude Code / Cursor 等）安装、自检与配队验收指南
 smoke_test.py                    一键完整性自检（manifest sha256 + calc + query + verify_output）
 samples/sample_01_*.md           ★ 样本 #1 全量数值锚点（赵云/马超/甄氏，学习样本，不是配将交付）
 samples/sample_02_partial_*.md   样本 #2（许褚队预备页，partial）
@@ -39,7 +39,7 @@ samples/sample_05_*.md           样本 #5 七场战报（旧版 v1 队 A 2 胜 
 samples/sample_06_*.md           样本 #6 他人貂蝉主/左慈/孟获队对照 + 主公全专长/拜师关羽刘备数据
 ledger/claims.json               ★ 55 条断言台账（演化时只追加、改状态，不删）
 templates/team_output.md         配将方案固定输出格式
-templates/battle_intake.md       新战报的录入模板（Codex 收到新截图/描述时照此建档）
+templates/battle_intake.md       新战报的录入模板（Agent 收到新截图/描述时照此建档）
 tools/query.py                   确定性查询 + 配队合规校验（check）
 tools/verify_output.py           配将输出前的逐词校验器（ERROR 必须为 0）
 tools/calc.py                    内核 v0.5 参考计算器 + selftest（含受终增/受终减参数）

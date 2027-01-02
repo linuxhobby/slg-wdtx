@@ -129,3 +129,7 @@
 - 武将头像徽记由名字首字改为阵营（魏/蜀/吴/群；主公主公未拜师显示「主」，拜师后取师父阵营），并按阵营着色（魏蓝/蜀绿/吴红/群金褐/主朱红）。
 - 适性标签配色借鉴游戏内：优=橙、良=紫、凡=蓝、无=灰；S/A 战法配色借鉴游戏内：S=橙、A=紫（名称与徽标同步）。
 - 战法卡字体放大（名称 20px、元数据 15.5px）；武将卡「自带战法/当前专长」去掉文字标签并改为与「御」同款的鎏金标签，置于御值之后；副标题去掉重复阵营并加大到 16px。
+
+## 2027-01-01 · 文档去 Codex 绑定，改为通用 AI Agent
+- README 标题改为「通用 AI Agent 自包含配将工具包」，安装方式改为任意支持本地文件与命令执行的 AI Agent（Codex CLI / Claude Code / Cursor / WorkBuddy 等）；修正克隆地址为 `linuxhobby/slg-wdtx`。
+- `INSTALL_CODEX.md` 更名为 `INSTALL_AGENT.md`（通用安装与验收指南，Codex CLI 仅作示例路径）；`SKILL.md` frontmatter name 改为 `sgzwdtx-skill`；`AGENTS.md`、内核标题与 `smoke_test.py` 文案同步去掉 Codex 绑定；`manifest.json` 同步登记文件与安装路径。

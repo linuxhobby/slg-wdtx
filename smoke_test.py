@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-command installation smoke test for sgzwdtx-codex-skill.
+"""One-command installation smoke test for sgzwdtx-skill (AI Agent skill package).
 
 Only uses Python 3.9+ standard library. Run from any working directory:
     python smoke_test.py
@@ -47,7 +47,7 @@ def check_manifest():
         if sha256(p) != e["sha256"]:
             bad.append(f"sha256 {e['path']}")
     required = [
-        "SKILL.md", "AGENTS.md", "README.md", "INSTALL_CODEX.md",
+        "SKILL.md", "AGENTS.md", "README.md", "INSTALL_AGENT.md",
         "knowledge/data_catalog.md", "knowledge/battle_kernel_v0.5.md",
         "data/account/account_baseline.md", "data/account/current_roster.json",
         "tools/query.py", "tools/verify_output.py", "tools/calc.py",
@@ -93,7 +93,7 @@ def check_verify(doc):
 
 
 def main():
-    print("== sgzwdtx-codex-skill smoke test ==")
+    print("== sgzwdtx-skill smoke test ==")
     step("manifest sha256 + required files", check_manifest)
     step("calc.py selftest", check_calc)
     step("query.py check (v2 two-team)", lambda: check_query("data/account/current_plans/plan_15h_44s_3t.json"))

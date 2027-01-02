@@ -1,11 +1,11 @@
 ---
-name: sgzwdtx-codex-skill
+name: sgzwdtx-skill
 description: 《三国志：王道天下》S1 自包含配将与战报反推进化 Skill。内置官方全量数据（武将110/战法227/兵种33/装备特技57/缘分20/主公专长10/官方阵容43/赛季）、战斗内核 v0.5、断言台账、量化评分模型、终测梯度榜、确定性查询与逐词校验脚本、PC 战报自动采集工具，以及用户本人账号卡池底座与当前生效两队/单队主推候选。用于按固定详版模板配将、评估队伍强弱、反推战斗公式与持续吃后续战报进化。触发词：配将、配队、战法、武将、兵种、站位、加点、缘分、六边形战士、战报、反推、公式、打不过、战损、王道天下、三国志。
 ---
 
 # 《三国志：王道天下》S1 配将与战报反推 Skill（自包含）
 
-**本包完全自包含，不依赖对话历史、不依赖外部文件、不依赖联网。** Codex 接手后按本文件与 `AGENTS.md` 工作。所有武将、战法、兵种、装备特技、缘分、官方阵容的**详细数据与全文**均在 `data/raw/*.json` 与 `knowledge/data_catalog.md`，查询一律走 `tools/query.py`，禁止凭记忆作答。
+**本包完全自包含，不依赖对话历史、不依赖外部文件、不依赖联网。** 任意 AI Agent（Codex CLI、Claude Code、Cursor、WorkBuddy 等）接手后按本文件与 `AGENTS.md` 工作。所有武将、战法、兵种、装备特技、缘分、官方阵容的**详细数据与全文**均在 `data/raw/*.json` 与 `knowledge/data_catalog.md`，查询一律走 `tools/query.py`，禁止凭记忆作答。
 
 ## 0. 开工必读顺序（每个新会话走一遍，约 2 分钟）
 
@@ -21,7 +21,7 @@ description: 《三国志：王道天下》S1 自包含配将与战报反推进�
 ## 1. 目录地图
 
 ```
-SKILL.md                        ★ Codex 入口（本文件）
+SKILL.md                        ★ AI Agent 入口（本文件）
 AGENTS.md                       ★ 详细工作指令与战报演化 SOP
 README.md                       安装说明与文件清单
 CHANGELOG.md                    版本与学习记录（只追加）
@@ -54,7 +54,7 @@ tools/
   pc_control.py / pc_capture.py / collect_rounds.py / stitch_rounds.py / ocr_to_md.py   PC 战报自动采集与 OCR
 ```
 
-### `data/raw/*.json` 全量数据一览（Codex 配队所需全部游戏内信息）
+### `data/raw/*.json` 全量数据一览（AI Agent 配队所需全部游戏内信息）
 
 | 文件 | 条目 | 内容 |
 |---|---|---|
