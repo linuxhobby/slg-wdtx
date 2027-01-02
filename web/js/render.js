@@ -26,6 +26,11 @@ export function renderPoolStats() {
   $('poolStats').innerHTML = stats.map(([v, k]) =>
     `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('');
   $('poolBadge').textContent = `${m.owned_hero_count} 将 · ${m.owned_skill_count} 战法 · ${m.cap} 御`;
+  const gc0 = m.skill_grade_counts || {};
+  $('footerMeta').textContent =
+    (m.server ? `服务器：${m.server}　｜　` : '') +
+    `卡池：${m.owned_hero_count} 将 / ${m.owned_skill_count} 战法（S ${gc0.S ?? 0} · A ${gc0.A ?? 0}）　｜　` +
+    `收集时间：${m.collected_at || m.batch_date}`;
   const collected = m.collected_at || m.batch_date;
   const adds = (m.additions || []).map((a) => {
     const items = (a.items || []).map(esc).join('、');
