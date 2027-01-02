@@ -138,7 +138,13 @@ export function renderBuilder() {
     const armType = arm ? arm.type[0] : '';
     const arms = S.game.arms.filter((a) => !apt || RANK_CLASS[apt[a.type[0]]] !== 'r0');
     const usedElsewhere = new Set();
-    S.slots.forEach((sl, j) => { if (j !== i) sl.skills.forEach((x) => { if (x) usedElsewhere.add(x); }); });
+    const usedHeroesElsewhere = new Set();
+    S.slots.forEach((sl, j) => {
+      if (j !== i) {
+        if (sl.hero) usedHeroesElsewhere.add(sl.hero);
+        sl.skills.forEach((x) => { if (x) usedElsewhere.add(x); });
+      }
+    });
     const skillOpts = (val) => `<option value="">— 未选择 —</option>` + skillNames.map((sn) => {
       const sk = S.SK.get(sn);
       const taken = usedElsewhere.has(sn) && sn !== val;
@@ -169,7 +175,8 @@ export function renderBuilder() {
           <label><span>武将</span><select class="bld-select" data-hero="${i}"><option value="">— 未选择 —</option>${heroNames.map((n) => {
             const x = S.H.get(n);
             const own = ownedHSet.has(n) ? '（已拥有）' : '';
-            return `<option value="${esc(n)}"${n === slot.hero ? ' selected' : ''}>${esc(n)} · ${x.unit_cost}御 · ${esc(x.country)}${own}</option>`;
+            const takenHero = usedHeroesElsewhere.has(n) && n !== slot.hero;
+            return `<option value="${esc(n)}"${n === slot.hero ? ' selected' : ''}${takenHero ? ' disabled' : ''}>${esc(n)} · ${x.unit_cost}御 · ${esc(x.country)}${own}${takenHero ? '（他位已选）' : ''}</option>`;
           }).join('')}</select></label>
           <div class="bld-row2">
             <label><span>身份</span><select class="bld-select" data-role="${i}"><option value="主"${slot.role === '主' ? ' selected' : ''}>主将</option><option value="副"${slot.role === '副' ? ' selected' : ''}>副将</option></select></label>

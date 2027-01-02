@@ -13,6 +13,7 @@ export function checkPlan() {
   info.push(`御值 ${total}/${cap}`);
 
   const used = new Map();
+  const usedHero = new Map();
   const armKinds = members.map((m) => m.arm && S.AR.get(m.arm) ? S.AR.get(m.arm).type[0] : null);
   const allBooks = [];
 
@@ -22,6 +23,8 @@ export function checkPlan() {
     const a = m.arm ? S.AR.get(m.arm) : null;
     if (!h) { errors.push(`${label} 尚未选择武将`); return; }
     if (!isOwnedHero(h.name)) errors.push(`${label} 武将不在卡池：${h.name}`);
+    if (usedHero.has(h.name)) errors.push(`武将重复：${h.name}（${usedHero.get(h.name)} 与 ${label}）`);
+    else usedHero.set(h.name, label);
     if (a) {
       const apt = heroApt(h.name);
       const need = a.quality === 3 ? '优' : '良';

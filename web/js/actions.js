@@ -6,6 +6,11 @@ import { toast } from './modals.js';
 import { renderBuilder, switchTab } from './render.js';
 
 export function addHeroToSlot(name) {
+  if (S.slots.some((m) => m.hero === name)) {
+    switchTab('builder');
+    toast(`${name} 已在队伍中，武将不可重复使用`);
+    return;
+  }
   let idx = S.slots.findIndex((m) => !m.hero);
   if (idx < 0) idx = 0;
   S.slots[idx].hero = name;
