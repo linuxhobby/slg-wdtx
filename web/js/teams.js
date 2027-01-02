@@ -33,7 +33,7 @@ function renderMember(m) {
     <div class="share-portrait">
       <span class="share-cost"><small>御</small>${esc(m.cost)}</span>
       <span class="share-arm-type">${esc(m.armType)}</span>
-      <img src="${esc(m.icon)}" alt="${esc(m.hero)}" loading="lazy">
+      <img src="${esc(m.art || m.icon)}" alt="${esc(m.hero)}" loading="lazy">
       <div class="share-namebar">
         <span class="share-camp ${camp}">${esc(m.country)}</span>
         <b>${esc(m.hero)}</b>
