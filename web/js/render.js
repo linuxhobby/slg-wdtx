@@ -119,48 +119,113 @@ export function renderSkills() {
 export function renderBuilder() {
   const ownedH = ownedHeroNames();
   const allSkills = ownedSkillNames();
-  $('slots').innerHTML = S.slots.map((slot, i) => {
+  const check = checkPlan();
+  const panel = $('builderPanel');
+  const picked = S.slots.filter((m) => m.hero).map((m) => m.hero);
+  const done = picked.length === 3;
+  const slotCn = ['一', '二', '三'];
+
+  const cardsHtml = S.slots.map((slot, i) => {
     const h = slot.hero ? S.H.get(slot.hero) : null;
     const apt = h ? heroApt(h.name) : null;
+    const es = h ? effectiveSelf(h.name) : null;
+    const arm = slot.arm ? S.AR.get(slot.arm) : null;
+    const armType = arm ? arm.type[0] : '';
     const arms = S.game.arms.filter((a) => !apt || RANK_CLASS[apt[a.type[0]]] !== 'r0');
     const usedElsewhere = new Set();
-    S.slots.forEach((sl, j) => { if (j !== i) sl.skills.forEach((x) => x && usedElsewhere.add(x)); });
+    S.slots.forEach((sl, j) => { if (j !== i) sl.skills.forEach((x) => { if (x) usedElsewhere.add(x); }); });
     const skillOpts = (val) => `<option value="">— 未选择 —</option>` + allSkills.map((sn) => {
       const sk = S.SK.get(sn);
       const taken = usedElsewhere.has(sn) && sn !== val;
       return `<option value="${esc(sn)}"${sn === val ? ' selected' : ''}${taken ? ' disabled' : ''}>${esc(sn)} ${esc(sk ? fmtMeta(sk) : '')}${taken ? '（他位已选）' : ''}</option>`;
     }).join('');
+    const camp = h ? campOf(h) : '';
+    const av = h ? (h.avatar || h.icon || '') : '';
+    const skTags = [];
+    if (es) {
+      skTags.push(`<span class="share-skill ${esc((es.quality || 'a').toLowerCase())}" title="${esc((lordSelf(h.name) ? '当前专长' : '自带战法') + ' · ' + fmtMeta(es))}"><b>${esc(es.quality || '—')}</b> ${esc(es.name)}</span>`);
+    }
+    slot.skills.forEach((sn) => {
+      const sk = sn ? S.SK.get(sn) : null;
+      if (sk) skTags.push(`<span class="share-skill ${esc((sk.quality || 'a').toLowerCase())}" title="${esc('可学战法 · ' + fmtMeta(sk))}"><b>${esc(sk.quality || '—')}</b> ${esc(sk.name)}</span>`);
+    });
+    if (!skTags.length) skTags.push('<span class="bld-skill-empty">尚未选择战法</span>');
     return `
-      <div class="slot">
-        <div class="slot-head">
-          <h3>${i === 0 ? '一' : i === 1 ? '二' : '三'}号位</h3>
-          <label>身份 <select data-role="${i}">
-            <option value="主"${slot.role === '主' ? ' selected' : ''}>主将</option>
-            <option value="副"${slot.role === '副' ? ' selected' : ''}>副将</option>
-          </select></label>
+      <div class="share-card bld-card">
+        <div class="share-portrait">
+          <span class="bld-slot-label">${esc(slotCn[i])}号位 · ${slot.role === '主' ? '主将' : '副将'}</span>
+          ${h ? `<span class="share-cost"><small>御</small>${h.unit_cost}</span>` : ''}
+          ${armType ? `<span class="share-arm-type">${esc(armType)}</span>` : ''}
+          ${h ? `<img src="${esc(av)}" alt="${esc(h.name)}" loading="lazy">` : '<span class="bld-portrait-empty">未选武将</span>'}
+          ${h ? `<div class="share-namebar"><span class="share-camp ${CAMP_CLASS[camp] || 'camp-qun'}">${esc(camp)}</span><b>${esc(h.name)}</b><span class="share-level">${esc(h.unit_cost)} 御</span></div>` : ''}
         </div>
-        <div class="field"><label>武将（${esc(h ? h.country + ' · ' + h.unit_cost + '御' : '从当前卡池选择')}）</label>
-          <select data-hero="${i}"><option value="">— 未选择 —</option>${ownedH.map((n) => {
+        <div class="bld-fields">
+          <label><span>武将</span><select class="bld-select" data-hero="${i}"><option value="">— 未选择 —</option>${ownedH.map((n) => {
             const x = S.H.get(n);
             return `<option value="${esc(n)}"${n === slot.hero ? ' selected' : ''}>${esc(n)} · ${x.unit_cost}御 · ${esc(x.country)}</option>`;
-          }).join('')}</select>
-        </div>
-        <div class="field"><label>站位（社区经验口径）</label>
-          <select data-pos="${i}">${POSITIONS.map((p) =>
-            `<option value="${p}"${p === slot.pos ? ' selected' : ''}>${p}</option>`).join('')}</select>
-        </div>
-        <div class="field"><label>兵种卡${h ? '（仅列适性准入：良/优）' : ''}</label>
-          <select data-arm="${i}"><option value="">— 未选择 —</option>${arms.map((a) => {
+          }).join('')}</select></label>
+          <div class="bld-row2">
+            <label><span>身份</span><select class="bld-select" data-role="${i}"><option value="主"${slot.role === '主' ? ' selected' : ''}>主将</option><option value="副"${slot.role === '副' ? ' selected' : ''}>副将</option></select></label>
+            <label><span>站位</span><select class="bld-select" data-pos="${i}">${POSITIONS.map((p) => `<option value="${p}"${p === slot.pos ? ' selected' : ''}>${p}</option>`).join('')}</select></label>
+          </div>
+          <label><span>兵种卡</span><select class="bld-select" data-arm="${i}"><option value="">— 未选择 —</option>${arms.map((a) => {
             const rank = apt ? apt[a.type[0]] : '';
             return `<option value="${esc(a.name)}"${a.name === slot.arm ? ' selected' : ''}>${esc(a.name)}（${esc(a.type)}${a.quality}阶${rank ? ' · ' + rank : ''}）</option>`;
-          }).join('')}</select>
+          }).join('')}</select></label>
         </div>
-        <div class="field"><label>可学战法 ①</label><select data-skill="${i}-0">${skillOpts(slot.skills[0])}</select></div>
-        <div class="field"><label>可学战法 ②</label><select data-skill="${i}-1">${skillOpts(slot.skills[1])}</select></div>
-        <div class="self-box">${h && lordSelf(h.name) ? '当前专长（可切换）' : '自带（不可替换）'}：<b>${esc(h ? effectiveSelf(h.name).name : '—')}</b></div>
+        <div class="share-arm-row bld-armrow">
+          <span class="share-arm-name ${arm ? 'arm-' + arm.quality : 'bld-arm-none'}">${esc(arm ? arm.name : '兵种卡未选')}</span>
+          <span class="share-arm-stat">${arm ? `射${esc(arm.attribute[2])} 移${esc(arm.attribute[4])}` : ''}</span>
+        </div>
+        <div class="share-skills">${skTags.join('')}</div>
+        <div class="bld-fields bld-skill-fields">
+          <label><span>可学①</span><select class="bld-select" data-skill="${i}-0">${skillOpts(slot.skills[0])}</select></label>
+          <label><span>可学②</span><select class="bld-select" data-skill="${i}-1">${skillOpts(slot.skills[1])}</select></label>
+        </div>
       </div>`;
   }).join('');
-  renderCheck();
+
+  const boardOrder = ['行3后', '行3前', '行2后', '行2前', '行1后', '行1前'];
+  const hex = boardOrder.map((p) => {
+    const idx = S.slots.findIndex((s) => s.pos === p && s.hero);
+    if (idx >= 0) {
+      const sl = S.slots[idx];
+      return `<div class="hex occupied"><div class="hex-in"><b>${esc(sl.hero)}</b><small>${sl.role === '主' ? '主' : '副'} · ${esc(p)}</small></div></div>`;
+    }
+    return `<div class="hex empty"><div class="hex-in">${esc(p)}</div></div>`;
+  }).join('');
+
+  const bondInfo = check.info.filter((x) => x.startsWith('缘分成立') || x.includes('齐心'));
+  const notes = [];
+  notes.push(`<p><b>队员</b>：${picked.length ? esc(picked.join('、')) : '尚未选择'}（${check.total} / ${check.cap} 御）</p>`);
+  notes.push(bondInfo.length
+    ? bondInfo.slice(0, 3).map((x) => `<p><b>加成</b>：${esc(x)}</p>`).join('')
+    : '<p><b>缘分 / 齐心</b>：选齐三人后自动提示成立的缘分与同阵营齐心。</p>');
+  const stateText = !done ? `已选 ${picked.length}/3 人`
+    : (check.errors.length ? `${check.errors.length} 项待修正` : '校验通过');
+  const hasError = done && check.errors.length > 0;
+  panel.innerHTML = `
+    <div class="share-panel bld-share${hasError ? ' bld-has-error' : ''}">
+      <div class="share-header">
+        <div class="share-header-left">
+          <span class="share-badge">配将台</span>
+          <div>
+            <h4 class="share-team-name">我的配队 <span>${done ? '三人齐备' : `已选 ${picked.length}/3 人`}</span></h4>
+            <p class="share-team-kicker">在卡片内选择武将与战法，头像、兵种、战法标签与站位板实时更新（与「推荐配队」同一版式）。</p>
+          </div>
+        </div>
+        <span class="share-score">${check.total} / ${check.cap} 御 · ${esc(stateText)}</span>
+      </div>
+      <div class="share-body">
+        <div class="share-cards">${cardsHtml}</div>
+        <aside class="share-board">
+          <div class="board-head"><span>站位</span><small>6 格部署 · 上3下1</small></div>
+          <div class="hex-grid">${hex}</div>
+          <div class="board-notes">${notes.join('')}<p><b>校验</b>：${hasError ? '✕ ' + check.errors.length + ' 项错误' : done ? '✓ errors 0' : '选齐三人后自动校验'}${check.warnings.length ? ` · ${check.warnings.length} 项提醒` : ''}</p></div>
+        </aside>
+      </div>
+    </div>`;
+  renderCheck(check);
 }
 
 export function renderCheck(result = checkPlan()) {

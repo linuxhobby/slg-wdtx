@@ -66,7 +66,7 @@ function bind() {
     if (card) skillModal(card.dataset.skill);
   }));
 
-  $('slots').addEventListener('change', (e) => {
+  $('builderPanel').addEventListener('change', (e) => {
     const t = e.target;
     if (t.dataset.role !== undefined) S.slots[+t.dataset.role].role = t.value;
     else if (t.dataset.hero !== undefined) {

@@ -10,7 +10,7 @@
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
   "file_count": 585,
-  "total_bytes": 13832519,
+  "total_bytes": 13838937,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -394,13 +394,13 @@
     },
     {
       "path": "web/app.html",
-      "size": 6681,
-      "sha256": "ca83614ceb4c30e1a85bad6c911c6fa950cd20ebf310d5cc2b43d38784524559"
+      "size": 6696,
+      "sha256": "6e2c1b4961c2948e44e68b14c7354370742fd80c596db0793812ecba5e91bacd"
     },
     {
       "path": "web/app.js",
-      "size": 5033,
-      "sha256": "b2201fa61604dc3026f4ccb720ad573757ef0738e78a416627e86519e5aed9c3"
+      "size": 5040,
+      "sha256": "9abfda582c19bbf84ebf24fc7f4171746397ec077253d768e89476b8bf52ca16"
     },
     {
       "path": "web/data/game.json",
@@ -2939,8 +2939,8 @@
     },
     {
       "path": "web/js/render.js",
-      "size": 21507,
-      "sha256": "65a89d479611f912107cf38559100ed4acab491aff39b87e8cd8789de91860a4"
+      "size": 25815,
+      "sha256": "11c132c7b04bafb5ee50ec10a623d96bb46c41b1c4ea56aa81293a3dd2de098f"
     },
     {
       "path": "web/js/state.js",
@@ -2954,8 +2954,8 @@
     },
     {
       "path": "web/styles.css",
-      "size": 35057,
-      "sha256": "07c5dc3232665424f6c5880cbfaf2acd7d5c5053fc64ea75b742225035732029"
+      "size": 37145,
+      "sha256": "058c53475f7237e84a268942ed4cf732b1f81fbb2bb64a23a674237989f954b2"
     },
     {
       "path": "web/teams.html",
