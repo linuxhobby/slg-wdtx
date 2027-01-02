@@ -32,6 +32,7 @@ export function renderPoolStats() {
     return a.date === collected ? items : `${esc(a.date)} 追加 ${items}`;
   }).join('；');
   $('poolNotice').innerHTML =
+    (m.server ? `<b>服务器</b>：${esc(m.server)}　｜　` : '') +
     `<b>收集时间</b>：${esc(collected)}` + (adds ? `　｜　<b>追加</b>：${adds}` : '');
   const tl = m.timeline || [];
   $('poolTimeline').innerHTML = tl.length
