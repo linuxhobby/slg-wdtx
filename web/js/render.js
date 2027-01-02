@@ -26,14 +26,13 @@ export function renderPoolStats() {
   $('poolStats').innerHTML = stats.map(([v, k]) =>
     `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('');
   $('poolBadge').textContent = `${m.owned_hero_count} 将 · ${m.owned_skill_count} 战法 · ${m.cap} 御`;
-  const d = S.roster.diff_from_20261229;
-  const adds = (m.additions || []).map((a) => `${esc(a.date)} 追加 ${(a.items || []).map(esc).join('、')}`).join('；');
+  const collected = m.collected_at || m.batch_date;
+  const adds = (m.additions || []).map((a) => {
+    const items = (a.items || []).map(esc).join('、');
+    return a.date === collected ? items : `${esc(a.date)} 追加 ${items}`;
+  }).join('；');
   $('poolNotice').innerHTML =
-    `<b>收集时间</b>：${esc(m.collected_at || m.batch_date)}` +
-    (adds ? `　｜　${adds}` : '') + '<br>' +
-    `<b>较 2026-12-29 批次</b>：新增 ${d.added_heroes.length} 将 / ${d.added_skills.length} 战法，消失 ${d.removed_heroes.length} 将 / ${d.removed_skills.length} 战法` +
-    `（含主公由「女主公」更正）；` +
-    `旧方案（v2 两队、南蛮三才阵等）已失效并归档。`;
+    `<b>收集时间</b>：${esc(collected)}` + (adds ? `　｜　<b>追加</b>：${adds}` : '');
 }
 
 export function renderHeroes() {
