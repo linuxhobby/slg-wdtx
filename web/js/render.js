@@ -231,8 +231,7 @@ export function renderCodex() {
         ${r.owned ? '<span class="codex-card-owned">已拥有</span>' : ''}
       </div>
       <div class="codex-card-body">
-        <div class="codex-card-head"><b>${esc(r.name)}</b><span class="tag">${esc(r.camp)}</span></div>
-        <span class="codex-card-skill" title="${esc(r.desc)}">${esc(r.desc)}</span>
+        <div class="codex-card-head"><b>${esc(r.name)}</b><span class="codex-card-skill" title="${esc(r.desc)}">${esc(r.desc)}</span><span class="tag">${esc(r.camp)}</span></div>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
   } else {

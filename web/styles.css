@@ -491,11 +491,11 @@ input[type="search"] { min-width: 230px; }
   position: absolute; top: 8px; right: 8px; padding: 2px 9px; border-radius: 999px;
   font-size: 12px; font-weight: 700; color: #1d5f54; background: #d8efe8; border: 1px solid #9ecfc4;
 }
-.codex-card-body { padding: 9px 11px 11px; display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-.codex-card-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.codex-card-head b { font-size: 17px; color: var(--crimson-deep); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.codex-card-head .tag { font-size: 12px; padding: 1px 7px; border-radius: 5px; flex: none; }
-.codex-card-skill { font-size: 13.5px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.codex-card-body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.codex-card-head { display: flex; align-items: baseline; gap: 7px; min-width: 0; }
+.codex-card-head b { font-size: 21px; line-height: 1.25; color: var(--crimson-deep); white-space: nowrap; flex: none; }
+.codex-card-head .tag { font-size: 15px; padding: 2px 9px; border-radius: 5px; flex: none; margin-left: auto; align-self: center; }
+.codex-card-skill { font-size: 13.5px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1; }
 
 .rules-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 18px; }
 .rule-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
