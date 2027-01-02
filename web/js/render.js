@@ -226,7 +226,7 @@ export function renderCodex() {
         ${r.img ? `<img class="codex-thumb" src="${esc(r.img)}" alt="" loading="lazy">` : ('img' in r ? `<span class="codex-thumb placeholder">${esc(r.name.slice(0, 1))}</span>` : '')}
         <div class="codex-main">
           <b>${esc(r.name)}</b>
-          ${(r.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}
+          ${(r.tags || []).map((t) => (['S', 'A', 'B'].includes(t) ? gradeTag(t) : `<span class="tag">${esc(t)}</span>`)).join('')}
           ${r.owned ? '<span class="tag owned">已拥有</span>' : ''}
         </div>
       </div>

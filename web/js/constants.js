@@ -14,4 +14,5 @@ export const $ = (id) => document.getElementById(id);
 export const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g,
   (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const fmtMeta = (s) => `(${s.type}·${s.pr}%·射${s.attack_range}·${s.aims})`;
-export const gradeTag = (g) => `<span class="tag ${g === 'S' ? 's' : 'a'}">${esc(g)}</span>`;
+export const GRADE_CN = { S: '名品', A: '上品', B: '良品' };
+export const gradeTag = (g) => `<span class="tag ${({ S: 's', A: 'a', B: 'b' })[g] || 'a'}" title="${GRADE_CN[g] || esc(g)}">${esc(g)}</span>`;

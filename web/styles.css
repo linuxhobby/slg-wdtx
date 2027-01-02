@@ -170,6 +170,7 @@ input[type="search"] { min-width: 230px; }
 .team-legend { margin: -4px 0 12px; font-size: 13px; color: var(--text-dim); line-height: 1.7; }
 .team-legend .lg-s { color: #b56515; }
 .team-legend .lg-a { color: #7a4aa8; }
+.team-legend .lg-b { color: #2f6fa8; }
 .share-stack { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: start; }
 .share-panel {
   position: relative; overflow: hidden; color: #f3e3c4; border-radius: 8px;
@@ -287,6 +288,8 @@ input[type="search"] { min-width: 230px; }
 .share-skill.s b { color: #fff9ec; background: linear-gradient(160deg, #e39a4c, #ad641c); }
 .share-skill.a { color: #c7a2e8; border-color: #5e457b; background: linear-gradient(180deg, #281f31, #1d1624); }
 .share-skill.a b { color: #fff9ec; background: linear-gradient(160deg, #9b6ac6, #71449e); }
+.share-skill.b { color: #a9cbea; border-color: #3f6d9e; background: linear-gradient(180deg, #1e2a36, #161f29); }
+.share-skill.b b { color: #fff9ec; background: linear-gradient(160deg, #5a9bd4, #3a6fa8); }
 .share-board {
   display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "head head" "grid notes";
   column-gap: 16px; row-gap: 10px; align-items: start; padding: 12px; border-radius: 7px; border: 1px solid #5c4a39;
@@ -361,6 +364,7 @@ input[type="search"] { min-width: 230px; }
 /* 战法品质配色借鉴游戏内：S=橙、A=紫 */
 .tag.s { color: #fff9ec; border-color: #b56715; background: linear-gradient(145deg, #df9140, #ad6015); }
 .tag.a { color: #fff9ec; border-color: #6f439a; background: linear-gradient(145deg, #9b6ac6, #71449e); }
+.tag.b { color: #fff9ec; border-color: #3f6d9e; background: linear-gradient(145deg, #5a9bd4, #3a6fa8); }
 .tag.owned { color: var(--jade); border-color: #a9cfc8; background: var(--jade-soft); }
 .self-skill { font-size: 14px; color: var(--text-dim); margin: 9px 0 12px; }
 .self-skill b { color: var(--text); font-weight: 600; }
@@ -394,6 +398,7 @@ input[type="search"] { min-width: 230px; }
 .skill-card .name { font-weight: 650; font-size: 20px; color: var(--text); }
 .skill-card.q-S .name { color: #b56515; }
 .skill-card.q-A .name { color: #7a4aa8; }
+.skill-card.q-B .name { color: #2f6fa8; }
 .skill-card .meta { font-size: 15.5px; color: var(--text-dim); margin-top: 8px; line-height: 1.55; }
 
 .btn {
