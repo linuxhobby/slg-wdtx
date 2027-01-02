@@ -78,7 +78,12 @@ def main():
         {k: e[k] for k in ("id", "name", "type", "effect", "max_value") if k in e}
         for e in load("sgzwdtx-equip-skill-*.json")
     ]
-    lords = [slim_hero(x) for x in load("sgzwdtx-zhugong-*.json")]
+    lords = []
+    for x in load("sgzwdtx-zhugong-*.json"):
+        l = slim_hero(x)
+        l["icon"] = local_img("./img/codex/lord_icon.jpg") or l["icon"]
+        l["avatar"] = local_img("./img/codex/lord_avatar.jpg") or l["avatar"]
+        lords.append(l)
 
     game = {
         "meta": {

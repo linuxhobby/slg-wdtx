@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 550,
-  "total_bytes": 13584478,
+  "file_count": 552,
+  "total_bytes": 13609673,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -344,8 +344,8 @@
     },
     {
       "path": "tools/build_web_data.py",
-      "size": 4557,
-      "sha256": "7434897e0118bd1f18ef2ad55bd538d104da4c6e122c57bcca5ddc96e5e347cd"
+      "size": 4749,
+      "sha256": "09eaf2d70fbbeab4361189af5b4246f367f3a2608fac7b6f3ee01677d1a5d7f2"
     },
     {
       "path": "tools/calc.py",
@@ -404,8 +404,8 @@
     },
     {
       "path": "web/data/game.json",
-      "size": 223717,
-      "sha256": "4e00689b247bb8a7875d44741918607f2185d326b306129b75ab4d7ab29938ad"
+      "size": 223707,
+      "sha256": "1d05a67a2f2da19c13847a8057fb47b62b645e53bfc0b40258f44d055bbb0ae7"
     },
     {
       "path": "web/data/roster.json",
@@ -1516,6 +1516,16 @@
       "path": "web/img/codex/hero_av_1112.jpg",
       "size": 22942,
       "sha256": "250c587946ff4e0c0641e0596b9bf702aef635bdfd769a21505c02ea5a0919ea"
+    },
+    {
+      "path": "web/img/codex/lord_avatar.jpg",
+      "size": 16893,
+      "sha256": "2476045eb29b23b588d08e03f31d834979a2020b2fa4f93dfb9eac55332892a5"
+    },
+    {
+      "path": "web/img/codex/lord_icon.jpg",
+      "size": 7061,
+      "sha256": "cd1b097999b0ee3bd90b31e0d1cebd332d1a7297bd1e46f6fdf81180c53804bf"
     },
     {
       "path": "web/img/codex/skill_1001.jpg",
@@ -2764,8 +2774,8 @@
     },
     {
       "path": "web/js/render.js",
-      "size": 18493,
-      "sha256": "0191670a2665d8fe2a08602ca0cdbc689cc5176a200de9f4b8aac2694a8a8906"
+      "size": 19552,
+      "sha256": "eb21f32186d602acb14ad3416758e2759fe28152026c565f5394ab6adae18328"
     },
     {
       "path": "web/js/state.js",

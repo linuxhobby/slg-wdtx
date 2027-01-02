@@ -212,7 +212,10 @@ function buildCodexRows() {
         .map((x) => ({ name: x.name, tags: [x.type], desc: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
     case 'lords':
       return S.game.lords.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.country, x.unit_cost + '御'], desc: '自带 ' + (x.selfskill ? x.selfskill.name : '—'), fn: () => heroModal(x.name) }));
+        .map((x) => {
+          const sk = x.selfskill || {};
+          return { name: x.name, img: sk.img || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: fmtMeta(sk) + ' ' + sk.info, metaLine: `专长战法 · ${sk.type || '—'} · ${sk.pr ?? '—'}% · 射${sk.attack_range ?? '—'} · ${sk.aims || '—'}`, fn: () => skillModal(sk.name || x.name) };
+        });
     default:
       return [];
   }
@@ -249,6 +252,19 @@ export function renderCodex() {
       </div>
       <div class="codex-card-body">
         <div class="codex-card-head skill-head"><b>${esc(r.name)}</b></div>
+        <span class="codex-card-meta">${esc(r.metaLine)}</span>
+      </div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  } else if (S.codexCat === 'lords') {
+    listEl.className = 'codex-list codex-grid';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-card is-skill" data-codex-idx="${r._i}">
+      <div class="codex-card-portrait">
+        ${r.img ? `<img src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">` : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
+        <span class="codex-card-grade"><span class="tag special">专长</span></span>
+      </div>
+      <div class="codex-card-body">
+        <div class="codex-card-head"><b>${esc(r.name)}</b><span class="tag">${esc(r.camp)} · ${esc(r.cost)}御</span></div>
         <span class="codex-card-meta">${esc(r.metaLine)}</span>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
