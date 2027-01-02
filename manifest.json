@@ -9,8 +9,8 @@
     "<project>/.codex/skills/sgzwdtx-skill/",
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
-  "file_count": 552,
-  "total_bytes": 13609801,
+  "file_count": 585,
+  "total_bytes": 13828119,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -344,8 +344,8 @@
     },
     {
       "path": "tools/build_web_data.py",
-      "size": 4749,
-      "sha256": "09eaf2d70fbbeab4361189af5b4246f367f3a2608fac7b6f3ee01677d1a5d7f2"
+      "size": 4835,
+      "sha256": "df9b80356d1d57e8009cd5fb53b750873c682cbb6e9a667ceb31c83600b4049c"
     },
     {
       "path": "tools/calc.py",
@@ -404,8 +404,8 @@
     },
     {
       "path": "web/data/game.json",
-      "size": 223707,
-      "sha256": "1d05a67a2f2da19c13847a8057fb47b62b645e53bfc0b40258f44d055bbb0ae7"
+      "size": 224796,
+      "sha256": "aeec39c632e9ef8bf4af976fcfdac70e70e15e3257f6d1ef54e29cb9dcc22b09"
     },
     {
       "path": "web/data/roster.json",
@@ -416,6 +416,171 @@
       "path": "web/img/caocao.jpg",
       "size": 25907,
       "sha256": "9c4c6ba68b81e95c0b0b4a29d784e2dadccb413768e1471527b4b0c936e2e830"
+    },
+    {
+      "path": "web/img/codex/arm_1001.jpg",
+      "size": 5185,
+      "sha256": "6e6bebeedc8558f0e809e3e83074e3ab1322035d6977ea0b82fc1c6754820417"
+    },
+    {
+      "path": "web/img/codex/arm_1002.jpg",
+      "size": 5625,
+      "sha256": "c43831dedc9876f7d63dfafc290a950788b36d983c9f43fbc3c6f0dd7c6a0b4b"
+    },
+    {
+      "path": "web/img/codex/arm_1003.jpg",
+      "size": 5239,
+      "sha256": "eaf6ad85625c3b727fb25619537cc2b721c29378535a621518792417df92a14d"
+    },
+    {
+      "path": "web/img/codex/arm_1004.jpg",
+      "size": 5435,
+      "sha256": "22b881840695e56fd8be1d9b0bb46de4d2556c8a91274cd1ce166e09c96a1f93"
+    },
+    {
+      "path": "web/img/codex/arm_1005.jpg",
+      "size": 6313,
+      "sha256": "8e3afde18b7780c9279e4feca96c12f08a972058e7875958b9faffb4e02c2be6"
+    },
+    {
+      "path": "web/img/codex/arm_1006.jpg",
+      "size": 6081,
+      "sha256": "f85e852c89105de1b0c8f58ef7587450ccc06470372d2b64daa8ddd2d2c2240f"
+    },
+    {
+      "path": "web/img/codex/arm_1007.jpg",
+      "size": 3868,
+      "sha256": "bb559cdd5784057db66dc08205ec049835fac79255d99bfa5a073ab3a79bc7a4"
+    },
+    {
+      "path": "web/img/codex/arm_1008.jpg",
+      "size": 6270,
+      "sha256": "9811d47d8d295e68f3dc827b908495e8f7792c6ab06bef522acd1026cce829d9"
+    },
+    {
+      "path": "web/img/codex/arm_1009.jpg",
+      "size": 7243,
+      "sha256": "3c3a925e907e742364e2d913e12e2e995badb5200b83a586920e0bd1d3f4e444"
+    },
+    {
+      "path": "web/img/codex/arm_1010.jpg",
+      "size": 7840,
+      "sha256": "fb3336693308f41d6d87767fe8311891965fde92593eb092610f6486c0dd21d3"
+    },
+    {
+      "path": "web/img/codex/arm_1011.jpg",
+      "size": 7463,
+      "sha256": "0cae384ee48df8a431efdf570cbf315c4df5b3c40d8c35f83e65a7adceb422d5"
+    },
+    {
+      "path": "web/img/codex/arm_1012.jpg",
+      "size": 8611,
+      "sha256": "c343e1ab1ecf4b46f8bb924e771f7dbf6bc01d6f2e85ac971f24786046e05a1c"
+    },
+    {
+      "path": "web/img/codex/arm_1013.jpg",
+      "size": 8668,
+      "sha256": "07a658e63ada54828f8a4dc5483351351066fa439993a27fe2315d58f401206c"
+    },
+    {
+      "path": "web/img/codex/arm_1014.jpg",
+      "size": 7841,
+      "sha256": "c2a2ebc954520f1b3a8c847f3ec78bdd9025adb6422a13a7df9bb707bf4a8b06"
+    },
+    {
+      "path": "web/img/codex/arm_1015.jpg",
+      "size": 8710,
+      "sha256": "a19c48d974edbdd93518e34b26b5aaf4cec94b6a067b497ea9e0ddacfd880aae"
+    },
+    {
+      "path": "web/img/codex/arm_1016.jpg",
+      "size": 8856,
+      "sha256": "93de167288bc35fd30b528cc1ec4356b5063f8388a0bb58df2166cc4491554d5"
+    },
+    {
+      "path": "web/img/codex/arm_1017.jpg",
+      "size": 4776,
+      "sha256": "42ccf36f6650702f0a85f9ebcf3749c9b0b5220961114785f720f6498dfa81b7"
+    },
+    {
+      "path": "web/img/codex/arm_1018.jpg",
+      "size": 5277,
+      "sha256": "e6bd3251e6a6eb3377a08789b35b4980e807802499b69f400806039b3b4d40f5"
+    },
+    {
+      "path": "web/img/codex/arm_1019.jpg",
+      "size": 5905,
+      "sha256": "3fd6b8bd12a07059aabba5a922a8915cb91f6f5832f995fe73ce545ec7e87e4b"
+    },
+    {
+      "path": "web/img/codex/arm_1020.jpg",
+      "size": 7044,
+      "sha256": "e5a4eb5d4ff14403f3cb3402d9c6d8a29cdb1940d04690b5e5b5d443dc88cb86"
+    },
+    {
+      "path": "web/img/codex/arm_1021.jpg",
+      "size": 7364,
+      "sha256": "ab2bf27a9cfda6401bd89c100b934e4ecde11f021a95889f3a0a5dec4864a31a"
+    },
+    {
+      "path": "web/img/codex/arm_1022.jpg",
+      "size": 7324,
+      "sha256": "b5faa9173bf3d15e0203176c44b83f7b5d17528f9c05e945ebc509d166ed30fe"
+    },
+    {
+      "path": "web/img/codex/arm_1023.jpg",
+      "size": 7993,
+      "sha256": "bfda914d70014bdf704f4924f69316ca9dc59e81a0db1dc03fe5ba0d2697b5d2"
+    },
+    {
+      "path": "web/img/codex/arm_1024.jpg",
+      "size": 6228,
+      "sha256": "401fcfaa5e915fe24f0da1fcf97c268e733a07fc8c1cb94a455f14003835cc24"
+    },
+    {
+      "path": "web/img/codex/arm_1025.jpg",
+      "size": 6587,
+      "sha256": "85125d1e7964ee3deb75d7e7f7592a1c72815b0a13ffd5c0fefebd7508db34f9"
+    },
+    {
+      "path": "web/img/codex/arm_1026.jpg",
+      "size": 5124,
+      "sha256": "89989dc30958405d71fd84faec0c47ba685fd3e55751204eea6de669c59ef36b"
+    },
+    {
+      "path": "web/img/codex/arm_1027.jpg",
+      "size": 6315,
+      "sha256": "27d9b23543ab87f12e6572b0c617609fc3e6be0a5ea549ed727a55fa6b26a57d"
+    },
+    {
+      "path": "web/img/codex/arm_1028.jpg",
+      "size": 5184,
+      "sha256": "39dffda825c132e71e24b07ac0271d3a24a159c78e31eabb7dd782f3ac9a0b0a"
+    },
+    {
+      "path": "web/img/codex/arm_1029.jpg",
+      "size": 6767,
+      "sha256": "7da9d526d040371097c5e49183b3058b2cb58127d63e67279dfbfaa4487f99d8"
+    },
+    {
+      "path": "web/img/codex/arm_1030.jpg",
+      "size": 5545,
+      "sha256": "16e73b0c679f7de5106bca253d2fcaaf55a27c2fead1c2c0ca3789c960006f3f"
+    },
+    {
+      "path": "web/img/codex/arm_1031.jpg",
+      "size": 6831,
+      "sha256": "489bfed11b8ade9ad287acd3c51c0e8c682df5e4e1df8e1e8c95df9f618f154a"
+    },
+    {
+      "path": "web/img/codex/arm_1032.jpg",
+      "size": 6877,
+      "sha256": "9cd06e035be8b61cfdcb2524e7ba25dcad0e329ef00af8bbc3e879d66996fb8c"
+    },
+    {
+      "path": "web/img/codex/arm_1033.jpg",
+      "size": 5707,
+      "sha256": "23a7c3196b8822d16417e720241e9334cd3731eeca83a5a0d396938c77e11fbe"
     },
     {
       "path": "web/img/codex/hero_1001.jpg",
@@ -2774,8 +2939,8 @@
     },
     {
       "path": "web/js/render.js",
-      "size": 19680,
-      "sha256": "22efffb9399707dcbc2f16e3fc3a23e141116c25286a73c6cde0d0411b01942b"
+      "size": 20641,
+      "sha256": "a024bc7d70ac5cc8b55550e82aa8f816c1d483245cadcf7e67b88502b4c0e9e3"
     },
     {
       "path": "web/js/state.js",
@@ -2789,8 +2954,8 @@
     },
     {
       "path": "web/styles.css",
-      "size": 32469,
-      "sha256": "1948659d8f4b499631135abb0b57353a5fe238fd40f44a8f09fddf0fb569919c"
+      "size": 32555,
+      "sha256": "be50e6146b13df8abc4a86a40173fb53b5b32636b8c1d2900abb4be6a08fc1f5"
     },
     {
       "path": "web/teams.html",

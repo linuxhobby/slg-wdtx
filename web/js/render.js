@@ -204,7 +204,7 @@ function buildCodexRows() {
     }
     case 'arms':
       return S.game.arms.filter((x) => !q || (x.name + x.type + (x.trait1_desc || '') + (x.trait2_desc || '')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
+        .map((x) => ({ name: x.name, img: x.img || '', quality: x.quality, type: x.type, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
     case 'bonds':
       return S.game.bonds.filter((x) => !q || (x.name + x.info + x.members.join('')).toLowerCase().includes(q))
         .map((x) => ({ name: x.name, tags: [x.members.length + '人'], desc: x.info, fn: () => modal(esc(x.name), `<div class="info-text"><h4>成员</h4>${esc(x.members.join('、'))}</div><div class="info-text" style="margin-top:10px"><h4>效果原文</h4>${esc(x.info)}</div>`) }));
@@ -267,6 +267,20 @@ export function renderCodex() {
       <div class="codex-card-body">
         <div class="codex-card-head"><b>${esc(r.name)}</b><span class="tag">${esc(r.camp)} · ${esc(r.cost)}御</span></div>
         <span class="codex-card-meta">${esc(r.metaLine)}</span>
+      </div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  } else if (S.codexCat === 'arms') {
+    const tierCls = { 1: 'b', 2: 'a', 3: 's' };
+    listEl.className = 'codex-list codex-grid';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-card is-arm" data-codex-idx="${r._i}">
+      <div class="codex-card-portrait">
+        ${r.img ? `<img src="${esc(r.img)}" alt="${esc(r.name)}" loading="lazy">` : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
+        <span class="codex-card-grade"><span class="tag ${tierCls[r.quality] || 'a'}">${esc(r.quality)} 阶</span></span>
+      </div>
+      <div class="codex-card-body">
+        <div class="codex-card-head"><b>${esc(r.name)}</b><span class="tag">${esc(r.type)}</span></div>
+        <span class="codex-card-meta" title="${esc(r.desc)}">${esc(r.desc || '—')}</span>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
   } else {

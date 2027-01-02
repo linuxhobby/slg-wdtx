@@ -64,11 +64,12 @@ def slim_hero(h):
 def main():
     heroes = [slim_hero(x) for x in load("sgzwdtx-hero-*.json")]
     skills = [slim_skill(x) for x in load("sgzwdtx-skill-*.json")]
-    arms = [
-        {k: x[k] for k in ("id", "name", "type", "quality", "trait1_name", "trait1_desc",
-                           "trait2_name", "trait2_desc", "attribute") if k in x}
-        for x in load("sgzwdtx-arm-*.json")
-    ]
+    arms = []
+    for x in load("sgzwdtx-arm-*.json"):
+        a = {k: x[k] for k in ("id", "name", "type", "quality", "trait1_name", "trait1_desc",
+                               "trait2_name", "trait2_desc", "attribute") if k in x}
+        a["img"] = local_img(f"./img/codex/arm_{x['id']}.jpg")
+        arms.append(a)
     bonds = [
         {"id": y["id"], "name": y["name"], "info": y["info"],
          "members": [m["name"] for m in y["hero_list"]]}
