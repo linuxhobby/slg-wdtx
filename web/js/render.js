@@ -27,12 +27,13 @@ export function renderPoolStats() {
     `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('');
   $('poolBadge').textContent = `${m.owned_hero_count} 将 · ${m.owned_skill_count} 战法 · ${m.cap} 御`;
   const d = S.roster.diff_from_20261229;
+  const adds = (m.additions || []).map((a) => `${esc(a.date)} 追加 ${(a.items || []).map(esc).join('、')}`).join('；');
   $('poolNotice').innerHTML =
-    `<b>来源</b>：${esc(m.source)}　｜　<b>等级</b>：笔记未给武将/战法等级，均按未知处理。<br>` +
+    `<b>收集时间</b>：${esc(m.collected_at || m.batch_date)}` +
+    (adds ? `　｜　${adds}` : '') + '<br>' +
     `<b>较 2026-12-29 批次</b>：新增 ${d.added_heroes.length} 将 / ${d.added_skills.length} 战法，消失 ${d.removed_heroes.length} 将 / ${d.removed_skills.length} 战法` +
-    `（含主公由「男主公」换为「女主公」）；` +
-    `旧方案（v2 两队、南蛮三才阵等）已失效并归档。<br>` +
-    `<b>口径校正</b>：${(m.user_confirmed || []).concat(m.discrepancies || []).map(esc).join('；')}`;
+    `（含主公由「女主公」更正）；` +
+    `旧方案（v2 两队、南蛮三才阵等）已失效并归档。`;
 }
 
 export function renderHeroes() {
