@@ -10,7 +10,7 @@
     "任意目录（让 AI Agent 读取 SKILL.md 与 AGENTS.md）"
   ],
   "file_count": 699,
-  "total_bytes": 16600617,
+  "total_bytes": 16600194,
   "official_raw_counts": {
     "settings.json": 4,
     "sgzwdtx-arm-zoUMtw.json": 33,
@@ -3524,8 +3524,8 @@
     },
     {
       "path": "web/styles.css",
-      "size": 41846,
-      "sha256": "f47b1845c54f4056cc524a3cd96cedc358f74082d7c6e9f7f94ab26f3222024e"
+      "size": 41423,
+      "sha256": "2e59248663b7b8ea6943cacfb984af227d5596beed847654c306f89644c25608"
     },
     {
       "path": "web/teams.html",

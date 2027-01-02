@@ -593,13 +593,6 @@ input[type="search"] { min-width: 230px; }
   background: linear-gradient(145deg, var(--crimson), var(--crimson-deep));
   border: 1px solid rgba(255, 244, 214, .55); box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
 }
-.codex-card.is-hero .codex-card-cost {
-  top: 0; left: 0; width: calc(20% - 3px); height: calc(17% - 4px); min-width: 44px; min-height: 44px;
-  display: inline-flex; align-items: center; justify-content: center;
-  padding: 0; border-width: 0 1px 1px 0; border-radius: 0 0 10px 0; font-size: 15px; white-space: nowrap;
-  background: linear-gradient(145deg, #a32a22, #6b1714);
-  box-shadow: 2px 2px 6px rgba(0, 0, 0, .35);
-}
 .codex-card-owned {
   position: absolute; top: 8px; right: 8px; padding: 2px 9px; border-radius: 999px;
   font-size: 12px; font-weight: 700; color: #1d5f54; background: #d8efe8; border: 1px solid #9ecfc4;
