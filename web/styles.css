@@ -159,7 +159,7 @@ input[type="search"] { min-width: 230px; }
 .section-link { color: var(--crimson); font-weight: 600; text-decoration: none; }
 .section-link:hover { text-decoration: underline; }
 .share-stack.home-team-grid { grid-template-columns: minmax(0, 1fr); }
-.share-stack.home-team-grid .share-body { grid-template-columns: minmax(0, 3fr) minmax(230px, 1fr); }
+.share-stack.home-team-grid .share-body { grid-template-columns: minmax(0, 1fr); }
 .share-stack.home-team-grid .share-portrait { height: clamp(220px, 20vw, 280px); }
 .share-stack.home-team-grid .share-team-name { font-size: 22px; }
 .share-stack.home-team-grid .share-team-name span { font-size: 18px; padding: 1px 10px 2px; }
@@ -216,6 +216,7 @@ input[type="search"] { min-width: 230px; }
   display: grid; grid-template-columns: minmax(0, 3fr) minmax(230px, 1fr);
   gap: 14px; padding: 16px 18px 18px;
 }
+.share-stack .share-body { grid-template-columns: minmax(0, 1fr); }
 .share-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .share-card {
   padding: 8px; border-radius: 7px; border: 1px solid #5d4a39;
