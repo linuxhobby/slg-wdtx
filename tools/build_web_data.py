@@ -70,9 +70,12 @@ def main():
                                "trait2_name", "trait2_desc", "attribute") if k in x}
         a["img"] = local_img(f"./img/codex/arm_{x['id']}.jpg")
         arms.append(a)
+    hero_id = {h["name"]: h["id"] for h in heroes}
     bonds = [
         {"id": y["id"], "name": y["name"], "info": y["info"],
-         "members": [m["name"] for m in y["hero_list"]]}
+         "members": [m["name"] for m in y["hero_list"]],
+         "member_icons": [local_img(f"./img/codex/hero_{hero_id[m['name']]}.jpg")
+                          for m in y["hero_list"] if m["name"] in hero_id]}
         for y in load("sgzwdtx-yuanfen-*.json")
     ]
     equip = [

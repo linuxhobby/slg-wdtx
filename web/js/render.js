@@ -207,10 +207,10 @@ function buildCodexRows() {
         .map((x) => ({ name: x.name, img: x.img || '', quality: x.quality, type: x.type, tags: [x.type, x.quality + '阶'], desc: [x.trait1_name, x.trait2_name].filter(Boolean).join(' · '), fn: () => armModal(x.name) }));
     case 'bonds':
       return S.game.bonds.filter((x) => !q || (x.name + x.info + x.members.join('')).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.members.length + '人'], desc: x.info, fn: () => modal(esc(x.name), `<div class="info-text"><h4>成员</h4>${esc(x.members.join('、'))}</div><div class="info-text" style="margin-top:10px"><h4>效果原文</h4>${esc(x.info)}</div>`) }));
+        .map((x) => ({ name: x.name, icons: x.member_icons || [], members: x.members, tags: [x.members.length + '人'], desc: x.info, fn: () => modal(esc(x.name), `<div class="info-text"><h4>成员</h4>${esc(x.members.join('、'))}</div><div class="info-text" style="margin-top:10px"><h4>效果原文</h4>${esc(x.info)}</div>`) }));
     case 'equip':
       return S.game.equip.filter((x) => !q || (x.name + x.type + x.effect).toLowerCase().includes(q))
-        .map((x) => ({ name: x.name, tags: [x.type], desc: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
+        .map((x) => ({ name: x.name, type: x.type, tags: [x.type], desc: x.effect + '（满值 ' + x.max_value + '）', metaLine: x.effect + '（满值 ' + x.max_value + '）', fn: () => modal(esc(x.name), `<div class="kv-grid"><div class="kv"><span>类型</span><b>${esc(x.type)}</b></div><div class="kv"><span>满值</span><b>${esc(x.max_value)}</b></div></div><div class="info-text">${esc(x.effect)}</div>`) }));
     case 'lords':
       return S.game.lords.filter((x) => !q || (x.name + x.country + (x.selfskill ? x.selfskill.name : '')).toLowerCase().includes(q))
         .map((x) => {
@@ -281,6 +281,32 @@ export function renderCodex() {
       <div class="codex-card-body">
         <div class="codex-card-head"><b>${esc(r.name)}</b><span class="tag">${esc(r.type)}</span></div>
         <span class="codex-card-meta" title="${esc(r.desc)}">${esc(r.desc || '—')}</span>
+      </div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  } else if (S.codexCat === 'bonds') {
+    listEl.className = 'codex-list codex-grid';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-card is-bond" data-codex-idx="${r._i}">
+      <div class="codex-card-portrait bond-portrait b-${Math.min(r.icons.length, 5)}">
+        ${r.icons.length ? r.icons.map((u, i) => `<img src="${esc(u)}" alt="${esc(r.members[i] || '')}" loading="lazy">`).join('') : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
+        <span class="codex-card-grade"><span class="tag">${esc(r.members.length)} 人</span></span>
+      </div>
+      <div class="codex-card-body">
+        <div class="codex-card-head"><b>${esc(r.name)}</b></div>
+        <span class="codex-card-meta" title="${esc(r.members.join('、'))}">${esc(r.members.join('、'))}</span>
+      </div>
+    </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
+  } else if (S.codexCat === 'equip') {
+    listEl.className = 'codex-list codex-grid';
+    listEl.innerHTML = rows.length ? rows.map((r) => `
+    <div class="codex-card is-equip" data-codex-idx="${r._i}">
+      <div class="codex-card-portrait">
+        <span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>
+        <span class="codex-card-grade"><span class="tag">${esc(r.type)}</span></span>
+      </div>
+      <div class="codex-card-body">
+        <div class="codex-card-head"><b>${esc(r.name)}</b></div>
+        <span class="codex-card-meta" title="${esc(r.desc)}">${esc(r.metaLine)}</span>
       </div>
     </div>`).join('') : '<p class="muted" style="padding:20px 0">无匹配条目</p>';
   } else {
