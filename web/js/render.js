@@ -315,7 +315,7 @@ export function renderCodex() {
   if (S.codexCat === 'heroes') {
     listEl.className = 'codex-list codex-grid';
     listEl.innerHTML = rows.length ? rows.map((r) => `
-    <div class="codex-card" data-codex-idx="${r._i}">
+    <div class="codex-card is-hero" data-codex-idx="${r._i}">
       <div class="codex-card-portrait">
         ${r.avatar ? `<img src="${esc(r.avatar)}" alt="${esc(r.name)}" loading="lazy">` : `<span class="codex-card-noimg">${esc(r.name.slice(0, 1))}</span>`}
         <span class="codex-card-cost">${esc(r.cost)} 御</span>
