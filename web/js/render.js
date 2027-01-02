@@ -197,7 +197,8 @@ function buildCodexRows() {
         .map((x) => ({ name: x.name, img: x.icon || '', avatar: x.avatar || x.icon || '', camp: x.country, cost: x.unit_cost, tags: [x.country, x.unit_cost + '御'], desc: (lordSelf(x.name) ? '当前专长 ' : '') + (effectiveSelf(x.name) ? effectiveSelf(x.name).name : '—'), owned: isOwnedHero(x.name), fn: () => heroModal(x.name) }));
     case 'skills': {
       const list = S.game.skills.filter((x) => !q || (x.name + x.type + (x.effect || []).join('') + x.info).toLowerCase().includes(q));
-      const order = (x) => (x.self === '主公' ? 0 : 1);
+      const lordOrder = new Map(S.game.lords.map((l, i) => [l.name, i]));
+      const order = (x) => (x.self === '主公' ? (lordOrder.has(x.name) ? lordOrder.get(x.name) : 99) : 1000);
       list.sort((a, b) => order(a) - order(b));
       return list.map((x) => ({ name: x.name, img: x.img || '', quality: x.quality, special: x.self === '主公', tags: [x.quality, x.type, x.pr + '%'], desc: fmtMeta(x) + ' ' + x.info, metaLine: `${x.type} · ${x.pr}% · 射${x.attack_range} · ${x.aims}`, owned: isOwnedSkill(x.name), fn: () => skillModal(x.name) }));
     }
